@@ -1,0 +1,231 @@
+[
+  {
+    "case": "revision",
+    "quotes": [
+      {
+        "theorem": "revisionInitiative",
+        "text_id": "a89",
+        "date": "2024-03-10",
+        "quote": "au Président de la République sur proposition du Premier ministre et aux membres du Parlement"
+      },
+      {
+        "theorem": "revisionBothChambers",
+        "text_id": "a89",
+        "date": "2024-03-10",
+        "quote": "voté par les deux assemblées en termes identiques"
+      },
+      {
+        "theorem": "revisionReferendum",
+        "text_id": "a89",
+        "date": "2024-03-10",
+        "quote": "La révision est définitive après avoir été approuvée par référendum."
+      },
+      {
+        "theorem": "revisionCongress",
+        "text_id": "a89",
+        "date": "2024-03-10",
+        "quote": "le projet de révision n'est pas présenté au référendum lorsque le Président de la République décide de le soumettre au Parlement convoqué en Congrès"
+      },
+      {
+        "theorem": "revisionThreeFifths",
+        "text_id": "a89",
+        "date": "2024-03-10",
+        "quote": "la majorité des trois cinquièmes des suffrages exprimés"
+      },
+      {
+        "theorem": "revisionTerritory",
+        "text_id": "a89",
+        "date": "2024-03-10",
+        "quote": "Aucune procédure de révision ne peut être engagée ou poursuivie lorsqu'il est porté atteinte à l'intégrité du territoire."
+      },
+      {
+        "theorem": "revisionRepublic",
+        "text_id": "a89",
+        "date": "2024-03-10",
+        "quote": "La forme républicaine du Gouvernement ne peut faire l'objet d'une révision."
+      },
+      {
+        "theorem": "article11Before1962",
+        "text_id": "a11",
+        "date": "1962-11-08",
+        "quote": "peut soumettre au référendum tout projet de loi portant sur l'organisation des pouvoirs publics"
+      },
+      {
+        "theorem": "decreeInvokes11",
+        "text_id": "decree1962",
+        "date": null,
+        "quote": "sera soumis au référendum le 28 octobre 1962 conformément aux dispositions de l'article 11 de la Constitution"
+      },
+      {
+        "theorem": "directElection",
+        "text_id": "a6",
+        "date": "1962-11-09",
+        "quote": "élu pour sept ans au suffrage universel direct"
+      },
+      {
+        "theorem": "communityRoute",
+        "text_id": "route1960",
+        "date": null,
+        "quote": "Adoptée par le Parlement et le Sénat de la Communauté"
+      }
+    ]
+  },
+  {
+    "case": "emergency",
+    "quotes": [
+      {
+        "theorem": "emergencyConditions",
+        "text_id": "a16",
+        "date": "1958-10-04",
+        "quote": "d'une manière grave et immédiate et que le fonctionnement régulier des pouvoirs publics constitutionnels est interrompu"
+      },
+      {
+        "theorem": "emergencyNoDissolution",
+        "text_id": "a16",
+        "date": "2024-03-10",
+        "quote": "L'Assemblée nationale ne peut être dissoute pendant l'exercice des pouvoirs exceptionnels."
+      },
+      {
+        "theorem": "emergencyReview30",
+        "text_id": "a16",
+        "date": "2008-07-25",
+        "quote": "Après trente jours d'exercice des pouvoirs exceptionnels, le Conseil constitutionnel peut être saisi par le Président de l'Assemblée nationale, le Président du Sénat, soixante députés ou soixante sénateurs"
+      },
+      {
+        "theorem": "emergencyReview60",
+        "text_id": "a16",
+        "date": "2008-07-25",
+        "quote": "Il procède de plein droit à cet examen et se prononce dans les mêmes conditions au terme de soixante jours d'exercice des pouvoirs exceptionnels et à tout moment au-delà de cette durée."
+      }
+    ]
+  },
+  {
+    "case": "confidence",
+    "quotes": [
+      {
+        "theorem": "confidenceBeforeLimits",
+        "text_id": "a49",
+        "date": "2009-02-28",
+        "quote": "sur le vote d'un texte"
+      },
+      {
+        "theorem": "confidenceFinance",
+        "text_id": "a49",
+        "date": "2009-03-01",
+        "quote": "sur le vote d'un projet de loi de finances ou de financement de la sécurité sociale"
+      },
+      {
+        "theorem": "confidenceOther",
+        "text_id": "a49",
+        "date": "2009-03-01",
+        "quote": "pour un autre projet ou une proposition de loi par session"
+      },
+      {
+        "theorem": "confidenceCensure",
+        "text_id": "a49",
+        "date": "2009-03-01",
+        "quote": "sauf si une motion de censure, déposée dans les vingt-quatre heures qui suivent"
+      },
+      {
+        "theorem": "confidenceCommencement",
+        "text_id": "commencement2008",
+        "date": null,
+        "quote": "entrent en vigueur le 1er mars 2009."
+      }
+    ]
+  },
+  {
+    "case": "transitional",
+    "quotes": [
+      {
+        "theorem": "communityTitleOriginal",
+        "text_id": "title_XII",
+        "date": "1958-10-04",
+        "quote": "De la Communauté"
+      },
+      {
+        "theorem": "communityTitleRenumbered",
+        "text_id": "title_XIII",
+        "date": "1993-07-28",
+        "quote": "De la Communauté"
+      },
+      {
+        "theorem": "communityArticleOneOriginal",
+        "text_id": "a1",
+        "date": "1958-10-04",
+        "quote": "instituent une Communauté."
+      },
+      {
+        "theorem": "newCaledoniaConsultationDeadline",
+        "text_id": "a76",
+        "date": "2024-03-10",
+        "quote": "avant le 31 décembre 1998"
+      },
+      {
+        "theorem": "newCaledoniaOrganicLaw",
+        "text_id": "a77",
+        "date": "2024-03-10",
+        "quote": "Après approbation de l'accord lors de la consultation prévue à l'article 76, la loi organique"
+      },
+      {
+        "theorem": "newCaledoniaTitleReference",
+        "text_id": "a72_3",
+        "date": "2024-03-10",
+        "quote": "Le statut de la Nouvelle-Calédonie est régi par le titre XIII."
+      },
+      {
+        "theorem": "commencement1993OrganicLaws",
+        "text_id": "commencement1993",
+        "date": null,
+        "quote": "entreront en vigueur à la date de publication des lois organiques prises pour leur application."
+      }
+    ]
+  },
+  {
+    "case": "preamble",
+    "quotes": [
+      {
+        "theorem": "preambleDeclaration",
+        "text_id": "preamble",
+        "date": "2024-03-10",
+        "quote": "Déclaration de 1789"
+      },
+      {
+        "theorem": "preamble1946",
+        "text_id": "preamble",
+        "date": "2024-03-10",
+        "quote": "préambule de la Constitution de 1946"
+      },
+      {
+        "theorem": "preambleCharter",
+        "text_id": "preamble",
+        "date": "2005-03-02",
+        "quote": "Charte de l'environnement de 2004"
+      },
+      {
+        "theorem": "declarationEqualRights",
+        "text_id": "ddhc",
+        "date": null,
+        "quote": "Les hommes naissent et demeurent libres et égaux en droits."
+      },
+      {
+        "theorem": "preamble1946Strike",
+        "text_id": "preambule1946",
+        "date": null,
+        "quote": "Le droit de grève s'exerce dans le cadre des lois qui le réglementent."
+      },
+      {
+        "theorem": "charterHealthyEnvironment",
+        "text_id": "charte",
+        "date": null,
+        "quote": "Chacun a le droit de vivre dans un environnement équilibré et respectueux de la santé."
+      },
+      {
+        "theorem": "abortionFreedom",
+        "text_id": "a34",
+        "date": "2024-03-10",
+        "quote": "La loi détermine les conditions dans lesquelles s’exerce la liberté garantie à la femme d’avoir recours à une interruption volontaire de grossesse."
+      }
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+name = "frLEAN"
+defaultTargets = ["FrLEAN"]
+
+[[lean_lib]]
+name = "FrLEAN"

@@ -1,0 +1,396 @@
+{
+  "constitution": "LEGITEXT000006071194",
+  "dila": {
+    "file": ".cache/sources/legi.tar.gz",
+    "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+    "bytes": 1260809118,
+    "sha256": "90c9dc4a0a362943eef055881f00a727ac5d5f08fb9b4ec472e9da6da572bda2",
+    "date": "2026-11-08",
+    "archive_path": "legi/global/code_et_TNC_en_vigueur/TNC_en_vigueur/JORF/TEXT/00/00/00/57/13/JORFTEXT000000571356"
+  },
+  "web": [
+    {
+      "file": ".cache/sources/current.html",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "bytes": 137558,
+      "sha256": "45e4c162b431cd3e66177a5db5577283b7529ce56eb8fe884697e94b15956998"
+    },
+    {
+      "file": ".cache/sources/revisions.html",
+      "url": "https://www.conseil-constitutionnel.fr/rubrique-principale/les-revisions-constitutionnelles",
+      "bytes": 42947,
+      "sha256": "62a2ba5b75ee2caf25559c08adc5e90170fc8781ea94627874633e31a306a0e4"
+    },
+    {
+      "file": ".cache/sources/original_senat.html",
+      "url": "https://www.senat.fr/evenement/revision/texte_originel.html",
+      "bytes": 197102,
+      "sha256": "6adc4afda821aa0ff69120a6abf2d9d08a9b59d0a11cb4756f588044c3629611"
+    },
+    {
+      "file": ".cache/sources/ddhc.html",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+      "bytes": 45622,
+      "sha256": "ca9a67a82d96b0ffee4608825114edbb04f26bf51472c16cbc242748f845f864"
+    },
+    {
+      "file": ".cache/sources/preambule1946.html",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/preambule-de-la-constitution-du-27-octobre-1946",
+      "bytes": 43968,
+      "sha256": "e670b6d31dbc4754b34e590acee1ba26dd503000ffbd990a003844322b56caaf"
+    },
+    {
+      "file": ".cache/sources/charte.html",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/charte-de-l-environnement-de-2004",
+      "bytes": 42747,
+      "sha256": "ea7e5a67ab553b699c660cf7f52c8249e7fe8874bdfbd855b3dc0cb8e7bd415b"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-60-525-du-4-juin-1960.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-60-525-du-4-juin-1960",
+      "bytes": 41480,
+      "sha256": "0655a7178c94ebb7af0082868f1cb9a5e3697de6f28e6811e9442299123c6a81"
+    },
+    {
+      "file": ".cache/sources/law-loi-n-62-1292-du-6-novembre-1962.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-n-62-1292-du-6-novembre-1962",
+      "bytes": 48861,
+      "sha256": "1f6bd286d2dc60fc0a7b77170c3da9dca96a5f6fb85d279e02414f532d6b1634"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-63-1327-du-30-decembre-1963.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-63-1327-du-30-decembre-1963",
+      "bytes": 45657,
+      "sha256": "1d0eb060ef9442587a5d53c70f43f8f41f2f60108bd301f1ec849a41bef82ec3"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-74-904-du-29-octobre-1974.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-74-904-du-29-octobre-1974",
+      "bytes": 44194,
+      "sha256": "e12a874ae481fded9e7d853ce6df88c36237260ff7dca0b4666fb70cac91ae64"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-76-527-du-18-juin-1976.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-76-527-du-18-juin-1976",
+      "bytes": 46081,
+      "sha256": "98eaf313099616adf64301fe9968a5072e4796ba14a7f398d6f82a4e7686b4c5"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-92-554-du-25-juin-1992.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-92-554-du-25-juin-1992",
+      "bytes": 47269,
+      "sha256": "2ee1edface485a7a3085e1f3925e645e6f17ec9c27f0bcaa4f6bed1dd872bc6a"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-93-952-du-27-juillet-1993.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-93-952-du-27-juillet-1993",
+      "bytes": 50346,
+      "sha256": "a6aa82d1e0994bed593733864fc1fba70318f24f7f4a6ff88be36bce2f30e90c"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-93-1256-du-25-novembre-1993.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-93-1256-du-25-novembre-1993",
+      "bytes": 42365,
+      "sha256": "a0aba0f38e8c3a2d59a17730c17b217d6bbe61738a6e3cc28504c961cdb62330"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-95-880-du-4-aout-1995.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-95-880-du-4-aout-1995",
+      "bytes": 50252,
+      "sha256": "4f027ee6aa3c1f7b00df6a551d3293f8aeb78814293aa7ab38ecfd3764d1a627"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-96-138-du-22-fevrier-1996.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-96-138-du-22-fevrier-1996",
+      "bytes": 43569,
+      "sha256": "c5f51d5ae1c44e986cbb0bdd22a94f760ba91c6e283e83a29749c78db6e5754c"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-98-610-du-20-juillet-1998.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-98-610-du-20-juillet-1998",
+      "bytes": 43045,
+      "sha256": "0bcc36d849b45ca3fcbd07d9ef800844f25029d6825a81aa57de6ed3072ef825"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-99-49-du-25-janvier-1999.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-99-49-du-25-janvier-1999",
+      "bytes": 45934,
+      "sha256": "4389e09b459ee345cf2dbd6186991183d526e10ff4edd555837e9a39994db3e7"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-99-568-du-8-juillet-1999.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-99-568-du-8-juillet-1999",
+      "bytes": 44494,
+      "sha256": "997d4ec4401e220c864119f72696bd91dcda8463c9737c8a4442138238badf60"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-99-569-du-8-juillet-1999.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-99-569-du-8-juillet-1999",
+      "bytes": 44122,
+      "sha256": "cbb5a173c09475180b573cfc5590cc386a8c82a8755d78fcc2ea051e8f54a5d1"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-2000-964-du-2-octobre-2000.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-2000-964-du-2-octobre-2000",
+      "bytes": 45503,
+      "sha256": "764de5daa9791321a7dabaa878032e73e62e4dc2e8172f912de82a7454fe5733"
+    },
+    {
+      "file": ".cache/sources/law-revisions-constitutionnelles-de-mars-2003.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/revisions-constitutionnelles-de-mars-2003",
+      "bytes": 59606,
+      "sha256": "d64d3065b5af9112fbbccdf8dddf9e5caa3deb43b8dffe1372012640c06400d2"
+    },
+    {
+      "file": ".cache/sources/law-revisions-constitutionnelles-de-mars-2005.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/revisions-constitutionnelles-de-mars-2005",
+      "bytes": 55487,
+      "sha256": "fda01d1d8a1cc0fc30c5e7b1b70b86cc7b92716ad867330ba0f57c430227487d"
+    },
+    {
+      "file": ".cache/sources/law-revisions-constitutionnelles-de-fevrier-2007.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/revisions-constitutionnelles-de-fevrier-2007",
+      "bytes": 50741,
+      "sha256": "577057f10b9edc17a4a25a23d7dc5aea427266750a581f3be582c775470ec3a4"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-2008-103-du-4-fevrier-2008.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-2008-103-du-4-fevrier-2008",
+      "bytes": 46643,
+      "sha256": "16271410bb7975862c2d79f1d635f252db41c29f6ac69904aab3e8aaa06efd88"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-2008-724-du-23-juillet-2008.html",
+      "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-2008-724-du-23-juillet-2008",
+      "bytes": 84749,
+      "sha256": "959953e92c246b797490edd586d81f11e2f8153ab32ceac33b49b6977fc4a720"
+    },
+    {
+      "file": ".cache/sources/law-loi-constitutionnelle-n-2024-200-du-8-mars-2024.html",
+      "url": "https://www.conseil-constitutionnel.fr/loi-constitutionnelle-n-2024-200-du-8-mars-2024",
+      "bytes": 43191,
+      "sha256": "08cbce938b9c97dd353672f9bb538a58df739911d32fdf946378944c1395f54e"
+    }
+  ],
+  "versions": [
+    {
+      "date": "1958-10-04",
+      "legi_date": "1958-10-05",
+      "file": "data/versions/1958-10-04.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 53428,
+      "sha256": "0dd071e8c12d38f0704ea37a308fbd87bbf32cfaa675a6eb3234ac7a68e52e51"
+    },
+    {
+      "date": "1960-06-08",
+      "legi_date": "1960-06-08",
+      "file": "data/versions/1960-06-08.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 54218,
+      "sha256": "357c75fefe2e0d08b794fbd1fc7cefee40c3be4b835f3f9ae5ab80c043360059"
+    },
+    {
+      "date": "1962-11-09",
+      "legi_date": "1962-11-09",
+      "file": "data/versions/1962-11-09.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 53295,
+      "sha256": "70948254aadbf5e34a9e51f96d71c0cbd9363ada42eb2d98d061cf2886b2ea1b"
+    },
+    {
+      "date": "1963-12-31",
+      "legi_date": "1963-12-31",
+      "file": "data/versions/1963-12-31.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 53387,
+      "sha256": "e3b5d3683c64311c05a2930bcfe4b37d918e4c94e22357b7c6bdc1ca87349d8f"
+    },
+    {
+      "date": "1974-10-30",
+      "legi_date": "1974-10-30",
+      "file": "data/versions/1974-10-30.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 53450,
+      "sha256": "d70103297bb693003585065d6483f7090cd7d775f6720b75472e19bd375f7281"
+    },
+    {
+      "date": "1976-06-19",
+      "legi_date": "1976-06-19",
+      "file": "data/versions/1976-06-19.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 55030,
+      "sha256": "8a00754190ef8b1815ea0d01ceece04b516a51eaec57afa4ffd2f071ac6c7207"
+    },
+    {
+      "date": "1992-06-26",
+      "legi_date": "1992-06-26",
+      "file": "data/versions/1992-06-26.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 57554,
+      "sha256": "7860ac6831045c97fb82e73529a71e4ef19a4ebec22d3c639a65aeda06fb59c3"
+    },
+    {
+      "date": "1993-07-28",
+      "legi_date": "1993-07-28",
+      "file": "data/versions/1993-07-28.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 60418,
+      "sha256": "87a70ad776ec75ccbc9b52c6a188e75b1fb1a10d3955da656c75fdf8dabec401"
+    },
+    {
+      "date": "1993-11-26",
+      "legi_date": "1993-11-26",
+      "file": "data/versions/1993-11-26.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 61140,
+      "sha256": "02c35b6fe4c02f32601594031c6e6e663b4c9cae21f40ebd5391e2c5a4acb802"
+    },
+    {
+      "date": "1995-08-05",
+      "legi_date": "1995-08-05",
+      "file": "data/versions/1995-08-05.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 51078,
+      "sha256": "fc6d30d3ddb6650cdd341685714a75bb3d2c7633307b878bb564d7ecabd78a4c"
+    },
+    {
+      "date": "1996-02-23",
+      "legi_date": "1996-02-23",
+      "file": "data/versions/1996-02-23.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 52462,
+      "sha256": "af114cc53443584f86f2f2333add63fb57095a3a66efd0cff3e6b6f9fa461c5e"
+    },
+    {
+      "date": "1998-07-21",
+      "legi_date": "1998-07-21",
+      "file": "data/versions/1998-07-21.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 54638,
+      "sha256": "7589a743b45022b1919cdb39e3e3866a9ec352dd8987a62bb5cae06b9fb680a4"
+    },
+    {
+      "date": "1999-01-26",
+      "legi_date": "1999-01-26",
+      "file": "data/versions/1999-01-26.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 55105,
+      "sha256": "8c1fd83b23699271003300aeed7d2340916fb7d4106d8af1e7b118275be224a3"
+    },
+    {
+      "date": "1999-07-09",
+      "legi_date": "1999-07-09",
+      "file": "data/versions/1999-07-09.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 55600,
+      "sha256": "3e23a95c0b943c1b2f1309299a8b54209859b11505559ae831da02fc4f4b6d1a"
+    },
+    {
+      "date": "2000-10-03",
+      "legi_date": "2000-10-03",
+      "file": "data/versions/2000-10-03.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 55600,
+      "sha256": "93a6c9da68ed48adfbedecf98511cc9ee4431d7f5ff3e6fab837592dd269664f"
+    },
+    {
+      "date": "2003-03-26",
+      "legi_date": "2003-03-26",
+      "file": "data/versions/2003-03-26.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 55749,
+      "sha256": "1c5183eacadca7015894bff1392ed1b3bb04c5fc341d0ebf4f61f3f9c7d82949"
+    },
+    {
+      "date": "2003-03-29",
+      "legi_date": "2003-03-29",
+      "file": "data/versions/2003-03-29.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 66536,
+      "sha256": "a3cb6fa1f3c1610b4f66f47e078f1d95dd854e98b933229ec6acc48a2ce8f755"
+    },
+    {
+      "date": "2005-03-02",
+      "legi_date": "2005-03-02",
+      "file": "data/versions/2005-03-02.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 67154,
+      "sha256": "1a7898d76940c981948da66b63220ae06f9c8c51ff841c95b31c6538d1e49196"
+    },
+    {
+      "date": "2007-02-24",
+      "legi_date": "2007-02-24",
+      "file": "data/versions/2007-02-24.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 68603,
+      "sha256": "811d0b2eb6e434b3dd4045d52cdfc6508a9c037afe8416b374a33c730ac37ba0"
+    },
+    {
+      "date": "2008-02-06",
+      "legi_date": "2008-02-06",
+      "file": "data/versions/2008-02-06.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 68670,
+      "sha256": "df0c0f97c65ca64e79738d77d7c556f6a4d9a8d6c6543032f45f926c0448afa6"
+    },
+    {
+      "date": "2008-07-25",
+      "legi_date": "2008-07-25",
+      "file": "data/versions/2008-07-25.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 81051,
+      "sha256": "a4a1a1c7f6526be7b2c97b791f98064b9187e492019cb4c4c25f29133faba7f3"
+    },
+    {
+      "date": "2009-03-01",
+      "legi_date": "2009-03-01",
+      "file": "data/versions/2009-03-01.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 85016,
+      "sha256": "fc86027797c765e3b1883d57b76f91c9b8d70beab69125e60e736f78ba5fbb3e"
+    },
+    {
+      "date": "2009-12-01",
+      "legi_date": "2009-12-01",
+      "file": "data/versions/2009-12-01.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 85763,
+      "sha256": "6bd509e276cd5662a9557800b5803c897fcc69439c3eee5248e652293998909b"
+    },
+    {
+      "date": "2024-03-10",
+      "legi_date": "2024-03-10",
+      "file": "data/versions/2024-03-10.json",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+      "bytes": 85920,
+      "sha256": "f12d5881b8ceebc6c0930773cd95a6e518d2200ee6845e48621e355360a126e5"
+    }
+  ],
+  "extracts": [
+    {
+      "file": "data/current.json",
+      "bytes": 84126,
+      "sha256": "56ef5f4b57fbc0777be3543d8f3bdc85cc842f40f899cc9f5a573360f9fd4baf"
+    },
+    {
+      "file": "data/references.json",
+      "bytes": 12405,
+      "sha256": "3b9abd3442b868ff5c510e46ab750c911fcc8042eb248175f979d957627b54aa"
+    },
+    {
+      "file": "data/revisions.json",
+      "bytes": 7479,
+      "sha256": "da2cc2b74ffa3823bec5c34dc10b70dd12bba09e22950bd05a30d1d4f2bd56f2"
+    },
+    {
+      "file": "data/never-effective.json",
+      "bytes": 4671,
+      "sha256": "5fe35790c602292f234163bac3ec4510381d0acaa1ea2cabab36a695bbe9b5cc"
+    },
+    {
+      "file": "data/original-apparatus.json",
+      "bytes": 891,
+      "sha256": "1074388c275c5bf1b5cc8e933c9ef733f8569b5c0d08980ef67e8318a1a7d9aa"
+    }
+  ]
+}

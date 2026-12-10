@@ -338,32 +338,32 @@
       "legi_date": "2008-07-25",
       "file": "data/versions/2008-07-25.json",
       "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
-      "bytes": 81051,
-      "sha256": "a4a1a1c7f6526be7b2c97b791f98064b9187e492019cb4c4c25f29133faba7f3"
+      "bytes": 81091,
+      "sha256": "0411d44e3dd9c7c7dfe979e0cd6b4b1eb2a2a7997cb48226b12457aea3defcf2"
     },
     {
       "date": "2009-03-01",
       "legi_date": "2009-03-01",
       "file": "data/versions/2009-03-01.json",
       "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
-      "bytes": 85016,
-      "sha256": "fc86027797c765e3b1883d57b76f91c9b8d70beab69125e60e736f78ba5fbb3e"
+      "bytes": 85074,
+      "sha256": "837c612f05ae3b444791e9eced00cdeed2b21b833e7468f776bfe177618f509a"
     },
     {
       "date": "2009-12-01",
       "legi_date": "2009-12-01",
       "file": "data/versions/2009-12-01.json",
       "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
-      "bytes": 85763,
-      "sha256": "6bd509e276cd5662a9557800b5803c897fcc69439c3eee5248e652293998909b"
+      "bytes": 85819,
+      "sha256": "9c873093c436f5cfd81836fc28c7f335a7f6b5d2b1ded8d894887ebc31b980b7"
     },
     {
       "date": "2024-03-10",
       "legi_date": "2024-03-10",
       "file": "data/versions/2024-03-10.json",
       "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
-      "bytes": 85920,
-      "sha256": "f12d5881b8ceebc6c0930773cd95a6e518d2200ee6845e48621e355360a126e5"
+      "bytes": 85974,
+      "sha256": "6862ea28bcb5265f27af23de0ba95e72b12e8e19e97941b2f068bcc1901cc811"
     }
   ],
   "extracts": [
@@ -378,6 +378,11 @@
       "sha256": "3b9abd3442b868ff5c510e46ab750c911fcc8042eb248175f979d957627b54aa"
     },
     {
+      "file": "data/instruments.json",
+      "bytes": 2851,
+      "sha256": "502c535cb6bf62539f04f748cea99350eb09260d8a30448d38ab7187a93c5b63"
+    },
+    {
       "file": "data/revisions.json",
       "bytes": 7479,
       "sha256": "da2cc2b74ffa3823bec5c34dc10b70dd12bba09e22950bd05a30d1d4f2bd56f2"
@@ -386,6 +391,11 @@
       "file": "data/never-effective.json",
       "bytes": 4671,
       "sha256": "5fe35790c602292f234163bac3ec4510381d0acaa1ea2cabab36a695bbe9b5cc"
+    },
+    {
+      "file": "data/original-senat.json",
+      "bytes": 47503,
+      "sha256": "406fbb821cbea25d471019915b262a26f68b44b034effbc090b7b6f43078df0a"
     },
     {
       "file": "data/original-apparatus.json",

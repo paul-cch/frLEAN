@@ -14,7 +14,7 @@ from pathlib import Path
 from urllib.parse import urljoin
 
 from sources import (BLOC, CACHE, CONSEIL, DATA, LEGI_ID, LEGI_MEMBER, LEGI_START, ORIGINAL, ROOT,
-                     Legi, conseil_blocks, conseil_current, digest, dump, xml_text)
+                     Legi, conseil_blocks, conseil_current, digest, dump, senate_original, xml_text)
 
 ARCHIVE = "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz"
 ARCHIVE_DATE = "2026-11-08"
@@ -44,11 +44,14 @@ def download(url: str, dest: Path, refresh: bool = False) -> dict:
     return {"file": str(dest.relative_to(ROOT)), "url": url, **digest(dest)}
 
 
-def extract_archive(archive: Path) -> Legi:
-    with tempfile.TemporaryDirectory(dir=CACHE) as scratch:
-        subprocess.run(["tar", "-xzf", str(archive), "-C", scratch, "--wildcards",
-                        LEGI_MEMBER + "/*"], check=True)
-        return Legi(Path(scratch) / LEGI_MEMBER)
+def extract_archive(archive: Path, sha256: str) -> Legi:
+    extracted = CACHE / ("legi-" + sha256)
+    if not extracted.exists():
+        with tempfile.TemporaryDirectory(dir=CACHE) as scratch:
+            subprocess.run(["tar", "-xzf", str(archive), "-C", scratch, "--wildcards",
+                            LEGI_MEMBER + "/*"], check=True)
+            (Path(scratch) / LEGI_MEMBER).rename(extracted)
+    return Legi(extracted)
 
 
 def get_conseil(refresh: bool) -> tuple[list[dict], list[dict], list[dict]]:
@@ -80,6 +83,24 @@ def get_conseil(refresh: bool) -> tuple[list[dict], list[dict], list[dict]]:
     return web_entries, revisions, references
 
 
+def instrument_passages(revisions: list[dict]) -> list[dict]:
+    selected = [
+        ("route1960", "60-525", "Adoptée par le Parlement et le Sénat de la Communauté"),
+        ("decree1962", "62-1292", "Le projet de loi annexé au présent décret sera soumis au référendum"),
+        ("commencement1993", "93-952", "entreront en vigueur à la date de publication des lois organiques"),
+        ("commencement2008", "2008-724", "II. ― Les articles 41, 42, 43"),
+    ]
+    instruments = []
+    for identifier, number, fragment in selected:
+        url = next(row["url"] for row in revisions if row["number"] == number)
+        path = CACHE / ("law-" + url.rsplit("/", 1)[-1] + ".html")
+        matches = [block["text"] for block in conseil_blocks(path) if fragment in block["text"]]
+        if len(matches) != 1:
+            raise ValueError(f"No unique official passage for {identifier}")
+        instruments.append({"id": identifier, "related_revision": number, "url": url, "text": matches[0]})
+    return instruments
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--refresh-web", action="store_true", help="Download fresh Conseil and Sénat pages")
@@ -87,7 +108,7 @@ def main() -> None:
     archive = CACHE / "legi.tar.gz"
     archived = download(ARCHIVE, archive)
     print(f"Extracting {LEGI_ID} from the DILA archive", flush=True)
-    legi = extract_archive(archive)
+    legi = extract_archive(archive, archived["sha256"])
     web_entries, revisions, references = get_conseil(args.refresh_web)
 
     editions = []
@@ -101,8 +122,10 @@ def main() -> None:
     outputs = {
         "current": conseil_current(CACHE / "current.html"),
         "references": references,
+        "instruments": instrument_passages(revisions),
         "revisions": revisions,
         "never-effective": legi.excluded(),
+        "original-senat": senate_original(CACHE / "original_senat.html"),
         "original-apparatus": {tag.lower(): xml_text(legi.version.find(f"{tag}/CONTENU"))
                                for tag in ("VISAS", "SIGNATAIRES")},
     }

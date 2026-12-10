@@ -152,7 +152,7 @@ def xml_text(node: ET.Element) -> str:
             case "br":
                 pieces.append("\n")
             case "p":
-                pieces.extend(("\n\n", "".join(child.itertext()), "\n\n"))
+                pieces.extend(("\n\n", xml_text(child), "\n\n"))
             case _:
                 raise ValueError(f"Unexpected LEGI text tag: {child.tag}")
         tail = child.tail or ""
@@ -207,3 +207,50 @@ class Legi:
         rows = walk(self.struct.find("STRUCT"))
         validate(rows)
         return rows
+
+
+def senate_original(path: Path) -> list[dict]:
+    """Extract the Sénat transcription of the 5 October 1958 Journal officiel."""
+
+    class Fragment(HTMLParser):
+        def __init__(self) -> None:
+            super().__init__()
+            self.parts: list[str] = []
+
+        def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+            if tag == "br":
+                self.parts.append("\n")
+
+        def handle_endtag(self, tag: str) -> None:
+            if tag == "p":
+                self.parts.append("\n\n")
+
+        def handle_data(self, data: str) -> None:
+            self.parts.append(data)
+
+    def plain(html: str) -> str:
+        fragment = Fragment()
+        fragment.feed(html)
+        fragment.close()
+        lines = (re.sub(r"[^\S\n]+", " ", line).strip()
+                 for line in "".join(fragment.parts).split("\n"))
+        return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+
+    html = path.read_text(encoding="utf-8").split("<strong>CONSTITUTION DE LA RÉPUBLIQUE</strong>", 1)[1]
+    html = html.split("Fait à Paris, le 4 octobre 1958.", 1)[0]
+    matches = list(re.finditer(r'<a [^>]+name="(Pr|[IVX]+|a\d+)"[^>]*></a>', html))
+    ends = [m.start() for m in matches[1:]] + [len(html)]
+    rows = []
+    for match, end in zip(matches, ends, strict=True):
+        name = match[1]
+        chunk = html[match.end():end]
+        if name == "Pr":
+            rows.append({"id": "preamble", "text": plain(chunk.split("</h4>", 1)[1])})
+        elif name.startswith("a"):
+            rows.append({"id": name, "text": plain(re.split(r"</strong>|</b>", chunk, maxsplit=1)[1])})
+        else:
+            rows.append({"id": "title_" + name, "text": plain(chunk.split("</h4>", 1)[0])})
+    if len(rows) != 108:
+        raise ValueError(f"Incomplete Sénat original text, found {len(rows)} provisions")
+    validate(rows)
+    return rows

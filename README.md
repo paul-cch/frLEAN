@@ -1,64 +1,65 @@
-# frLEAN
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo-light.svg" width="360" alt="frLEAN">
+  </picture>
+</p>
 
-The French Constitution of 4 October 1958 as a Lean 4 program. Lean's kernel
-replays **370 edits across 24 dated versions**, covering all **25 revision
-laws**. It then checks the result byte for byte against the current integral
-text published by the Conseil constitutionnel. [Corpus and proof details](docs/REFERENCE.md)
+<h1 align="center">frLEAN</h1>
 
-The replay starts from DILA's 1958 transcription with corrections verified
-against the 5 October 1958 *Journal officiel*, issue 234. The source record
-gives the printed pages and the readings used to resolve differences.
-[Original issue facsimile](https://archive.org/details/sim_journal-officiel-de-la-republique-francaise_1958-10-05_234)
-· [1958 readings](data/original-jorf.json)
+<p align="center">
+  The French Constitution of 4 October 1958 and every revision, checked in <a href="https://lean-lang.org">Lean</a>.
+</p>
 
-## What the text says
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tiles-dark.svg">
+  <img src="assets/tiles-light.svg" width="840" alt="Spent text share, revision laws, dated versions and checked edits">
+</picture>
 
-| Provision | Checked in Lean | Reading |
-| --- | --- | --- |
-| **Art. 89** | Both chambers must vote « en termes identiques ». The Congrès threshold is « trois cinquièmes des suffrages exprimés ». | The approval model allows either initiative to go to referendum. It limits the Congrès option to a government project submitted by the President. [Amendment model](FrLEAN/Model/Amendment.lean) |
-| **Arts. 11 and 6, 1962** | The referendum decree invokes « l'article 11 de la Constitution ». The resulting Art. 6 reads « élu pour sept ans au suffrage universel direct ». | Charles de Gaulle used Art. 11 for this revision. The theorem establishes the documented route and change in wording. [Official decree extract](data/instruments.json) |
-| **Art. 16** | The 2008 edition adds referral « Après trente jours » and review « de plein droit » at sixty days and beyond. The original emergency conditions and dissolution bar are also quoted. | These are review thresholds. The text describes a public opinion on whether the conditions still hold. [Emergency powers](FrLEAN/Cases/Emergency.lean) |
-| **Art. 49.3** | From 1 March 2009, the text names finance and social security financing bills and allows « un autre projet ou une proposition de loi par session ». | The session model allows one use in the other-bill category. The censure provision remains in the same paragraph. [Confidence motions](FrLEAN/Cases/Confidence.lean) |
-| **Communauté and New Caledonia** | The Communauté title moved from XII to XIII in 1993 and disappeared in 1995. Art. 1 loses « Communauté ». Today's Art. 76 still reads « avant le 31 décembre 1998 ». | The Art. 76 deadline has passed. Art. 77 still sets out what the organic law determines, and Art. 72-3 still points to Title XIII. [Transitional provisions](FrLEAN/Cases/Transitional.lean) |
-| **Préambule and Art. 34** | The Préambule names the 1789 declaration, the 1946 preamble and the 2004 environmental charter. In 2024, Art. 34 gained « la liberté garantie à la femme d’avoir recours à une interruption volontaire de grossesse ». | The three cited texts are included in full, with sample quotations verified by Lean. [Rights and references](FrLEAN/Cases/Rights.lean) |
+## What is wrong with it
 
-The quotations and their dates are in [data/findings.json](data/findings.json).
-The findings distinguish the wording, the behavior of the models and historical
-interpretation. frLEAN is for research and education and provides no legal advice.
+### It still calls a vote that already happened
+
+Article 76 calls the people of New Caledonia to vote on the Nouméa Accord « avant le 31 décembre 1998 ». It still specifies eligibility and how to organize the ballot. The Conseil constitutionnel records that the consultation took place on 8 November 1998 and approved the accord. **Read** · [Article 76](FrLEAN/Cases/Transitional.lean) · [Decision 99-410 DC](https://www.conseil-constitutionnel.fr/decision/1999/99410DC.htm)
+
+Article 77 still uses the electoral table drawn up for that ballot to define the electorate for New Caledonia’s assemblies. The spent-text count covers the completed consultation in Article 76. It leaves out Article 77 and the rest of Title XIII. **Lean** for the wording · [Title XIII](data/current.json)
+
+<!-- spent-summary:start -->
+<!-- spent-summary:end -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/text-dark.svg">
+  <img src="assets/text-light.svg" width="840" alt="Share of the text classified as spent and share of current words by reform era">
+</picture>
+
+### Its procedures have sharp edges
+
+- **A revision took the ordinary referendum route.** Article 89 requires identical votes in both chambers. The 1962 decree invoked Article 11, and the resulting Article 6 switched to direct presidential election. The decree and the change in wording are checked in Lean. The legality of reusing that route is a question of interpretation. [Amendment model](FrLEAN/Model/Amendment.lean)
+- **Emergency review has dates. The text gives no fixed end date.** Article 16 adds review on referral after thirty days and review by operation of law at sixty. The Conseil checks whether the conditions still hold and issues a public opinion. **Lean** · [Emergency powers](FrLEAN/Cases/Emergency.lean)
+- **The session limit in Article 49.3 depends on the bill.** The text sets aside finance and social security financing bills, then allows « un autre projet ou une proposition de loi par session ». **Lean** · [Confidence motions](FrLEAN/Cases/Confidence.lean)
+- **The same article number changed jobs.** Article 77 was part of the former Communauté title, disappeared in 1995 and returned in 1998 under New Caledonia. Article 1 lost its own Communauté wording in 1995. **Lean** · [Transitional provisions](FrLEAN/Cases/Transitional.lean)
+
+**Lean** means the kernel verifies the cited wording or a stated model property. **Read** means the quotation is checked and the finding depends on interpretation or an event outside the Constitution. The French corpus yielded fewer findings than chiLEAN. This project is for research and education and provides no legal advice.
 
 ## How it works
 
-1. [tools/fetch.py](tools/fetch.py) downloads the DILA LEGI stock and the Conseil's
-   current text, revision pages and cited texts. It also checks the facsimile's
-   hash and records the sources for the dated versions. [Source manifest](data/MANIFEST.json)
-2. [tools/parse.py](tools/parse.py) diffs consecutive versions into article-level
-   creations, splices and repeals. It applies the verified 1958 readings, folds
-   eight typography-only transitions and records current edition differences. [Edition gaps](docs/GAPS.md)
-3. [tools/gen_lean.py](tools/gen_lean.py) emits Lean definitions whose text
-   elaborates to UTF-8 byte counts and base-256 natural numbers. The kernel checks
-   each splice and every dated checkpoint. [Replay theorem](FrLEAN/Constitution.lean)
-4. The kernel rejects **2,005 of 2,005** historical mutations and **72 of 72**
-   mutations of the current-edition adjustments. Historical mutations include
-   omissions, duplication, date shifts, offset shifts and changed bytes. [Mutation proofs](FrLEAN/MutationReport.lean)
+DILA’s dated versions supply the history. Readings checked against the original *Journal officiel* correct the starting text. The parser turns changes into exact UTF-8 splices. Lean checks the dated checkpoints, replays the splices and proves byte equality with the current Conseil constitutionnel edition. Mutations test whether a damaged history gets rejected. [Technical reference](docs/REFERENCE.md)
 
 ## Run it
 
-You need [elan](https://github.com/leanprover/elan), Python 3.11+ and
-[ripgrep](https://github.com/BurntSushi/ripgrep).
+With elan, Python and ripgrep installed, run:
 
 ```bash
 lake build
 bash tools/audit.sh
 ```
 
-The build and audit use the committed corpus and run offline once the pinned
-toolchain is installed. The audit checks generated files, rejects `sorry` and
-`native_decide`, and verifies that proof dependencies use only Lean's standard
-axioms. [Reference](docs/REFERENCE.md)
+The build and audit run offline once the pinned Lean toolchain is installed. [Source manifest](data/MANIFEST.json)
+
+## How it was made
+
+frLEAN adapts the design and parts of the kernel of [chiLEAN / LeanCarta](https://github.com/maria-rcks/chiLEAN), which follows [leanvidhan](https://github.com/Kuberwastaken/leanvidhan). The text keeps the wording of the official editions and records editorial differences and deferred commencement dates. [Source gaps](docs/GAPS.md)
 
 ## Sources and license
 
-The code is [Apache-2.0](LICENSE). The official French constitutional texts are
-public domain. frLEAN adapts the design and parts of the kernel of
-[chiLEAN / LeanCarta](https://github.com/maria-rcks/chiLEAN), which follows
-[leanvidhan](https://github.com/Kuberwastaken/leanvidhan). [Attribution and source licenses](NOTICE)
+Code and proofs are [Apache-2.0](LICENSE). The official French constitutional texts are public domain. The corpus uses DILA LEGI, the Conseil constitutionnel, the Sénat and the original *Journal officiel* facsimile. [Attribution and source licenses](NOTICE)

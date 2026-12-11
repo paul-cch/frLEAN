@@ -33,7 +33,10 @@ def export_corpus() -> dict:
     }
 
 
-def page(stats: dict, original: str) -> str:
+def page(corpus: dict) -> str:
+    stats = corpus["stats"]
+    original = corpus["original"]
+    grades = {finding["id"]: finding["grade"] for finding in corpus["findings"]}
     facsimile = load(DATA / "original-jorf.json")["facsimile"]
     facsimile_url = escape(facsimile["item_url"])
     first_page = facsimile["constitution_pages"][0]
@@ -61,7 +64,7 @@ def page(stats: dict, original: str) -> str:
       <a class="brand" href="./" aria-label="frLEAN home">fr<strong>LEAN</strong></a>
       <nav aria-label="Main">
         <a href="#reader">Reader</a>
-        <a href="#findings">Findings</a>
+        <a href="#highlights">Findings</a>
         <a href="https://github.com/paul-cch/frLEAN">GitHub <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
@@ -81,6 +84,54 @@ def page(stats: dict, original: str) -> str:
           <a href="{facsimile_url}"><cite lang="fr">Journal officiel</cite> · 5 October 1958 · p. {first_page} <span aria-hidden="true">↗</span></a>
         </figcaption>
       </figure>
+    </section>
+    <section id="highlights" aria-labelledby="highlights-title">
+      <div class="highlights-head">
+        <h2 id="highlights-title">Highlights</h2>
+        <a href="#findings">Full findings and evidence <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="highlights-grid">
+        <article class="highlight highlight-lead">
+          <div class="highlight-meta">
+            <a href="?article=a76#reader">Article 76</a>
+            <span class="tag">{grades["noumea-ballot"]}</span>
+          </div>
+          <h3>The Constitution still calls for a vote before 31 December 1998</h3>
+          <p>New Caledonia approved the Nouméa Accord in that vote on 8 November 1998. Article 76 accounts for all <strong>{stats["spent_words"]} words</strong> frLEAN classifies as spent, or <strong>{stats["spent_share"]:.2%}</strong> of the current text.</p>
+        </article>
+        <article class="highlight">
+          <div class="highlight-meta">
+            <a href="?article=a11&amp;date={original}#reader">Article 11</a>
+            <span class="tag">{grades["referendum-route"]}</span>
+          </div>
+          <h3>De Gaulle changed how France elects its president</h3>
+          <p>The 1962 referendum used Article 11 to introduce direct election. Under <a href="?article=a89#reader">Article 89</a>, both houses must pass identical wording for a revision. The Conseil declined to review the referendum law.</p>
+        </article>
+        <article class="highlight">
+          <div class="highlight-meta">
+            <a href="?article=a16#reader">Article 16</a>
+            <span class="tag">{grades["emergency-review"]}</span>
+          </div>
+          <h3>Day 60 triggers a review of emergency powers</h3>
+          <p>The Conseil can be asked to review after 30 days and reviews automatically at 60 days. The text sets no fixed end date for the powers.</p>
+        </article>
+        <article class="highlight">
+          <div class="highlight-meta">
+            <a href="?article=a49#reader">Article 49.3</a>
+            <span class="tag">{grades["session-limit"]}</span>
+          </div>
+          <h3>The one-bill limit has a major exception</h3>
+          <p>Finance bills and social security financing bills sit outside the limit of one other bill per parliamentary session.</p>
+        </article>
+        <article class="highlight">
+          <div class="highlight-meta">
+            <a href="?article=a77#reader">Article 77</a>
+            <span class="tag">{grades["reused-title"]}</span>
+          </div>
+          <h3>Article 77 came back with a different job</h3>
+          <p>It belonged to the former French Community, was repealed in 1995, and returned in 1998 as a provision on New Caledonia.</p>
+        </article>
+      </div>
     </section>
     <section id="reader" aria-labelledby="reader-title">
       <h2 id="reader-title">Reader</h2>
@@ -118,7 +169,6 @@ def page(stats: dict, original: str) -> str:
     </section>
     <section id="findings" aria-labelledby="findings-title">
       <h2 id="findings-title">Findings</h2>
-      <p class="finding-lead"><strong>{stats['spent_share']:.2%}</strong> of the current text is classified as spent. <a href="?article=a76#reader">Article 76</a> still calls for the vote that approved the Nouméa Accord in 1998.</p>
       <p class="muted"><strong>Lean</strong> marks proofs of wording or model properties. <strong>Read</strong> marks readings supported by checked quotations.</p>
       <div id="findings-list" class="findings-list"></div>
     </section>
@@ -136,7 +186,7 @@ def main() -> None:
     corpus = export_corpus()
     output = SITE / "dist"
     output.mkdir(exist_ok=True)
-    (output / "index.html").write_text(page(corpus["stats"], corpus["original"]), encoding="utf-8")
+    (output / "index.html").write_text(page(corpus), encoding="utf-8")
     dump(output / "corpus.json", corpus)
     for name in ("engine.js", "reader.js", "style.css", "journal-officiel-1958.webp"):
         shutil.copyfile(SITE / name, output / name)

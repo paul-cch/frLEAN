@@ -165,6 +165,7 @@ The workflow deploys the static files using GitHub Pages' built-in token.
 python3 tools/fetch.py
 python3 tools/parse.py
 python3 tools/gen_lean.py
+python3 tools/readme_assets.py
 lake build
 bash tools/audit.sh
 ```

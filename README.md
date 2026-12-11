@@ -14,6 +14,8 @@
   <img src="assets/tiles-light.svg" width="840" alt="Spent text share, revision laws, dated versions and checked edits">
 </picture>
 
+[![CI](https://github.com/paul-cch/frLEAN/actions/workflows/ci.yml/badge.svg)](https://github.com/paul-cch/frLEAN/actions/workflows/ci.yml)
+
 ## What is wrong with it
 
 ### It still calls a vote that already happened
@@ -48,6 +50,8 @@ DILA’s dated versions supply the history. Readings checked against the origina
 
 ## Run it
 
+[Open the online reader](https://paul-cch.github.io/frLEAN/).
+
 You need elan, Python and ripgrep. Node runs the agreement check.
 
 ```bash
@@ -57,7 +61,7 @@ node tools/agree.mjs
 ```
 
 The agreement check builds the static site and compares JavaScript with Lean
-for every recorded date. To build and serve the reader locally, run:
+for every recorded date. Build and serve the reader locally with these commands.
 
 ```bash
 python3 site/build.py

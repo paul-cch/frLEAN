@@ -13,11 +13,11 @@ from sources import DATA, ROOT, load
 
 THEMES = {
     "light": {
-        "ink": "#173132", "muted": "#49615e", "rule": "#c7d9d4", "panel": "#f0f7f4",
+        "ink": "#173132", "muted": "#49615e", "panel": "#f0f7f4",
         "spent": "#934923", "eras": ("#264948", "#32706a", "#46897a", "#80aaa0", "#acbcb7", "#d0dbd6", "#e3c9b7"),
     },
     "dark": {
-        "ink": "#edf7f3", "muted": "#acbfba", "rule": "#3e5954", "panel": "#182927",
+        "ink": "#edf7f3", "muted": "#acbfba", "panel": "#182927",
         "spent": "#efaa7d", "eras": ("#9ed0c3", "#7bb5a7", "#5a998b", "#477c70", "#365d58", "#284541", "#8d5d42"),
     },
 }

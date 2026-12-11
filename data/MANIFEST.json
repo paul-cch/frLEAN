@@ -8,6 +8,21 @@
     "date": "2026-11-08",
     "archive_path": "legi/global/code_et_TNC_en_vigueur/TNC_en_vigueur/JORF/TEXT/00/00/00/57/13/JORFTEXT000000571356"
   },
+  "jorf_original": {
+    "publication": "Journal officiel de la République française. Lois et décrets",
+    "date": "1958-10-05",
+    "issue": 234,
+    "constitution_pages": [
+      9151,
+      9173
+    ],
+    "pdf_page_for_9151": 3,
+    "item_url": "https://archive.org/details/sim_journal-officiel-de-la-republique-francaise_1958-10-05_234",
+    "url": "https://archive.org/download/sim_journal-officiel-de-la-republique-francaise_1958-10-05_234/sim_journal-officiel-de-la-republique-francaise_1958-10-05_234.pdf",
+    "sha256": "df16147e952e014a8b29d5d4fcfb0127a92c8dcfca4eb2bffd67c4e3203561cb",
+    "file": ".cache/sources/original_jorf.pdf",
+    "bytes": 12315042
+  },
   "web": [
     {
       "file": ".cache/sources/current.html",
@@ -401,6 +416,11 @@
       "file": "data/original-apparatus.json",
       "bytes": 891,
       "sha256": "1074388c275c5bf1b5cc8e933c9ef733f8569b5c0d08980ef67e8318a1a7d9aa"
+    },
+    {
+      "file": "data/original-jorf.json",
+      "bytes": 12032,
+      "sha256": "622b4df95fd70e75ab7a03124ef105a6da69530c61cb51aec19151eaa99beba8"
     }
   ]
 }

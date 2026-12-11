@@ -68,15 +68,11 @@ def same_typography(identifier: str, old: str, new: str) -> bool:
         "a2": [('est la "', 'est "')],
         "a33": [("compte-rendu", "compte rendu")],
         "a51": [("49.A", "49. A")],
-        # The 1993 renumbering corrects a DILA transcription.
-        "a72": [("du Gouvernement à la charge", "du Gouvernement a la charge")],
         "a72_3": [("Saint-Barthélemy", "Saint Barthélemy")],
         "a88_6": [("subsidiarité.L'avis", "subsidiarité. L'avis")],
     }
     for before, after in normalization.get(identifier, []):
         old, new = old.replace(before, after), new.replace(before, after)
-    if identifier == "a91":
-        old, new = old.removesuffix("."), new.removesuffix(".")
     return typography_key(identifier, old) == typography_key(identifier, new)
 
 
@@ -148,6 +144,21 @@ def read_corpus() -> tuple[list[dict], list[dict], list[dict]]:
     return versions, current, revisions
 
 
+def corrected_legi_texts(versions: list[dict]) -> dict[str, str]:
+    """Apply the readings verified on the Journal officiel scan to named XML records."""
+    records = {row["source_id"]: row for version in versions for row in version["provisions"]}
+    corrected = {}
+    for reading in load(DATA / "original-jorf.json")["readings"]:
+        for edit in reading.get("edits", []):
+            for source_id in edit["sources"]:
+                record = records[source_id]
+                text = corrected.get(source_id, record["text"])
+                if record["id"] != reading["id"] or text.count(edit["old"]) != 1:
+                    raise ValueError(f"Original facsimile correction does not match {source_id}: {edit}")
+                corrected[source_id] = text.replace(edit["old"], edit["new"], 1)
+    return corrected
+
+
 def histories() -> dict:
     versions, current, revisions = read_corpus()
     dates = [version["date"] for version in versions]
@@ -161,9 +172,10 @@ def histories() -> dict:
     provisions = {}
     typography = []
     edition_differences = []
+    corrected = corrected_legi_texts(versions)
     for identifier in identifiers:
-        raw = [legi_body(identifier, rows[identifier]["text"]) if identifier in rows else None
-               for rows in leaf_sets]
+        raw = [legi_body(identifier, corrected.get(row["source_id"], row["text"])) if row else None
+               for row in (rows.get(identifier) for rows in leaf_sets)]
         normalized = raw.copy()
         today = live.get(identifier)
         if raw[-1] is not None and today is not None and same_typography(identifier, raw[-1], today):

@@ -4,10 +4,10 @@
     "laws": 25,
     "provisions": 140,
     "current_provisions": 126,
-    "edits": 392,
-    "typography_transitions": 5,
-    "edition_variants": 11,
-    "edition_edits": 27
+    "edits": 370,
+    "typography_transitions": 8,
+    "edition_variants": 8,
+    "edition_edits": 16
   },
   "versions": {
     "1958-10-04": [
@@ -2738,7 +2738,7 @@
   },
   "provisions": {
     "preamble": {
-      "original": "Le Peuple français proclame solennellement son attachement aux Droits de l'Homme et aux principes de la souveraineté nationale tels qu'ils sont définis par la Déclaration de 1789, confirmée et complétée par le préambule de la Constitution de 1946.\n\nEn vertu de ces principes et de celui de la libre détermination des peuples, la République offre aux territoires d'outre-mer qui manifestent la volonté d'y adhérer des institutions nouvelles fondées sur l'idéal commun de liberté, d'égalité et de fraternité et conçues en vue de leur évolution démocratique.",
+      "original": "Le Peuple français proclame solennellement son attachement aux Droits de l'Homme et aux principes de la souveraineté nationale tels qu'ils ont été définis par la Déclaration de 1789, confirmée et complétée par le préambule de la Constitution de 1946.\n\nEn vertu de ces principes et de celui de la libre détermination des peuples, la République offre aux territoires d'outre-mer qui manifestent la volonté d'y adhérer des institutions nouvelles fondées sur l'idéal commun de liberté, d'égalité et de fraternité et conçues en vue de leur évolution démocratique.",
       "edits": [
         {
           "date": "2005-03-02",
@@ -2759,16 +2759,6 @@
           "pos": 76,
           "old": "H",
           "new": "h"
-        },
-        {
-          "date": "2005-03-02",
-          "sources": [
-            "2005-205"
-          ],
-          "op": "splice",
-          "pos": 141,
-          "old": "sont",
-          "new": "ont été"
         },
         {
           "date": "2005-03-02",
@@ -3052,7 +3042,7 @@
       "latest": "Le Président de la République veille au respect de la Constitution. Il assure, par son arbitrage, le fonctionnement régulier des pouvoirs publics ainsi que la continuité de l'État.\n\nIl est le garant de l'indépendance nationale, de l'intégrité du territoire et du respect des traités."
     },
     "a6": {
-      "original": "Le Président de la République est élu pour sept ans par un collège électoral comprenant les membres du Parlement, des conseils généraux et des assemblées des territoires d'outre-mer, ainsi que les représentants élus des conseils municipaux.\n\nCes représentants sont :\n\n- le maire pour les communes de moins de 1000 habitants ;\n\n- le maire et le premier adjoint pour les communes de 1000 à 2000 habitants ;\n\n- le maire, le premier adjoint et un conseiller municipal pris dans l'ordre du tableau pour les communes de 2001 à 2500 habitants :\n\n- le maire et les deux premiers adjoints pour les communes de 2501 à 3000 habitants ;\n\n- le maire, les deux premiers adjoints et trois conseillers municipaux pris dans l'ordre du tableau pour les communes de 3001 à 6000 habitants ;\n\n- le maire, les deux premiers adjoints et six conseillers municipaux pris dans l'ordre du tableau pour les communes de 6001 à 9000 habitants ;\n\n- tous les conseillers municipaux pour les communes de plus de 9000 habitants ;\n\n- en outre, pour les communes de plus de 30000 habitants, des délégués désignés par le conseil municipal à raison de un pour 1000 habitants en sus de 30000.\n\nDans les territoires d'outre-mer de la République, font aussi partie du collège électoral les représentants élus des conseils des collectivités administratives dans les conditions déterminées par une loi organique.\n\nLa participation des Etats membres de la Communauté au collège électoral du Président de la République est fixée par accord entre la République et les Etats membres de la Communauté.\n\nLes modalités d'application du présent article sont fixées par une loi organique.",
+      "original": "Le Président de la République est élu pour sept ans par un collège électoral comprenant les membres du Parlement, des conseils généraux et des assemblées des territoires d'outre-mer, ainsi que les représentants élus des conseils municipaux.\n\nCes représentants sont :\n\n- le maire pour les communes de moins de 1000 habitants ;\n\n- le maire et le premier adjoint pour les communes de 1000 à 2000 habitants ;\n\n- le maire, le premier adjoint et un conseiller municipal pris dans l'ordre du tableau pour les communes de 2001 à 2500 habitants ;\n\n- le maire et les deux premiers adjoints pour les communes de 2501 à 3000 habitants ;\n\n- le maire, les deux premiers adjoints et trois conseillers municipaux pris dans l'ordre du tableau pour les communes de 3001 à 6000 habitants ;\n\n- le maire, les deux premiers adjoints et six conseillers municipaux pris dans l'ordre du tableau pour les communes de 6001 à 9000 habitants ;\n\n- tous les conseillers municipaux pour les communes de plus de 9000 habitants ;\n\n- en outre, pour les communes de plus de 30000 habitants, des délégués désignés par le conseil municipal à raison de un pour 1000 habitants en sus de 30000.\n\nDans les territoires d'outre-mer de la République, font aussi partie du collège électoral les représentants élus des conseils des collectivités administratives dans les conditions déterminées par une loi organique.\n\nLa participation des Etats membres de la Communauté au collège électoral du Président de la République est fixée par accord entre la République et les Etats membres de la Communauté.\n\nLes modalités d'application du présent article sont fixées par une loi organique.",
       "edits": [
         {
           "date": "1962-11-09",
@@ -3061,7 +3051,7 @@
           ],
           "op": "splice",
           "pos": 55,
-          "old": "par un collège électoral comprenant les membres du Parlement, des conseils généraux et des assemblées des territoires d'outre-mer, ainsi que les représentants élus des conseils municipaux.\n\nCes représentants sont :\n\n- le maire pour les communes de moins de 1000 habitants ;\n\n- le maire et le premier adjoint pour les communes de 1000 à 2000 habitants ;\n\n- le maire, le premier adjoint et un conseiller municipal pris dans l'ordre du tableau pour les communes de 2001 à 2500 habitants :\n\n- le maire et les deux premiers adjoints pour les communes de 2501 à 3000 habitants ;\n\n- le maire, les deux premiers adjoints et trois conseillers municipaux pris dans l'ordre du tableau pour les communes de 3001 à 6000 habitants ;\n\n- le maire, les deux premiers adjoints et six conseillers municipaux pris dans l'ordre du tableau pour les communes de 6001 à 9000 habitants ;\n\n- tous les conseillers municipaux pour les communes de plus de 9000 habitants ;\n\n- en outre, pour les communes de plus de 30000 habitants, des délégués désignés par le conseil municipal à raison de un pour 1000 habitants en sus de 30000.\n\nDans les territoires d'outre-mer de la République, font aussi partie du collège électoral les représentants élus des conseils des collectivités administratives dans les conditions déterminées par une loi organique.\n\nLa participation des Etats membres de la Communauté au collège électoral du Président de la République est fixée par accord entre la République et les Etats membres de la Communauté",
+          "old": "par un collège électoral comprenant les membres du Parlement, des conseils généraux et des assemblées des territoires d'outre-mer, ainsi que les représentants élus des conseils municipaux.\n\nCes représentants sont :\n\n- le maire pour les communes de moins de 1000 habitants ;\n\n- le maire et le premier adjoint pour les communes de 1000 à 2000 habitants ;\n\n- le maire, le premier adjoint et un conseiller municipal pris dans l'ordre du tableau pour les communes de 2001 à 2500 habitants ;\n\n- le maire et les deux premiers adjoints pour les communes de 2501 à 3000 habitants ;\n\n- le maire, les deux premiers adjoints et trois conseillers municipaux pris dans l'ordre du tableau pour les communes de 3001 à 6000 habitants ;\n\n- le maire, les deux premiers adjoints et six conseillers municipaux pris dans l'ordre du tableau pour les communes de 6001 à 9000 habitants ;\n\n- tous les conseillers municipaux pour les communes de plus de 9000 habitants ;\n\n- en outre, pour les communes de plus de 30000 habitants, des délégués désignés par le conseil municipal à raison de un pour 1000 habitants en sus de 30000.\n\nDans les territoires d'outre-mer de la République, font aussi partie du collège électoral les représentants élus des conseils des collectivités administratives dans les conditions déterminées par une loi organique.\n\nLa participation des Etats membres de la Communauté au collège électoral du Président de la République est fixée par accord entre la République et les Etats membres de la Communauté",
           "new": "au suffrage universel direct"
         },
         {
@@ -3102,7 +3092,7 @@
       "latest": "Le Président de la République est élu pour cinq ans au suffrage universel direct.\n\nNul ne peut exercer plus de deux mandats consécutifs.\n\nLes modalités d'application du présent article sont fixées par une loi organique."
     },
     "a7": {
-      "original": "L'élection du Président de la République a lieu à la majorité absolue au premier tour. Si celle-ci n'est pas obtenue, le Président de la République est élu au second tour à la majorité relative.\n\nLe scrutin est ouvert sur convocation du Gouvernement.\n\nL'élection du nouveau Président a lieu vingt jours au moins et cinquante jours au plus avant l'expiration des pouvoirs du Président en exercice.\n\nEn cas de vacance de la Présidence de la République pour quelque cause que ce soit, ou d'empêchement constaté par le Conseil constitutionnel saisi par le Gouvernement et statuant à la majorité absolue de ses membres, les fonctions du Président de la République, à l'exception de celles prévues aux articles 11 et 12 ci-dessous, sont provisoirement exercées par le Président du Sénat. En cas de vacance ou lorsque l'empêchement est déclaré définitif par le Conseil constitutionnel, le scrutin pour l'élection du nouveau Président a lieu, sauf cas de force majeure constaté par le Conseil constitutionnel, vingt jours au moins et cinquante jours au plus aprés l'ouverture de la vacance ou de la déclaration du caractère définitif de l'empêchement.",
+      "original": "L'élection du Président de la République a lieu à la majorité absolue au premier tour. Si celle-ci n'est pas obtenue, le Président de la République est élu au second tour à la majorité relative.\n\nLe scrutin est ouvert sur convocation du Gouvernement.\n\nL'élection du nouveau Président a lieu vingt jours au moins et cinquante jours au plus avant l'expiration des pouvoirs du Président en exercice.\n\nEn cas de vacance de la Présidence de la République pour quelque cause que ce soit, ou d'empêchement constaté par le Conseil constitutionnel saisi par le Gouvernement et statuant à la majorité absolue de ses membres, les fonctions du Président de la République, à l'exception de celles prévues aux articles 11 et 12 ci-dessous, sont provisoirement exercées par le Président du Sénat. En cas de vacance ou lorsque l'empêchement est déclaré définitif par le Conseil constitutionnel, le scrutin pour l'élection du nouveau Président a lieu, sauf cas de force majeure constaté par le Conseil constitutionnel, vingt jours au moins et cinquante jours au plus après l'ouverture de la vacance ou la déclaration du caractère définitif de l'empêchement.",
       "edits": [
         {
           "date": "1962-11-09",
@@ -3171,8 +3161,8 @@
           ],
           "op": "splice",
           "pos": 1343,
-          "old": "cinquante",
-          "new": "trente-cinq"
+          "old": "cinquante jours au plus aprè",
+          "new": "trente-cinq jours au plus apré"
         },
         {
           "date": "1962-11-09",
@@ -3180,19 +3170,9 @@
             "62-1292"
           ],
           "op": "splice",
-          "pos": 1405,
-          "old": "d",
-          "new": "la déclaration du caractère définitif de l'empêchement.\n\nIl ne peut être fait application ni des articles 49 et 50 ni de l'article 89 de la Constitution durant la vacance de la Présidence de la République ou durant la période qui s'écoule entr"
-        },
-        {
-          "date": "1962-11-09",
-          "sources": [
-            "62-1292"
-          ],
-          "op": "splice",
-          "pos": 1717,
+          "pos": 1464,
           "old": "",
-          "new": " du Président de la République et l'élection de son successeur"
+          "new": "\n\nIl ne peut être fait application ni des articles 49 et 50 ni de l'article 89 de la Constitution durant la vacance de la Présidence de la République ou durant la période qui s'écoule entre la déclaration du caractère définitif de l'empêchement du Président de la République et l'élection de son successeur."
         },
         {
           "date": "1976-06-19",
@@ -3416,18 +3396,8 @@
       "latest": "Le Président de la République, sur proposition du Gouvernement pendant la durée des sessions ou sur proposition conjointe des deux Assemblées, publiées au Journal Officiel, peut soumettre au référendum tout projet de loi portant sur l'organisation des pouvoirs publics, sur des réformes relatives à la politique économique, sociale ou environnementale de la nation et aux services publics qui y concourent, ou tendant à autoriser la ratification d'un traité qui, sans être contraire à la Constitution, aurait des incidences sur le fonctionnement des institutions.\n\nLorsque le référendum est organisé sur proposition du Gouvernement, celui-ci fait, devant chaque assemblée, une déclaration qui est suivie d'un débat.\n\nUn référendum portant sur un objet mentionné au premier alinéa peut être organisé à l'initiative d'un cinquième des membres du Parlement, soutenue par un dixième des électeurs inscrits sur les listes électorales. Cette initiative prend la forme d'une proposition de loi et ne peut avoir pour objet l'abrogation d'une disposition législative promulguée depuis moins d'un an.\n\nLes conditions de sa présentation et celles dans lesquelles le Conseil constitutionnel contrôle le respect des dispositions de l'alinéa précédent sont déterminées par une loi organique.\n\nSi la proposition de loi n'a pas été examinée par les deux assemblées dans un délai fixé par la loi organique, le Président de la République la soumet au référendum.\n\nLorsque la proposition de loi n'est pas adoptée par le peuple français, aucune nouvelle proposition de référendum portant sur le même sujet ne peut être présentée avant l'expiration d'un délai de deux ans suivant la date du scrutin.\n\nLorsque le référendum a conclu à l'adoption du projet ou de la proposition de loi, le Président de la République promulgue la loi dans les quinze jours qui suivent la proclamation des résultats de la consultation."
     },
     "a12": {
-      "original": "Le Président de la République peut, aprés consultation du Premier Ministre et des présidents des assemblées, prononcer la dissolution de l'Assemblée nationale.\n\nLes élections générales ont lieu vingt jours au moins et quarante jours au plus tard aprés la dissolution.\n\nL'Assemblée nationale se réunit de plein droit le deuxième jeudi qui suit son élection. Si cette réunion a lieu en dehors des périodes prévues pour les sessions ordinaires, une session est ouverte de droit pour une durée de quinze jours.\n\nIl ne peut être procédé à une nouvelle dissolution dans l'année qui suit ces élections.",
+      "original": "Le Président de la République peut, après consultation du Premier Ministre et des présidents des assemblées, prononcer la dissolution de l'Assemblée nationale.\n\nLes élections générales ont lieu vingt jours au moins et quarante jours au plus après la dissolution.\n\nL'Assemblée nationale se réunit de plein droit le deuxième jeudi qui suit son élection. Si cette réunion a lieu en dehors des périodes prévues pour les sessions ordinaires, une session est ouverte de droit pour une durée de quinze jours.\n\nIl ne peut être procédé à une nouvelle dissolution dans l'année qui suit ces élections.",
       "edits": [
-        {
-          "date": "1995-08-05",
-          "sources": [
-            "95-880"
-          ],
-          "op": "splice",
-          "pos": 41,
-          "old": "é",
-          "new": "è"
-        },
         {
           "date": "1995-08-05",
           "sources": [
@@ -3437,16 +3407,6 @@
           "pos": 69,
           "old": "M",
           "new": "m"
-        },
-        {
-          "date": "1995-08-05",
-          "sources": [
-            "95-880"
-          ],
-          "op": "splice",
-          "pos": 250,
-          "old": "tard apré",
-          "new": "aprè"
         },
         {
           "date": "1995-08-05",
@@ -3468,7 +3428,7 @@
       "latest": "Le Président de la République peut, après consultation du Premier ministre et des présidents des assemblées, prononcer la dissolution de l'Assemblée nationale.\n\nLes élections générales ont lieu vingt jours au moins et quarante jours au plus après la dissolution.\n\nL'Assemblée nationale se réunit de plein droit le deuxième jeudi qui suit son élection. Si cette réunion a lieu en dehors de la période prévue pour la session ordinaire, une session est ouverte de droit pour une durée de quinze jours.\n\nIl ne peut être procédé à une nouvelle dissolution dans l'année qui suit ces élections."
     },
     "a13": {
-      "original": "Le Président de la République signe les ordonnances et les décrets délibérés en Conseil des ministres.\n\nIl nomme aux emplois civils et militaires de l'Etat.\n\nLes conseillers d'Etat, le grand chancelier de la Légion d'honneur, les ambassadeurs et envoyés extraordinaires, les conseillers maîtres à la Cour des comptes, les préfets, les représentants du Gouvernement dans les territoires d'outre-mer, les officiers généraux, les recteurs des académies, les directeurs des administrations centrales, sont nommés en Conseil des ministres.\n\nUne loi organique détermine les autres emplois auxquels il est pourvu en conseil des ministres ainsi que les conditions dans lesquelles le pouvoir de nomination du Président de la République peut être par lui délégué pour être exercé en son nom.",
+      "original": "Le Président de la République signe les ordonnances et les décrets délibérés en Conseil des ministres.\n\nIl nomme aux emplois civils et militaires de l'Etat.\n\nLes conseillers d'Etat, le grand chancelier de la Légion d'honneur, les ambassadeurs et envoyés extraordinaires, les conseillers maîtres à la Cour des comptes, les préfets, les représentants du Gouvernement dans les territoires d'outre-mer, les officiers généraux, les recteurs des académies, les directeurs des administrations centrales sont nommés en Conseil des ministres.\n\nUne loi organique détermine les autres emplois auxquels il est pourvu en conseil des ministres ainsi que les conditions dans lesquelles le pouvoir de nomination du Président de la République peut être par lui délégué pour être exercé en son nom.",
       "edits": [
         {
           "date": "2003-03-29",
@@ -3486,7 +3446,57 @@
             "2008-724"
           ],
           "op": "splice",
-          "pos": 854,
+          "pos": 86,
+          "old": "C",
+          "new": "c"
+        },
+        {
+          "date": "2008-07-25",
+          "sources": [
+            "2008-724"
+          ],
+          "op": "splice",
+          "pos": 157,
+          "old": "E",
+          "new": "É"
+        },
+        {
+          "date": "2008-07-25",
+          "sources": [
+            "2008-724"
+          ],
+          "op": "splice",
+          "pos": 183,
+          "old": "E",
+          "new": "É"
+        },
+        {
+          "date": "2008-07-25",
+          "sources": [
+            "2008-724"
+          ],
+          "op": "splice",
+          "pos": 368,
+          "old": "E",
+          "new": "É"
+        },
+        {
+          "date": "2008-07-25",
+          "sources": [
+            "2008-724"
+          ],
+          "op": "splice",
+          "pos": 578,
+          "old": "C",
+          "new": "c"
+        },
+        {
+          "date": "2008-07-25",
+          "sources": [
+            "2008-724"
+          ],
+          "op": "splice",
+          "pos": 856,
           "old": "",
           "new": "\n\nUne loi organique détermine les emplois ou fonctions, autres que ceux mentionnés au troisième alinéa, pour lesquels, en raison de leur importance pour la garantie des droits et libertés ou la vie économique et sociale de la Nation, le pouvoir de nomination du Président de la République s'exerce après avis public de la commission permanente compétente de chaque assemblée. Le Président de la République ne peut procéder à une nomination lorsque l'addition des votes négatifs dans chaque commission représente au moins trois cinquièmes des suffrages exprimés au sein des deux commissions. La loi détermine les commissions permanentes compétentes selon les emplois ou fonctions concernés."
         }
@@ -3494,14 +3504,14 @@
       "checkpoints": [
         {
           "date": "2003-03-29",
-          "text": "Le Président de la République signe les ordonnances et les décrets délibérés en Conseil des ministres.\n\nIl nomme aux emplois civils et militaires de l'Etat.\n\nLes conseillers d'Etat, le grand chancelier de la Légion d'honneur, les ambassadeurs et envoyés extraordinaires, les conseillers maîtres à la Cour des comptes, les préfets, les représentants de l'Etat dans les collectivités d'outre-mer régies par l'article 74 et en Nouvelle-Calédonie, les officiers généraux, les recteurs des académies, les directeurs des administrations centrales, sont nommés en Conseil des ministres.\n\nUne loi organique détermine les autres emplois auxquels il est pourvu en conseil des ministres ainsi que les conditions dans lesquelles le pouvoir de nomination du Président de la République peut être par lui délégué pour être exercé en son nom."
+          "text": "Le Président de la République signe les ordonnances et les décrets délibérés en Conseil des ministres.\n\nIl nomme aux emplois civils et militaires de l'Etat.\n\nLes conseillers d'Etat, le grand chancelier de la Légion d'honneur, les ambassadeurs et envoyés extraordinaires, les conseillers maîtres à la Cour des comptes, les préfets, les représentants de l'Etat dans les collectivités d'outre-mer régies par l'article 74 et en Nouvelle-Calédonie, les officiers généraux, les recteurs des académies, les directeurs des administrations centrales sont nommés en Conseil des ministres.\n\nUne loi organique détermine les autres emplois auxquels il est pourvu en conseil des ministres ainsi que les conditions dans lesquelles le pouvoir de nomination du Président de la République peut être par lui délégué pour être exercé en son nom."
         },
         {
           "date": "2008-07-25",
-          "text": "Le Président de la République signe les ordonnances et les décrets délibérés en Conseil des ministres.\n\nIl nomme aux emplois civils et militaires de l'Etat.\n\nLes conseillers d'Etat, le grand chancelier de la Légion d'honneur, les ambassadeurs et envoyés extraordinaires, les conseillers maîtres à la Cour des comptes, les préfets, les représentants de l'Etat dans les collectivités d'outre-mer régies par l'article 74 et en Nouvelle-Calédonie, les officiers généraux, les recteurs des académies, les directeurs des administrations centrales, sont nommés en Conseil des ministres.\n\nUne loi organique détermine les autres emplois auxquels il est pourvu en conseil des ministres ainsi que les conditions dans lesquelles le pouvoir de nomination du Président de la République peut être par lui délégué pour être exercé en son nom.\n\nUne loi organique détermine les emplois ou fonctions, autres que ceux mentionnés au troisième alinéa, pour lesquels, en raison de leur importance pour la garantie des droits et libertés ou la vie économique et sociale de la Nation, le pouvoir de nomination du Président de la République s'exerce après avis public de la commission permanente compétente de chaque assemblée. Le Président de la République ne peut procéder à une nomination lorsque l'addition des votes négatifs dans chaque commission représente au moins trois cinquièmes des suffrages exprimés au sein des deux commissions. La loi détermine les commissions permanentes compétentes selon les emplois ou fonctions concernés."
+          "text": "Le Président de la République signe les ordonnances et les décrets délibérés en conseil des ministres.\n\nIl nomme aux emplois civils et militaires de l'État.\n\nLes conseillers d'État, le grand chancelier de la Légion d'honneur, les ambassadeurs et envoyés extraordinaires, les conseillers maîtres à la Cour des comptes, les préfets, les représentants de l'État dans les collectivités d'outre-mer régies par l'article 74 et en Nouvelle-Calédonie, les officiers généraux, les recteurs des académies, les directeurs des administrations centrales sont nommés en conseil des ministres.\n\nUne loi organique détermine les autres emplois auxquels il est pourvu en conseil des ministres ainsi que les conditions dans lesquelles le pouvoir de nomination du Président de la République peut être par lui délégué pour être exercé en son nom.\n\nUne loi organique détermine les emplois ou fonctions, autres que ceux mentionnés au troisième alinéa, pour lesquels, en raison de leur importance pour la garantie des droits et libertés ou la vie économique et sociale de la Nation, le pouvoir de nomination du Président de la République s'exerce après avis public de la commission permanente compétente de chaque assemblée. Le Président de la République ne peut procéder à une nomination lorsque l'addition des votes négatifs dans chaque commission représente au moins trois cinquièmes des suffrages exprimés au sein des deux commissions. La loi détermine les commissions permanentes compétentes selon les emplois ou fonctions concernés."
         }
       ],
-      "latest": "Le Président de la République signe les ordonnances et les décrets délibérés en Conseil des ministres.\n\nIl nomme aux emplois civils et militaires de l'Etat.\n\nLes conseillers d'Etat, le grand chancelier de la Légion d'honneur, les ambassadeurs et envoyés extraordinaires, les conseillers maîtres à la Cour des comptes, les préfets, les représentants de l'Etat dans les collectivités d'outre-mer régies par l'article 74 et en Nouvelle-Calédonie, les officiers généraux, les recteurs des académies, les directeurs des administrations centrales, sont nommés en Conseil des ministres.\n\nUne loi organique détermine les autres emplois auxquels il est pourvu en conseil des ministres ainsi que les conditions dans lesquelles le pouvoir de nomination du Président de la République peut être par lui délégué pour être exercé en son nom.\n\nUne loi organique détermine les emplois ou fonctions, autres que ceux mentionnés au troisième alinéa, pour lesquels, en raison de leur importance pour la garantie des droits et libertés ou la vie économique et sociale de la Nation, le pouvoir de nomination du Président de la République s'exerce après avis public de la commission permanente compétente de chaque assemblée. Le Président de la République ne peut procéder à une nomination lorsque l'addition des votes négatifs dans chaque commission représente au moins trois cinquièmes des suffrages exprimés au sein des deux commissions. La loi détermine les commissions permanentes compétentes selon les emplois ou fonctions concernés."
+      "latest": "Le Président de la République signe les ordonnances et les décrets délibérés en conseil des ministres.\n\nIl nomme aux emplois civils et militaires de l'État.\n\nLes conseillers d'État, le grand chancelier de la Légion d'honneur, les ambassadeurs et envoyés extraordinaires, les conseillers maîtres à la Cour des comptes, les préfets, les représentants de l'État dans les collectivités d'outre-mer régies par l'article 74 et en Nouvelle-Calédonie, les officiers généraux, les recteurs des académies, les directeurs des administrations centrales sont nommés en conseil des ministres.\n\nUne loi organique détermine les autres emplois auxquels il est pourvu en conseil des ministres ainsi que les conditions dans lesquelles le pouvoir de nomination du Président de la République peut être par lui délégué pour être exercé en son nom.\n\nUne loi organique détermine les emplois ou fonctions, autres que ceux mentionnés au troisième alinéa, pour lesquels, en raison de leur importance pour la garantie des droits et libertés ou la vie économique et sociale de la Nation, le pouvoir de nomination du Président de la République s'exerce après avis public de la commission permanente compétente de chaque assemblée. Le Président de la République ne peut procéder à une nomination lorsque l'addition des votes négatifs dans chaque commission représente au moins trois cinquièmes des suffrages exprimés au sein des deux commissions. La loi détermine les commissions permanentes compétentes selon les emplois ou fonctions concernés."
     },
     "a14": {
       "original": "Le Président de la République accrédite les ambassadeurs et les envoyés extraordinaires auprès des puissances étrangères ; les ambassadeurs et les envoyés extraordinaires étrangers sont accrédités auprès de lui.",
@@ -4818,7 +4828,7 @@
       "latest": "Tout projet ou proposition de loi est examiné successivement dans les deux assemblées du Parlement en vue de l'adoption d'un texte identique. Sans préjudice de l'application des articles 40 et 41, tout amendement est recevable en première lecture dès lors qu'il présente un lien, même indirect, avec le texte déposé ou transmis.\n\nLorsque, par suite d'un désaccord entre les deux assemblées, un projet ou une proposition de loi n'a pu être adopté après deux lectures par chaque assemblée ou, si le Gouvernement a décidé d'engager la procédure accélérée sans que les Conférences des présidents s'y soient conjointement opposées, après une seule lecture par chacune d'entre elles, le Premier ministre ou, pour une proposition de loi, les présidents des deux assemblées agissant conjointement, ont la faculté de provoquer la réunion d'une commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion.\n\nLe texte élaboré par la commission mixte peut être soumis par le Gouvernement pour approbation aux deux assemblées. Aucun amendement n'est recevable sauf accord du Gouvernement.\n\nSi la commission mixte ne parvient pas à l'adoption d'un texte commun ou si ce texte n'est pas adopté dans les conditions prévues à l'alinéa précédent, le Gouvernement peut, après une nouvelle lecture par l'Assemblée nationale et par le Sénat, demander à l'Assemblée nationale de statuer définitivement. En ce cas, l'Assemblée nationale peut reprendre soit le texte élaboré par la commission mixte, soit le dernier texte voté par elle, modifié le cas échéant par un ou plusieurs des amendements adoptés par le Sénat."
     },
     "a46": {
-      "original": "Les lois auxquelles la Constitution confère le caractère de lois organiques sont votées et modifiées dans les conditions suivantes :\n\nLe projet ou la proposition n'est soumis à la délibération et au vote de la première assemblée saisie qu'à l'expiration d'un délai de quinze jours après son dépôt.\n\nLa procédure de l'article 45 est applicable. Toutefois, faute d'accord entre les deux assemblées, le texte ne peut être adopté par l'Assemblée nationale en dernière lecture qu'à la majorité absolue de ses membres.\n\nLes lois organiques relatives au Sénat doivent être votées dans les mêmes termes par les deux assemblées.\n\nLes lois organiques ne peuvent être promulguées qu'après déclaration par le Conseil constitutionnel de leur conformité à la Constitution.",
+      "original": "Les lois auxquelles la Constitution confère le caractère de lois organiques sont votées et modifiées dans les conditions suivantes.\n\nLe projet ou la proposition n'est soumis à la délibération et au vote de la première assemblée saisie qu'à l'expiration d'un délai de quinze jours après son dépôt.\n\nLa procédure de l'article 45 est applicable. Toutefois, faute d'accord entre les deux assemblées, le texte ne peut être adopté par l'Assemblée nationale en dernière lecture qu'à la majorité absolue de ses membres.\n\nLes lois organiques relatives au Sénat doivent être votées dans les mêmes termes par les deux assemblées.\n\nLes lois organiques ne peuvent être promulguées qu'après déclaration par le Conseil constitutionnel de leur conformité à la Constitution.",
       "edits": [
         {
           "date": "2009-03-01",
@@ -4826,7 +4836,7 @@
             "2008-724"
           ],
           "op": "splice",
-          "pos": 167,
+          "pos": 166,
           "old": "'est",
           "new": "e peut, en première lecture, être"
         },
@@ -4836,7 +4846,7 @@
             "2008-724"
           ],
           "op": "splice",
-          "pos": 242,
+          "pos": 241,
           "old": "",
           "new": "des assemblées qu'à l'expiration des délais fixés au troisième alinéa de l'article 42. Toutefois, si la procédure accélérée a été engagée dans les conditions prévues à l'article 45, le projet ou la proposition ne peut être soumis à la délibération "
         },
@@ -4846,7 +4856,7 @@
             "2008-724"
           ],
           "op": "splice",
-          "pos": 543,
+          "pos": 542,
           "old": "qu'à",
           "new": "avant"
         }
@@ -4854,10 +4864,10 @@
       "checkpoints": [
         {
           "date": "2009-03-01",
-          "text": "Les lois auxquelles la Constitution confère le caractère de lois organiques sont votées et modifiées dans les conditions suivantes :\n\nLe projet ou la proposition ne peut, en première lecture, être soumis à la délibération et au vote des assemblées qu'à l'expiration des délais fixés au troisième alinéa de l'article 42. Toutefois, si la procédure accélérée a été engagée dans les conditions prévues à l'article 45, le projet ou la proposition ne peut être soumis à la délibération de la première assemblée saisie avant l'expiration d'un délai de quinze jours après son dépôt.\n\nLa procédure de l'article 45 est applicable. Toutefois, faute d'accord entre les deux assemblées, le texte ne peut être adopté par l'Assemblée nationale en dernière lecture qu'à la majorité absolue de ses membres.\n\nLes lois organiques relatives au Sénat doivent être votées dans les mêmes termes par les deux assemblées.\n\nLes lois organiques ne peuvent être promulguées qu'après déclaration par le Conseil constitutionnel de leur conformité à la Constitution."
+          "text": "Les lois auxquelles la Constitution confère le caractère de lois organiques sont votées et modifiées dans les conditions suivantes.\n\nLe projet ou la proposition ne peut, en première lecture, être soumis à la délibération et au vote des assemblées qu'à l'expiration des délais fixés au troisième alinéa de l'article 42. Toutefois, si la procédure accélérée a été engagée dans les conditions prévues à l'article 45, le projet ou la proposition ne peut être soumis à la délibération de la première assemblée saisie avant l'expiration d'un délai de quinze jours après son dépôt.\n\nLa procédure de l'article 45 est applicable. Toutefois, faute d'accord entre les deux assemblées, le texte ne peut être adopté par l'Assemblée nationale en dernière lecture qu'à la majorité absolue de ses membres.\n\nLes lois organiques relatives au Sénat doivent être votées dans les mêmes termes par les deux assemblées.\n\nLes lois organiques ne peuvent être promulguées qu'après déclaration par le Conseil constitutionnel de leur conformité à la Constitution."
         }
       ],
-      "latest": "Les lois auxquelles la Constitution confère le caractère de lois organiques sont votées et modifiées dans les conditions suivantes :\n\nLe projet ou la proposition ne peut, en première lecture, être soumis à la délibération et au vote des assemblées qu'à l'expiration des délais fixés au troisième alinéa de l'article 42. Toutefois, si la procédure accélérée a été engagée dans les conditions prévues à l'article 45, le projet ou la proposition ne peut être soumis à la délibération de la première assemblée saisie avant l'expiration d'un délai de quinze jours après son dépôt.\n\nLa procédure de l'article 45 est applicable. Toutefois, faute d'accord entre les deux assemblées, le texte ne peut être adopté par l'Assemblée nationale en dernière lecture qu'à la majorité absolue de ses membres.\n\nLes lois organiques relatives au Sénat doivent être votées dans les mêmes termes par les deux assemblées.\n\nLes lois organiques ne peuvent être promulguées qu'après déclaration par le Conseil constitutionnel de leur conformité à la Constitution."
+      "latest": "Les lois auxquelles la Constitution confère le caractère de lois organiques sont votées et modifiées dans les conditions suivantes.\n\nLe projet ou la proposition ne peut, en première lecture, être soumis à la délibération et au vote des assemblées qu'à l'expiration des délais fixés au troisième alinéa de l'article 42. Toutefois, si la procédure accélérée a été engagée dans les conditions prévues à l'article 45, le projet ou la proposition ne peut être soumis à la délibération de la première assemblée saisie avant l'expiration d'un délai de quinze jours après son dépôt.\n\nLa procédure de l'article 45 est applicable. Toutefois, faute d'accord entre les deux assemblées, le texte ne peut être adopté par l'Assemblée nationale en dernière lecture qu'à la majorité absolue de ses membres.\n\nLes lois organiques relatives au Sénat doivent être votées dans les mêmes termes par les deux assemblées.\n\nLes lois organiques ne peuvent être promulguées qu'après déclaration par le Conseil constitutionnel de leur conformité à la Constitution."
     },
     "a47": {
       "original": "Le Parlement vote les projets de loi de finances dans les conditions prévues par une loi organique.\n\nSi l'Assemblée nationale ne s'est pas prononcée en première lecture dans le délai de quarante jours après le dépôt d'un projet, le Gouvernement saisit le Sénat qui doit statuer dans un délai de quinze jours. Il est ensuite procédé dans les conditions prévues à l'article 45.\n\nSi le Parlement ne s'est pas prononcé dans un délai de soixante-dix jours, les dispositions du projet peuvent être mises en vigueur par ordonnance.\n\nSi la loi de finances fixant les ressources et les charges d'un exercice n'a pas été déposée en temps utile pour être promulguée avant le début de cet exercice, le Gouvernement demande d'urgence au Parlement l'autorisation de percevoir les impôts et ouvre par décret les crédits se rapportant aux services votés.\n\nLes délais prévus au présent article sont suspendus lorsque le Parlement n'est pas en session.\n\nLa Cour des comptes assiste le Parlement et le Gouvernement dans le contrôle de l'exécution des lois de finances.",
@@ -5340,7 +5350,7 @@
       "latest": "Le Conseil constitutionnel veille à la régularité des opérations de référendum prévues aux articles 11 et 89 et au titre XV. Il en proclame les résultats."
     },
     "a61": {
-      "original": "Les lois organiques, avant leur promulgation, et les règlements des assemblées parlementaires, avant leur mise en application, doivent être soumis au Conseil constitutionnel, qui se prononce sur leur conformité à la Constitution.\n\nAux mêmes fins, les lois peuvent être déférées au Conseil constitutionnel, avant leur promulgation, par le Président de la République, le Premier Ministre ou le président de l'une ou l'autre assemblée.\n\nDans les cas prévus aux deux alinéas précédents, le Conseil constitutionnel doit statuer dans le délai d'un mois. Toutefois, à la demande du Gouvernement, s'il y a urgence, ce délai est ramené à huit jours.\n\nDans ces mêmes cas, la saisine du Conseil constitutionnel suspend le délai de promulgation.",
+      "original": "Les lois organiques, avant leur promulgation, et les règlements des assemblées parlementaires, avant leur mise en application, doivent être soumis au Conseil constitutionnel qui se prononce sur leur conformité à la Constitution.\n\nAux mêmes fins, les lois peuvent être déférées au Conseil constitutionnel, avant leur promulgation, par le Président de la République, le Premier Ministre ou le président de l'une ou l'autre assemblée.\n\nDans les cas prévus aux deux alinéas précédents, le Conseil constitutionnel doit statuer dans le délai d'un mois. Toutefois, à la demande du Gouvernement, s'il y a urgence, ce délai est ramené à huit jours.\n\nDans ces mêmes cas, la saisine du Conseil constitutionnel suspend le délai de promulgation.",
       "edits": [
         {
           "date": "1974-10-30",
@@ -5348,7 +5358,7 @@
             "74-904"
           ],
           "op": "splice",
-          "pos": 389,
+          "pos": 388,
           "old": "Ministre ou le président de l'une ou l'autre assemblée",
           "new": "ministre, le Président de l'Assemblée nationale, le Président du Sénat ou soixante députés ou soixante sénateurs"
         },
@@ -5361,19 +5371,39 @@
           "pos": 44,
           "old": "",
           "new": ", les propositions de loi mentionnées à l'article 11 avant qu'elles ne soient soumises au référendum"
+        },
+        {
+          "date": "2008-07-25",
+          "sources": [
+            "2008-724"
+          ],
+          "op": "splice",
+          "pos": 505,
+          "old": "P",
+          "new": "p"
+        },
+        {
+          "date": "2008-07-25",
+          "sources": [
+            "2008-724"
+          ],
+          "op": "splice",
+          "pos": 546,
+          "old": "P",
+          "new": "p"
         }
       ],
       "checkpoints": [
         {
           "date": "1974-10-30",
-          "text": "Les lois organiques, avant leur promulgation, et les règlements des assemblées parlementaires, avant leur mise en application, doivent être soumis au Conseil constitutionnel, qui se prononce sur leur conformité à la Constitution.\n\nAux mêmes fins, les lois peuvent être déférées au Conseil constitutionnel, avant leur promulgation, par le Président de la République, le Premier ministre, le Président de l'Assemblée nationale, le Président du Sénat ou soixante députés ou soixante sénateurs.\n\nDans les cas prévus aux deux alinéas précédents, le Conseil constitutionnel doit statuer dans le délai d'un mois. Toutefois, à la demande du Gouvernement, s'il y a urgence, ce délai est ramené à huit jours.\n\nDans ces mêmes cas, la saisine du Conseil constitutionnel suspend le délai de promulgation."
+          "text": "Les lois organiques, avant leur promulgation, et les règlements des assemblées parlementaires, avant leur mise en application, doivent être soumis au Conseil constitutionnel qui se prononce sur leur conformité à la Constitution.\n\nAux mêmes fins, les lois peuvent être déférées au Conseil constitutionnel, avant leur promulgation, par le Président de la République, le Premier ministre, le Président de l'Assemblée nationale, le Président du Sénat ou soixante députés ou soixante sénateurs.\n\nDans les cas prévus aux deux alinéas précédents, le Conseil constitutionnel doit statuer dans le délai d'un mois. Toutefois, à la demande du Gouvernement, s'il y a urgence, ce délai est ramené à huit jours.\n\nDans ces mêmes cas, la saisine du Conseil constitutionnel suspend le délai de promulgation."
         },
         {
           "date": "2008-07-25",
-          "text": "Les lois organiques, avant leur promulgation, les propositions de loi mentionnées à l'article 11 avant qu'elles ne soient soumises au référendum, et les règlements des assemblées parlementaires, avant leur mise en application, doivent être soumis au Conseil constitutionnel, qui se prononce sur leur conformité à la Constitution.\n\nAux mêmes fins, les lois peuvent être déférées au Conseil constitutionnel, avant leur promulgation, par le Président de la République, le Premier ministre, le Président de l'Assemblée nationale, le Président du Sénat ou soixante députés ou soixante sénateurs.\n\nDans les cas prévus aux deux alinéas précédents, le Conseil constitutionnel doit statuer dans le délai d'un mois. Toutefois, à la demande du Gouvernement, s'il y a urgence, ce délai est ramené à huit jours.\n\nDans ces mêmes cas, la saisine du Conseil constitutionnel suspend le délai de promulgation."
+          "text": "Les lois organiques, avant leur promulgation, les propositions de loi mentionnées à l'article 11 avant qu'elles ne soient soumises au référendum, et les règlements des assemblées parlementaires, avant leur mise en application, doivent être soumis au Conseil constitutionnel qui se prononce sur leur conformité à la Constitution.\n\nAux mêmes fins, les lois peuvent être déférées au Conseil constitutionnel, avant leur promulgation, par le Président de la République, le Premier ministre, le président de l'Assemblée nationale, le président du Sénat ou soixante députés ou soixante sénateurs.\n\nDans les cas prévus aux deux alinéas précédents, le Conseil constitutionnel doit statuer dans le délai d'un mois. Toutefois, à la demande du Gouvernement, s'il y a urgence, ce délai est ramené à huit jours.\n\nDans ces mêmes cas, la saisine du Conseil constitutionnel suspend le délai de promulgation."
         }
       ],
-      "latest": "Les lois organiques, avant leur promulgation, les propositions de loi mentionnées à l'article 11 avant qu'elles ne soient soumises au référendum, et les règlements des assemblées parlementaires, avant leur mise en application, doivent être soumis au Conseil constitutionnel, qui se prononce sur leur conformité à la Constitution.\n\nAux mêmes fins, les lois peuvent être déférées au Conseil constitutionnel, avant leur promulgation, par le Président de la République, le Premier ministre, le Président de l'Assemblée nationale, le Président du Sénat ou soixante députés ou soixante sénateurs.\n\nDans les cas prévus aux deux alinéas précédents, le Conseil constitutionnel doit statuer dans le délai d'un mois. Toutefois, à la demande du Gouvernement, s'il y a urgence, ce délai est ramené à huit jours.\n\nDans ces mêmes cas, la saisine du Conseil constitutionnel suspend le délai de promulgation."
+      "latest": "Les lois organiques, avant leur promulgation, les propositions de loi mentionnées à l'article 11 avant qu'elles ne soient soumises au référendum, et les règlements des assemblées parlementaires, avant leur mise en application, doivent être soumis au Conseil constitutionnel qui se prononce sur leur conformité à la Constitution.\n\nAux mêmes fins, les lois peuvent être déférées au Conseil constitutionnel, avant leur promulgation, par le Président de la République, le Premier ministre, le président de l'Assemblée nationale, le président du Sénat ou soixante députés ou soixante sénateurs.\n\nDans les cas prévus aux deux alinéas précédents, le Conseil constitutionnel doit statuer dans le délai d'un mois. Toutefois, à la demande du Gouvernement, s'il y a urgence, ce délai est ramené à huit jours.\n\nDans ces mêmes cas, la saisine du Conseil constitutionnel suspend le délai de promulgation."
     },
     "a62": {
       "original": "Une disposition déclarée inconstitutionnelle ne peut être promulguée ni mise en application.\n\nLes décisions du Conseil constitutionnel ne sont susceptibles d'aucun recours. Elles s'imposent aux pouvoirs publics et à toutes les autorités administratives et juridictionnelles.",
@@ -5408,10 +5438,10 @@
       "latest": "Une disposition déclarée inconstitutionnelle sur le fondement de l'article 61 ne peut être promulguée ni mise en application.\n\nUne disposition déclarée inconstitutionnelle sur le fondement de l'article 61-1 est abrogée à compter de la publication de la décision du Conseil constitutionnel ou d'une date ultérieure fixée par cette décision. Le Conseil constitutionnel détermine les conditions et limites dans lesquelles les effets que la disposition a produits sont susceptibles d'être remis en cause.\n\nLes décisions du Conseil constitutionnel ne sont susceptibles d'aucun recours. Elles s'imposent aux pouvoirs publics et à toutes les autorités administratives et juridictionnelles."
     },
     "a63": {
-      "original": "Une loi organique détermine les règles d'organisation et de fonctionnement du Conseil constitutionnel, la procédure qui est suivie devant lui, et notamment les délais ouverts pour le saisir de contestations.",
+      "original": "Une loi organique détermine les règles d'organisation et de fonctionnement du Conseil constitutionnel, la procédure qui est suivie devant lui et notamment les délais ouverts pour le saisir de contestations.",
       "edits": [],
       "checkpoints": [],
-      "latest": "Une loi organique détermine les règles d'organisation et de fonctionnement du Conseil constitutionnel, la procédure qui est suivie devant lui, et notamment les délais ouverts pour le saisir de contestations."
+      "latest": "Une loi organique détermine les règles d'organisation et de fonctionnement du Conseil constitutionnel, la procédure qui est suivie devant lui et notamment les délais ouverts pour le saisir de contestations."
     },
     "title_VIII": {
       "original": "Titre VIII - DE L'AUTORITÉ JUDICIAIRE",
@@ -6006,7 +6036,7 @@
       "latest": "Titre XI - LE CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL"
     },
     "a72": {
-      "original": "Les collectivités territoriales de la République sont les communes, les départements, les territoires d'outre-mer. Toute autre collectivité territoriale est créée par la loi.\n\nCes collectivités s'administrent librement par des conseils élus et dans les conditions fixées par la loi.\n\nDans les départements et les territoires, le délégué du Gouvernement a la charge des intérêts nationaux, du contrôle administratif et du respect des lois.",
+      "original": "Les collectivités territoriales de la République sont les communes, les départements, les territoires d'outre-mer. Toute autre collectivité territoriale est créée par la loi.\n\nCes collectivités s'administrent librement par des conseils élus et dans les conditions prévues par la loi.\n\nDans les départements et les territoires, le délégué du Gouvernement a la charge des intérêts nationaux, du contrôle administratif et du respect des lois.",
       "edits": [
         {
           "date": "2003-03-29",
@@ -6035,8 +6065,18 @@
           ],
           "op": "splice",
           "pos": 652,
-          "old": "ans les conditions fixées par la loi.\n\nDans les départements et les territoires, le délégué du Gouvernement",
-          "new": "isposent d'un pouvoir réglementaire pour l'exercice de leurs compétences.\n\nDans les conditions prévues par la loi organique, et sauf lorsque sont en cause les conditions essentielles d'exercice d'une liberté publique ou d'un droit constitutionnellement garanti, les collectivités territoriales ou leurs groupements peuvent, lorsque, selon le cas, la loi ou le règlement l'a prévu, déroger, à titre expérimental et pour un objet et une durée limités, aux dispositions législatives ou réglementaires qui régissent l'exercice de leurs compétences.\n\nAucune collectivité territoriale ne peut exercer une tutelle sur une autre. Cependant, lorsque l'exercice d'une compétence nécessite le concours de plusieurs collectivités territoriales, la loi peut autoriser l'une d'entre elles ou un de leurs groupements à organiser les modalités de leur action commune.\n\nDans les collectivités territoriales de la République, le représentant de l'État, représentant de chacun des membres du Gouvernement,"
+          "old": "",
+          "new": "isposent d'un pouvoir réglementaire pour l'exercice de leurs compétences.\n\nD"
+        },
+        {
+          "date": "2003-03-29",
+          "sources": [
+            "2003-276"
+          ],
+          "op": "splice",
+          "pos": 768,
+          "old": ".\n\nDans les départements et les territoires, le délégué du Gouvernement",
+          "new": " organique, et sauf lorsque sont en cause les conditions essentielles d'exercice d'une liberté publique ou d'un droit constitutionnellement garanti, les collectivités territoriales ou leurs groupements peuvent, lorsque, selon le cas, la loi ou le règlement l'a prévu, déroger, à titre expérimental et pour un objet et une durée limités, aux dispositions législatives ou réglementaires qui régissent l'exercice de leurs compétences.\n\nAucune collectivité territoriale ne peut exercer une tutelle sur une autre. Cependant, lorsque l'exercice d'une compétence nécessite le concours de plusieurs collectivités territoriales, la loi peut autoriser l'une d'entre elles ou un de leurs groupements à organiser les modalités de leur action commune.\n\nDans les collectivités territoriales de la République, le représentant de l'État, représentant de chacun des membres du Gouvernement,"
         }
       ],
       "checkpoints": [
@@ -6692,7 +6732,7 @@
       "latest": "Titre XIII - DISPOSITIONS TRANSITOIRES RELATIVES A LA NOUVELLE-CALÉDONIE"
     },
     "a88": {
-      "original": "La République ou la Communauté peut conclure des accords avec des Etats qui désirent s'associer à elle pour développer leurs civilisations.",
+      "original": "La République ou la Communauté peuvent conclure des accords avec des Etats qui désirent s'associer à elle pour développer leurs civilisations.",
       "edits": [
         {
           "date": "1995-08-05",
@@ -6700,9 +6740,9 @@
             "95-880"
           ],
           "op": "splice",
-          "pos": 14,
-          "old": " ou la Communauté",
-          "new": ""
+          "pos": 15,
+          "old": "ou la Communauté peuven",
+          "new": "peu"
         },
         {
           "date": "1995-08-05",
@@ -6856,82 +6896,18 @@
       "latest": "Titre XV - DE L'UNION EUROPÉENNE"
     },
     "a90": {
-      "original": "La session ordinaire du Parlement est suspendue. Le mandat des membres de l’Assemblée Nationale en fonction viendra à expiration le jour de la réunion de l’Assemblée élue en vertu de la présente Constitution.\n\nLe Gouvernement, jusqu’à cette réunion, a seul autorité pour convoquer le Parlement.\n\nLe mandat des membres de l’Assemblée de l’Union Française viendra à expiration en même temps que le mandat des membres de l’Assemblée Nationale actuellement en fonction.",
+      "original": "La session ordinaire du Parlement est suspendue. Le mandat des membres de l'Assemblée nationale en fonction viendra à expiration le jour de la réunion de l'Assemblée élue en vertu de la présente Constitution.\n\nLe Gouvernement, jusqu'à cette réunion, a seul autorité pour convoquer le Parlement.\n\nLe mandat des membres de l'Assemblée de l'Union française viendra à expiration en même temps que le mandat des membres de l'Assemblée nationale actuellement en fonction.",
       "edits": [
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 75,
-          "old": "’Assemblée Nationale en fonction",
-          "new": "'Assemblée nationale en fonctions"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 159,
-          "old": "’",
-          "new": "'"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 239,
-          "old": "’",
-          "new": "'"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 332,
-          "old": "’Assemblée de l’Union F",
-          "new": "'Assemblée de l'Union f"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 433,
-          "old": "’Assemblée N",
-          "new": "'Assemblée n"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 479,
-          "old": "",
-          "new": "s"
-        },
         {
           "date": "1995-08-05",
           "sources": [
             "95-880"
           ],
           "op": "omit",
-          "old": "La session ordinaire du Parlement est suspendue. Le mandat des membres de l'Assemblée nationale en fonctions viendra à expiration le jour de la réunion de l'Assemblée élue en vertu de la présente Constitution.\n\nLe Gouvernement, jusqu'à cette réunion, a seul autorité pour convoquer le Parlement.\n\nLe mandat des membres de l'Assemblée de l'Union française viendra à expiration en même temps que le mandat des membres de l'Assemblée nationale actuellement en fonctions."
+          "old": "La session ordinaire du Parlement est suspendue. Le mandat des membres de l'Assemblée nationale en fonction viendra à expiration le jour de la réunion de l'Assemblée élue en vertu de la présente Constitution.\n\nLe Gouvernement, jusqu'à cette réunion, a seul autorité pour convoquer le Parlement.\n\nLe mandat des membres de l'Assemblée de l'Union française viendra à expiration en même temps que le mandat des membres de l'Assemblée nationale actuellement en fonction."
         }
       ],
       "checkpoints": [
-        {
-          "date": "1992-06-26",
-          "text": "La session ordinaire du Parlement est suspendue. Le mandat des membres de l'Assemblée nationale en fonctions viendra à expiration le jour de la réunion de l'Assemblée élue en vertu de la présente Constitution.\n\nLe Gouvernement, jusqu'à cette réunion, a seul autorité pour convoquer le Parlement.\n\nLe mandat des membres de l'Assemblée de l'Union française viendra à expiration en même temps que le mandat des membres de l'Assemblée nationale actuellement en fonctions."
-        },
         {
           "date": "1995-08-05",
           "text": null
@@ -6940,202 +6916,18 @@
       "latest": null
     },
     "a91": {
-      "original": "Les institutions de la République prévues par la présente Constitution seront mises en place dans le délai de quatre mois à compter de sa promulgation.\n\nCe délai est porté à six mois pour les institutions de la Communauté.\n\nLes pouvoirs du Président de la République en fonction ne viendront à expiration que lors de la proclamation des résultats de l’élection prévue par les articles 6 et 7 de la présente Constitution.\n\nLes Etats membres de la Communauté participeront à cette première élection dans les conditions découlant de leur statut à la date de la promulgation de la Constitution.\n\nLes autorités établies continueront d’exercer leurs fonctions dans ces Etats conformément aux lois et règlements applicables au moment de l’entrée en vigueur de la Constitution jusqu’à la mise en place des autorités prévues par leur nouveau régime.\n\nJusqu’à sa constitution définitive, le Sénat est formé par les membres en fonction du Conseil de la République. Les lois organiques, qui régleront la constitution définitive du Sénat devront intervenir avant le 31 juillet 1959.\n\nLes attributions conférées au Conseil Constitutionnel par les articles 58 et 59 de la Consti­tution seront exercées, jusqu’à la mise en place de ce Conseil, par une Commission composée du vice-président du Conseil d’Etat, président, du Premier Président de la Cour de Cassation et du Premier Président de la Cour des Comptes.\n\nLes peuples des Etats membres de la Communauté continuent à être représentés au Parle­ment jusqu’à l’entrée en vigueur des mesures nécessaires à l’application du titre XII.",
+      "original": "Les institutions de la République prévues par la présente Constitution seront mises en place dans le délai de quatre mois à compter de sa promulgation.\n\nCe délai est porté à six mois pour les institutions de la Communauté.\n\nLes pouvoirs du Président de la République en fonction ne viendront à expiration que lors de la proclamation des résultats de l'élection prévue par les articles 6 et 7 de la présente Constitution.\n\nLes Etats membres de la Communauté participeront à cette première élection dans les conditions découlant de leur statut à la date de la promulgation de la Constitution.\n\nLes autorités établies continueront d'exercer leurs fonctions dans ces Etats conformément aux lois et règlements applicables au moment de l'entrée en vigueur de la Constitution jusqu'à la mise en place des autorités prévues par leur nouveau régime.\n\nJusqu'à sa constitution définitive, le Sénat est formé par les membres en fonction du Conseil de la République. Les lois organiques qui régleront la constitution définitive du Sénat devront intervenir avant le 31 juillet 1959.\n\nLes attributions conférées au Conseil constitutionnel par les articles 58 et 59 de la Constitution seront exercées, jusqu'à la mise en place de ce Conseil, par une commission composée du vice-président du Conseil d'Etat, président, du Premier président de la Cour de cassation et du Premier président de la Cour des comptes.\n\nLes peuples des Etats membres de la Communauté continuent à être représentés au Parlement jusqu'à l'entrée en vigueur des mesures nécessaires à l'application du titre XII.",
       "edits": [
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 80,
-          "old": " mises",
-          "new": ""
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 283,
-          "old": "",
-          "new": "s"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 359,
-          "old": "’",
-          "new": "'"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 648,
-          "old": "’",
-          "new": "'"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 752,
-          "old": "’",
-          "new": "'"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 796,
-          "old": "’",
-          "new": "'"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 873,
-          "old": "’",
-          "new": "'"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 954,
-          "old": "",
-          "new": "s"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 1005,
-          "old": ",",
-          "new": ""
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 1145,
-          "old": "C",
-          "new": "c"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 1199,
-          "old": "­",
-          "new": ""
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 1229,
-          "old": "’",
-          "new": "'"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 1273,
-          "old": "C",
-          "new": "c"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 1325,
-          "old": "’",
-          "new": "'"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 1355,
-          "old": "Président de la Cour de Cassation et du Premier Président de la Cour des C",
-          "new": "président de la Cour de cassation et du Premier président de la Cour des c"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 1530,
-          "old": "­ment jusqu’à l’",
-          "new": "ment jusqu'à l'"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 1594,
-          "old": "’",
-          "new": "'"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 1619,
-          "old": ".",
-          "new": ""
-        },
         {
           "date": "1995-08-05",
           "sources": [
             "95-880"
           ],
           "op": "omit",
-          "old": "Les institutions de la République prévues par la présente Constitution seront en place dans le délai de quatre mois à compter de sa promulgation.\n\nCe délai est porté à six mois pour les institutions de la Communauté.\n\nLes pouvoirs du Président de la République en fonctions ne viendront à expiration que lors de la proclamation des résultats de l'élection prévue par les articles 6 et 7 de la présente Constitution.\n\nLes Etats membres de la Communauté participeront à cette première élection dans les conditions découlant de leur statut à la date de la promulgation de la Constitution.\n\nLes autorités établies continueront d'exercer leurs fonctions dans ces Etats conformément aux lois et règlements applicables au moment de l'entrée en vigueur de la Constitution jusqu'à la mise en place des autorités prévues par leur nouveau régime.\n\nJusqu'à sa constitution définitive, le Sénat est formé par les membres en fonctions du Conseil de la République. Les lois organiques qui régleront la constitution définitive du Sénat devront intervenir avant le 31 juillet 1959.\n\nLes attributions conférées au Conseil constitutionnel par les articles 58 et 59 de la Constitution seront exercées, jusqu'à la mise en place de ce Conseil, par une commission composée du vice-président du Conseil d'Etat, président, du Premier président de la Cour de cassation et du Premier président de la Cour des comptes.\n\nLes peuples des Etats membres de la Communauté continuent à être représentés au Parlement jusqu'à l'entrée en vigueur des mesures nécessaires à l'application du titre XII"
+          "old": "Les institutions de la République prévues par la présente Constitution seront mises en place dans le délai de quatre mois à compter de sa promulgation.\n\nCe délai est porté à six mois pour les institutions de la Communauté.\n\nLes pouvoirs du Président de la République en fonction ne viendront à expiration que lors de la proclamation des résultats de l'élection prévue par les articles 6 et 7 de la présente Constitution.\n\nLes Etats membres de la Communauté participeront à cette première élection dans les conditions découlant de leur statut à la date de la promulgation de la Constitution.\n\nLes autorités établies continueront d'exercer leurs fonctions dans ces Etats conformément aux lois et règlements applicables au moment de l'entrée en vigueur de la Constitution jusqu'à la mise en place des autorités prévues par leur nouveau régime.\n\nJusqu'à sa constitution définitive, le Sénat est formé par les membres en fonction du Conseil de la République. Les lois organiques qui régleront la constitution définitive du Sénat devront intervenir avant le 31 juillet 1959.\n\nLes attributions conférées au Conseil constitutionnel par les articles 58 et 59 de la Constitution seront exercées, jusqu'à la mise en place de ce Conseil, par une commission composée du vice-président du Conseil d'Etat, président, du Premier président de la Cour de cassation et du Premier président de la Cour des comptes.\n\nLes peuples des Etats membres de la Communauté continuent à être représentés au Parlement jusqu'à l'entrée en vigueur des mesures nécessaires à l'application du titre XII."
         }
       ],
       "checkpoints": [
-        {
-          "date": "1992-06-26",
-          "text": "Les institutions de la République prévues par la présente Constitution seront en place dans le délai de quatre mois à compter de sa promulgation.\n\nCe délai est porté à six mois pour les institutions de la Communauté.\n\nLes pouvoirs du Président de la République en fonctions ne viendront à expiration que lors de la proclamation des résultats de l'élection prévue par les articles 6 et 7 de la présente Constitution.\n\nLes Etats membres de la Communauté participeront à cette première élection dans les conditions découlant de leur statut à la date de la promulgation de la Constitution.\n\nLes autorités établies continueront d'exercer leurs fonctions dans ces Etats conformément aux lois et règlements applicables au moment de l'entrée en vigueur de la Constitution jusqu'à la mise en place des autorités prévues par leur nouveau régime.\n\nJusqu'à sa constitution définitive, le Sénat est formé par les membres en fonctions du Conseil de la République. Les lois organiques qui régleront la constitution définitive du Sénat devront intervenir avant le 31 juillet 1959.\n\nLes attributions conférées au Conseil constitutionnel par les articles 58 et 59 de la Constitution seront exercées, jusqu'à la mise en place de ce Conseil, par une commission composée du vice-président du Conseil d'Etat, président, du Premier président de la Cour de cassation et du Premier président de la Cour des comptes.\n\nLes peuples des Etats membres de la Communauté continuent à être représentés au Parlement jusqu'à l'entrée en vigueur des mesures nécessaires à l'application du titre XII"
-        },
         {
           "date": "1995-08-05",
           "text": null
@@ -7144,42 +6936,18 @@
       "latest": null
     },
     "a92": {
-      "original": "Les mesures législatives nécessaires à la mise en place des institutions et, jusqu'à cette mise en place, au fonctionnement des pouvoirs publics seront prises en Conseil des ministres, après avis du Conseil d'Etat, par ordonnances ayant force de loi.\n\nPendant le délai prévu à l'alinéa 1er de l'article 91, le Gouvernement est autorisé à fixer par ordonnances ayant force de loi et prises en la même forme le régime électoral des assemblées prévues par la Constitution.\n\nPendant le même délai et dans les mêmes conditions, le Gouvernement pourra également prendre en toutes matières les mesures qu'il jugera nécessaires à la vie de la nation, à la protection des citoyens ou à la sauvegarde des libertés.\n\nLa présente loi sera exécutée comme Constitution de la République et de la Communauté.",
+      "original": "Les mesures législatives nécessaires à la mise en place des institutions et, jusqu'à cette mise en place, au fonctionnement des pouvoirs publics seront prises en conseil des ministres, après avis du Conseil d'Etat, par ordonnances ayant force de loi.\n\nPendant le délai prévu à l'alinéa 1er de l'article 91, le Gouvernement est autorisé à fixer par ordonnances ayant force de loi et prises en la même forme le régime électoral des assemblées prévues par la Constitution.\n\nPendant le même délai et dans les mêmes conditions, le Gouvernement pourra également prendre en toutes matières les mesures qu'il jugera nécessaires à la vie de la nation, à la protection des citoyens ou à la sauvegarde des libertés.\n\nLa présente loi sera exécutée comme Constitution de la République et de la Communauté.",
       "edits": [
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 166,
-          "old": "C",
-          "new": "c"
-        },
-        {
-          "date": "1992-06-26",
-          "sources": [
-            "92-554"
-          ],
-          "op": "splice",
-          "pos": 234,
-          "old": "s",
-          "new": ""
-        },
         {
           "date": "1995-08-05",
           "sources": [
             "95-880"
           ],
           "op": "omit",
-          "old": "Les mesures législatives nécessaires à la mise en place des institutions et, jusqu'à cette mise en place, au fonctionnement des pouvoirs publics seront prises en conseil des ministres, après avis du Conseil d'Etat, par ordonnance ayant force de loi.\n\nPendant le délai prévu à l'alinéa 1er de l'article 91, le Gouvernement est autorisé à fixer par ordonnances ayant force de loi et prises en la même forme le régime électoral des assemblées prévues par la Constitution.\n\nPendant le même délai et dans les mêmes conditions, le Gouvernement pourra également prendre en toutes matières les mesures qu'il jugera nécessaires à la vie de la nation, à la protection des citoyens ou à la sauvegarde des libertés.\n\nLa présente loi sera exécutée comme Constitution de la République et de la Communauté."
+          "old": "Les mesures législatives nécessaires à la mise en place des institutions et, jusqu'à cette mise en place, au fonctionnement des pouvoirs publics seront prises en conseil des ministres, après avis du Conseil d'Etat, par ordonnances ayant force de loi.\n\nPendant le délai prévu à l'alinéa 1er de l'article 91, le Gouvernement est autorisé à fixer par ordonnances ayant force de loi et prises en la même forme le régime électoral des assemblées prévues par la Constitution.\n\nPendant le même délai et dans les mêmes conditions, le Gouvernement pourra également prendre en toutes matières les mesures qu'il jugera nécessaires à la vie de la nation, à la protection des citoyens ou à la sauvegarde des libertés.\n\nLa présente loi sera exécutée comme Constitution de la République et de la Communauté."
         }
       ],
       "checkpoints": [
-        {
-          "date": "1992-06-26",
-          "text": "Les mesures législatives nécessaires à la mise en place des institutions et, jusqu'à cette mise en place, au fonctionnement des pouvoirs publics seront prises en conseil des ministres, après avis du Conseil d'Etat, par ordonnance ayant force de loi.\n\nPendant le délai prévu à l'alinéa 1er de l'article 91, le Gouvernement est autorisé à fixer par ordonnances ayant force de loi et prises en la même forme le régime électoral des assemblées prévues par la Constitution.\n\nPendant le même délai et dans les mêmes conditions, le Gouvernement pourra également prendre en toutes matières les mesures qu'il jugera nécessaires à la vie de la nation, à la protection des citoyens ou à la sauvegarde des libertés.\n\nLa présente loi sera exécutée comme Constitution de la République et de la Communauté."
-        },
         {
           "date": "1995-08-05",
           "text": null
@@ -8247,8 +8015,8 @@
     {
       "id": "a72",
       "date": "1993-07-28",
-      "old": "Les collectivités territoriales de la République sont les communes, les départements, les territoires d'Outre-mer. Toute autre collectivité territoriale est créée par la loi.\n\nCes collectivités s'administrent librement par des conseils élus et dans les conditions fixées par la loi.\n\nDans les départements et les territoires, le délégué du Gouvernement à la charge des intérêts nationaux, du contrôle administratif et du respect des lois.",
-      "new": "Les collectivités territoriales de la République sont les communes, les départements, les territoires d'outre-mer. Toute autre collectivité territoriale est créée par la loi.\n\nCes collectivités s'administrent librement par des conseils élus et dans les conditions fixées par la loi.\n\nDans les départements et les territoires, le délégué du Gouvernement a la charge des intérêts nationaux, du contrôle administratif et du respect des lois."
+      "old": "Les collectivités territoriales de la République sont les communes, les départements, les territoires d'Outre-mer. Toute autre collectivité territoriale est créée par la loi.\n\nCes collectivités s'administrent librement par des conseils élus et dans les conditions prévues par la loi.\n\nDans les départements et les territoires, le délégué du Gouvernement a la charge des intérêts nationaux, du contrôle administratif et du respect des lois.",
+      "new": "Les collectivités territoriales de la République sont les communes, les départements, les territoires d'outre-mer. Toute autre collectivité territoriale est créée par la loi.\n\nCes collectivités s'administrent librement par des conseils élus et dans les conditions prévues par la loi.\n\nDans les départements et les territoires, le délégué du Gouvernement a la charge des intérêts nationaux, du contrôle administratif et du respect des lois."
     },
     {
       "id": "a73",
@@ -8269,10 +8037,28 @@
       "new": "Les territoires d'outre-mer peuvent garder leur statut au sein de la République.\n\nS'ils en manifestent la volonté par délibération de leur assemblée territoriale prise dans le délai prévu au premier alinéa de l'article 91, ils deviennent soit départements d'outre-mer de la République, soit, groupés ou non entre eux, Etats membres de la Communauté."
     },
     {
+      "id": "a90",
+      "date": "1992-06-26",
+      "old": "La session ordinaire du Parlement est suspendue. Le mandat des membres de l’Assemblée Nationale en fonction viendra à expiration le jour de la réunion de l’Assemblée élue en vertu de la présente Constitution.\n\nLe Gouvernement, jusqu’à cette réunion, a seul autorité pour convoquer le Parlement.\n\nLe mandat des membres de l’Assemblée de l’Union Française viendra à expiration en même temps que le mandat des membres de l’Assemblée Nationale actuellement en fonction.",
+      "new": "La session ordinaire du Parlement est suspendue. Le mandat des membres de l'Assemblée nationale en fonction viendra à expiration le jour de la réunion de l'Assemblée élue en vertu de la présente Constitution.\n\nLe Gouvernement, jusqu'à cette réunion, a seul autorité pour convoquer le Parlement.\n\nLe mandat des membres de l'Assemblée de l'Union française viendra à expiration en même temps que le mandat des membres de l'Assemblée nationale actuellement en fonction."
+    },
+    {
       "id": "a91",
       "date": "1993-07-28",
-      "old": "Les institutions de la République prévues par la présente Constitution seront en place dans le délai de quatre mois à compter de sa promulgation.\n\nCe délai est porté à six mois pour les institutions de la Communauté.\n\nLes pouvoirs du Président de la République en fonctions ne viendront à expiration que lors de la proclamation des résultats de l'élection prévue par les articles 6 et 7 de la présente Constitution.\n\nLes Etats membres de la Communauté participeront à cette première élection dans les conditions découlant de leur statut à la date de la promulgation de la Constitution.\n\nLes autorités établies continueront d'exercer leurs fonctions dans ces Etats conformément aux lois et règlements applicables au moment de l'entrée en vigueur de la Constitution jusqu'à la mise en place des autorités prévues par leur nouveau régime.\n\nJusqu'à sa constitution définitive, le Sénat est formé par les membres en fonctions du Conseil de la République. Les lois organiques qui régleront la constitution définitive du Sénat devront intervenir avant le 31 juillet 1959.\n\nLes attributions conférées au Conseil constitutionnel par les articles 58 et 59 de la Constitution seront exercées, jusqu'à la mise en place de ce Conseil, par une commission composée du vice-président du Conseil d'Etat, président, du Premier Président de la Cour de cassation et du Premier Président de la Cour des comptes.\n\nLes peuples des Etats membres de la Communauté continuent à être représentés au Parlement jusqu'à l'entrée en vigueur des mesures nécessaires à l'application du titre XII.",
-      "new": "Les institutions de la République prévues par la présente Constitution seront en place dans le délai de quatre mois à compter de sa promulgation.\n\nCe délai est porté à six mois pour les institutions de la Communauté.\n\nLes pouvoirs du Président de la République en fonctions ne viendront à expiration que lors de la proclamation des résultats de l'élection prévue par les articles 6 et 7 de la présente Constitution.\n\nLes Etats membres de la Communauté participeront à cette première élection dans les conditions découlant de leur statut à la date de la promulgation de la Constitution.\n\nLes autorités établies continueront d'exercer leurs fonctions dans ces Etats conformément aux lois et règlements applicables au moment de l'entrée en vigueur de la Constitution jusqu'à la mise en place des autorités prévues par leur nouveau régime.\n\nJusqu'à sa constitution définitive, le Sénat est formé par les membres en fonctions du Conseil de la République. Les lois organiques qui régleront la constitution définitive du Sénat devront intervenir avant le 31 juillet 1959.\n\nLes attributions conférées au Conseil constitutionnel par les articles 58 et 59 de la Constitution seront exercées, jusqu'à la mise en place de ce Conseil, par une commission composée du vice-président du Conseil d'Etat, président, du Premier président de la Cour de cassation et du Premier président de la Cour des comptes.\n\nLes peuples des Etats membres de la Communauté continuent à être représentés au Parlement jusqu'à l'entrée en vigueur des mesures nécessaires à l'application du titre XII"
+      "old": "Les institutions de la République prévues par la présente Constitution seront mises en place dans le délai de quatre mois à compter de sa promulgation.\n\nCe délai est porté à six mois pour les institutions de la Communauté.\n\nLes pouvoirs du Président de la République en fonction ne viendront à expiration que lors de la proclamation des résultats de l'élection prévue par les articles 6 et 7 de la présente Constitution.\n\nLes Etats membres de la Communauté participeront à cette première élection dans les conditions découlant de leur statut à la date de la promulgation de la Constitution.\n\nLes autorités établies continueront d'exercer leurs fonctions dans ces Etats conformément aux lois et règlements applicables au moment de l'entrée en vigueur de la Constitution jusqu'à la mise en place des autorités prévues par leur nouveau régime.\n\nJusqu'à sa constitution définitive, le Sénat est formé par les membres en fonction du Conseil de la République. Les lois organiques qui régleront la constitution définitive du Sénat devront intervenir avant le 31 juillet 1959.\n\nLes attributions conférées au Conseil constitutionnel par les articles 58 et 59 de la Constitution seront exercées, jusqu'à la mise en place de ce Conseil, par une commission composée du vice-président du Conseil d'Etat, président, du Premier Président de la Cour de cassation et du Premier Président de la Cour des comptes.\n\nLes peuples des Etats membres de la Communauté continuent à être représentés au Parlement jusqu'à l'entrée en vigueur des mesures nécessaires à l'application du titre XII.",
+      "new": "Les institutions de la République prévues par la présente Constitution seront mises en place dans le délai de quatre mois à compter de sa promulgation.\n\nCe délai est porté à six mois pour les institutions de la Communauté.\n\nLes pouvoirs du Président de la République en fonction ne viendront à expiration que lors de la proclamation des résultats de l'élection prévue par les articles 6 et 7 de la présente Constitution.\n\nLes Etats membres de la Communauté participeront à cette première élection dans les conditions découlant de leur statut à la date de la promulgation de la Constitution.\n\nLes autorités établies continueront d'exercer leurs fonctions dans ces Etats conformément aux lois et règlements applicables au moment de l'entrée en vigueur de la Constitution jusqu'à la mise en place des autorités prévues par leur nouveau régime.\n\nJusqu'à sa constitution définitive, le Sénat est formé par les membres en fonction du Conseil de la République. Les lois organiques qui régleront la constitution définitive du Sénat devront intervenir avant le 31 juillet 1959.\n\nLes attributions conférées au Conseil constitutionnel par les articles 58 et 59 de la Constitution seront exercées, jusqu'à la mise en place de ce Conseil, par une commission composée du vice-président du Conseil d'Etat, président, du Premier président de la Cour de cassation et du Premier président de la Cour des comptes.\n\nLes peuples des Etats membres de la Communauté continuent à être représentés au Parlement jusqu'à l'entrée en vigueur des mesures nécessaires à l'application du titre XII."
+    },
+    {
+      "id": "a91",
+      "date": "1992-06-26",
+      "old": "Les institutions de la République prévues par la présente Constitution seront mises en place dans le délai de quatre mois à compter de sa promulgation.\n\nCe délai est porté à six mois pour les institutions de la Communauté.\n\nLes pouvoirs du Président de la République en fonction ne viendront à expiration que lors de la proclamation des résultats de l’élection prévue par les articles 6 et 7 de la présente Constitution.\n\nLes Etats membres de la Communauté participeront à cette première élection dans les conditions découlant de leur statut à la date de la promulgation de la Constitution.\n\nLes autorités établies continueront d’exercer leurs fonctions dans ces Etats conformément aux lois et règlements applicables au moment de l’entrée en vigueur de la Constitution jusqu’à la mise en place des autorités prévues par leur nouveau régime.\n\nJusqu’à sa constitution définitive, le Sénat est formé par les membres en fonction du Conseil de la République. Les lois organiques qui régleront la constitution définitive du Sénat devront intervenir avant le 31 juillet 1959.\n\nLes attributions conférées au Conseil Constitutionnel par les articles 58 et 59 de la Constitution seront exercées, jusqu’à la mise en place de ce Conseil, par une Commission composée du vice-président du Conseil d’Etat, président, du Premier Président de la Cour de Cassation et du Premier Président de la Cour des Comptes.\n\nLes peuples des Etats membres de la Communauté continuent à être représentés au Parlement jusqu’à l’entrée en vigueur des mesures nécessaires à l’application du titre XII.",
+      "new": "Les institutions de la République prévues par la présente Constitution seront mises en place dans le délai de quatre mois à compter de sa promulgation.\n\nCe délai est porté à six mois pour les institutions de la Communauté.\n\nLes pouvoirs du Président de la République en fonction ne viendront à expiration que lors de la proclamation des résultats de l'élection prévue par les articles 6 et 7 de la présente Constitution.\n\nLes Etats membres de la Communauté participeront à cette première élection dans les conditions découlant de leur statut à la date de la promulgation de la Constitution.\n\nLes autorités établies continueront d'exercer leurs fonctions dans ces Etats conformément aux lois et règlements applicables au moment de l'entrée en vigueur de la Constitution jusqu'à la mise en place des autorités prévues par leur nouveau régime.\n\nJusqu'à sa constitution définitive, le Sénat est formé par les membres en fonction du Conseil de la République. Les lois organiques qui régleront la constitution définitive du Sénat devront intervenir avant le 31 juillet 1959.\n\nLes attributions conférées au Conseil constitutionnel par les articles 58 et 59 de la Constitution seront exercées, jusqu'à la mise en place de ce Conseil, par une commission composée du vice-président du Conseil d'Etat, président, du Premier Président de la Cour de cassation et du Premier Président de la Cour des comptes.\n\nLes peuples des Etats membres de la Communauté continuent à être représentés au Parlement jusqu'à l'entrée en vigueur des mesures nécessaires à l'application du titre XII."
+    },
+    {
+      "id": "a92",
+      "date": "1992-06-26",
+      "old": "Les mesures législatives nécessaires à la mise en place des institutions et, jusqu'à cette mise en place, au fonctionnement des pouvoirs publics seront prises en Conseil des ministres, après avis du Conseil d'Etat, par ordonnances ayant force de loi.\n\nPendant le délai prévu à l'alinéa 1er de l'article 91, le Gouvernement est autorisé à fixer par ordonnances ayant force de loi et prises en la même forme le régime électoral des assemblées prévues par la Constitution.\n\nPendant le même délai et dans les mêmes conditions, le Gouvernement pourra également prendre en toutes matières les mesures qu'il jugera nécessaires à la vie de la nation, à la protection des citoyens ou à la sauvegarde des libertés.\n\nLa présente loi sera exécutée comme Constitution de la République et de la Communauté.",
+      "new": "Les mesures législatives nécessaires à la mise en place des institutions et, jusqu'à cette mise en place, au fonctionnement des pouvoirs publics seront prises en conseil des ministres, après avis du Conseil d'Etat, par ordonnances ayant force de loi.\n\nPendant le délai prévu à l'alinéa 1er de l'article 91, le Gouvernement est autorisé à fixer par ordonnances ayant force de loi et prises en la même forme le régime électoral des assemblées prévues par la Constitution.\n\nPendant le même délai et dans les mêmes conditions, le Gouvernement pourra également prendre en toutes matières les mesures qu'il jugera nécessaires à la vie de la nation, à la protection des citoyens ou à la sauvegarde des libertés.\n\nLa présente loi sera exécutée comme Constitution de la République et de la Communauté."
     }
   ],
   "edition_differences": [
@@ -8310,49 +8096,6 @@
           "pos": 2988,
           "old": "s",
           "new": ""
-        }
-      ]
-    },
-    {
-      "id": "a13",
-      "legi": "Le Président de la République signe les ordonnances et les décrets délibérés en Conseil des ministres.\n\nIl nomme aux emplois civils et militaires de l'Etat.\n\nLes conseillers d'Etat, le grand chancelier de la Légion d'honneur, les ambassadeurs et envoyés extraordinaires, les conseillers maîtres à la Cour des comptes, les préfets, les représentants de l'Etat dans les collectivités d'outre-mer régies par l'article 74 et en Nouvelle-Calédonie, les officiers généraux, les recteurs des académies, les directeurs des administrations centrales, sont nommés en Conseil des ministres.\n\nUne loi organique détermine les autres emplois auxquels il est pourvu en conseil des ministres ainsi que les conditions dans lesquelles le pouvoir de nomination du Président de la République peut être par lui délégué pour être exercé en son nom.\n\nUne loi organique détermine les emplois ou fonctions, autres que ceux mentionnés au troisième alinéa, pour lesquels, en raison de leur importance pour la garantie des droits et libertés ou la vie économique et sociale de la Nation, le pouvoir de nomination du Président de la République s'exerce après avis public de la commission permanente compétente de chaque assemblée. Le Président de la République ne peut procéder à une nomination lorsque l'addition des votes négatifs dans chaque commission représente au moins trois cinquièmes des suffrages exprimés au sein des deux commissions. La loi détermine les commissions permanentes compétentes selon les emplois ou fonctions concernés.",
-      "conseil": "Le Président de la République signe les ordonnances et les décrets délibérés en conseil des ministres.\n\nIl nomme aux emplois civils et militaires de l'État.\n\nLes conseillers d'État, le grand chancelier de la Légion d'honneur, les ambassadeurs et envoyés extraordinaires, les conseillers maîtres à la Cour des comptes, les préfets, les représentants de l'État dans les collectivités d'outre-mer régies par l'article 74 et en Nouvelle-Calédonie, les officiers généraux, les recteurs des académies, les directeurs des administrations centrales sont nommés en conseil des ministres.\n\nUne loi organique détermine les autres emplois auxquels il est pourvu en conseil des ministres ainsi que les conditions dans lesquelles le pouvoir de nomination du Président de la République peut être par lui délégué pour être exercé en son nom.\n\nUne loi organique détermine les emplois ou fonctions, autres que ceux mentionnés au troisième alinéa, pour lesquels, en raison de leur importance pour la garantie des droits et libertés ou la vie économique et sociale de la Nation, le pouvoir de nomination du Président de la République s'exerce après avis public de la commission permanente compétente de chaque assemblée. Le Président de la République ne peut procéder à une nomination lorsque l'addition des votes négatifs dans chaque commission représente au moins trois cinquièmes des suffrages exprimés au sein des deux commissions. La loi détermine les commissions permanentes compétentes selon les emplois ou fonctions concernés.",
-      "edits": [
-        {
-          "op": "splice",
-          "pos": 86,
-          "old": "C",
-          "new": "c"
-        },
-        {
-          "op": "splice",
-          "pos": 157,
-          "old": "E",
-          "new": "É"
-        },
-        {
-          "op": "splice",
-          "pos": 183,
-          "old": "E",
-          "new": "É"
-        },
-        {
-          "op": "splice",
-          "pos": 368,
-          "old": "E",
-          "new": "É"
-        },
-        {
-          "op": "splice",
-          "pos": 561,
-          "old": ",",
-          "new": ""
-        },
-        {
-          "op": "splice",
-          "pos": 578,
-          "old": "C",
-          "new": "c"
         }
       ]
     },
@@ -8408,15 +8151,9 @@
     },
     {
       "id": "a46",
-      "legi": "Les lois auxquelles la Constitution confère le caractère de lois organiques sont votées et modifiées dans les conditions suivantes :\n\nLe projet ou la proposition ne peut, en première lecture, être soumis à la délibération et au vote des assemblées qu'à l'expiration des délais fixés au troisième alinéa de l'article 42. Toutefois, si la procédure accélérée a été engagée dans les conditions prévues à l'article 45, le projet ou la proposition ne peut être soumis à la délibération de la première assemblée saisie avant l'expiration d'un délai de quinze jours après son dépôt.\n\nLa procédure de l'article 45 est applicable. Toutefois, faute d'accord entre les deux assemblées, le texte ne peut être adopté par l'Assemblée nationale en dernière lecture qu'à la majorité absolue de ses membres.\n\nLes lois organiques relatives au Sénat doivent être votées dans les mêmes termes par les deux assemblées.\n\nLes lois organiques ne peuvent être promulguées qu'après déclaration par le Conseil constitutionnel de leur conformité à la Constitution.",
+      "legi": "Les lois auxquelles la Constitution confère le caractère de lois organiques sont votées et modifiées dans les conditions suivantes.\n\nLe projet ou la proposition ne peut, en première lecture, être soumis à la délibération et au vote des assemblées qu'à l'expiration des délais fixés au troisième alinéa de l'article 42. Toutefois, si la procédure accélérée a été engagée dans les conditions prévues à l'article 45, le projet ou la proposition ne peut être soumis à la délibération de la première assemblée saisie avant l'expiration d'un délai de quinze jours après son dépôt.\n\nLa procédure de l'article 45 est applicable. Toutefois, faute d'accord entre les deux assemblées, le texte ne peut être adopté par l'Assemblée nationale en dernière lecture qu'à la majorité absolue de ses membres.\n\nLes lois organiques relatives au Sénat doivent être votées dans les mêmes termes par les deux assemblées.\n\nLes lois organiques ne peuvent être promulguées qu'après déclaration par le Conseil constitutionnel de leur conformité à la Constitution.",
       "conseil": "Les lois auxquelles la Constitution confère le caractère de lois organiques sont votées et modifiées dans les conditions suivantes.\n\nLe projet ou la proposition ne peut, en première lecture, être soumis à la délibération et au vote des assemblées qu'à l'expiration des délais fixés au troisième alinéa de l'article 42. Toutefois, si la procédure accélérée a été engagée dans les conditions prévues à l'article 45, le projet ou la proposition ne peut être soumis à la délibération de la première assemblée saisie avant l'expiration d'un délai de quinze jours après son dépôt.\n\nLa procédure de l'article 45 est applicable. Toutefois, faute d'accord entre les deux assemblées, le texte ne peut être adopté par l'Assemblée nationale en dernière lecture qu'à la majorité absolue de ses membres.\n\nLes lois organiques relatives au Sénat doivent être votées dans les mêmes termes par les deux assemblées.\n\nLes lois organiques ne peuvent être promulguées qu'après la déclaration par le Conseil constitutionnel de leur conformité à la Constitution.",
       "edits": [
-        {
-          "op": "splice",
-          "pos": 134,
-          "old": " :",
-          "new": "."
-        },
         {
           "op": "splice",
           "pos": 1005,
@@ -8447,44 +8184,6 @@
           "op": "splice",
           "pos": 398,
           "old": "la ",
-          "new": ""
-        }
-      ]
-    },
-    {
-      "id": "a61",
-      "legi": "Les lois organiques, avant leur promulgation, les propositions de loi mentionnées à l'article 11 avant qu'elles ne soient soumises au référendum, et les règlements des assemblées parlementaires, avant leur mise en application, doivent être soumis au Conseil constitutionnel, qui se prononce sur leur conformité à la Constitution.\n\nAux mêmes fins, les lois peuvent être déférées au Conseil constitutionnel, avant leur promulgation, par le Président de la République, le Premier ministre, le Président de l'Assemblée nationale, le Président du Sénat ou soixante députés ou soixante sénateurs.\n\nDans les cas prévus aux deux alinéas précédents, le Conseil constitutionnel doit statuer dans le délai d'un mois. Toutefois, à la demande du Gouvernement, s'il y a urgence, ce délai est ramené à huit jours.\n\nDans ces mêmes cas, la saisine du Conseil constitutionnel suspend le délai de promulgation.",
-      "conseil": "Les lois organiques, avant leur promulgation, les propositions de loi mentionnées à l'article 11 avant qu'elles ne soient soumises au référendum, et les règlements des assemblées parlementaires, avant leur mise en application, doivent être soumis au Conseil constitutionnel qui se prononce sur leur conformité à la Constitution.\n\nAux mêmes fins, les lois peuvent être déférées au Conseil constitutionnel, avant leur promulgation, par le Président de la République, le Premier ministre, le président de l'Assemblée nationale, le président du Sénat ou soixante députés ou soixante sénateurs.\n\nDans les cas prévus aux deux alinéas précédents, le Conseil constitutionnel doit statuer dans le délai d'un mois. Toutefois, à la demande du Gouvernement, s'il y a urgence, ce délai est ramené à huit jours.\n\nDans ces mêmes cas, la saisine du Conseil constitutionnel suspend le délai de promulgation.",
-      "edits": [
-        {
-          "op": "splice",
-          "pos": 280,
-          "old": ",",
-          "new": ""
-        },
-        {
-          "op": "splice",
-          "pos": 505,
-          "old": "P",
-          "new": "p"
-        },
-        {
-          "op": "splice",
-          "pos": 546,
-          "old": "P",
-          "new": "p"
-        }
-      ]
-    },
-    {
-      "id": "a63",
-      "legi": "Une loi organique détermine les règles d'organisation et de fonctionnement du Conseil constitutionnel, la procédure qui est suivie devant lui, et notamment les délais ouverts pour le saisir de contestations.",
-      "conseil": "Une loi organique détermine les règles d'organisation et de fonctionnement du Conseil constitutionnel, la procédure qui est suivie devant lui et notamment les délais ouverts pour le saisir de contestations.",
-      "edits": [
-        {
-          "op": "splice",
-          "pos": 144,
-          "old": ",",
           "new": ""
         }
       ]

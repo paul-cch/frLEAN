@@ -11,9 +11,9 @@ constitutionnel's integral edition as consulted on 10 December 2026.
 | Dated versions | 24 |
 | Provision identifiers across the history | 140 |
 | Current articles, titles and préambule | 108 articles, 17 titles, 1 préambule |
-| Historical edits after normalization | 392 |
-| Historical mutations rejected | 2,129 of 2,129 |
-| Current-edition adjustment mutations rejected | 124 of 124 |
+| Historical edits after normalization | 370 |
+| Historical mutations rejected | 2,005 of 2,005 |
+| Current-edition adjustment mutations rejected | 72 of 72 |
 | Lean toolchain | `leanprover/lean4:v4.36.0` |
 
 ## Corpus and dates
@@ -30,8 +30,9 @@ constitutionnel's integral edition as consulted on 10 December 2026.
   `data/instruments.json` holds selected passages from supporting official
   instruments. `data/references.json` contains the three texts named in the
   Préambule, as published by the Conseil constitutionnel.
-- `data/original-senat.json` contains the Sénat's independent transcription of
-  the original. `data/original-apparatus.json` holds the visas and signatures
+- `data/original-jorf.json` records readings verified against the 5 October
+  1958 *Journal officiel* scan and identifies the DILA XML records they correct.
+  `data/original-senat.json` contains the Sénat's independent transcription. `data/original-apparatus.json` holds the visas and signatures
   supplied by the DILA text version. `data/never-effective.json` preserves
   DILA's eight versions marked `MODIFIE_MORT_NE`.
 - `data/history.json` contains normalized texts, exact edit batches and expected
@@ -41,8 +42,8 @@ constitutionnel's integral edition as consulted on 10 December 2026.
 
 The XML extraction selects article and section links whose half-open dates
 contain the requested day. It preserves their document order and skips entries
-DILA marks as never effective. The manifest hashes the downloaded archive and
-web pages, and hashes each deterministic JSON extract. It names the DILA archive
+DILA marks as never effective. The manifest hashes the downloaded LEGI stock,
+web pages, *Journal officiel* facsimile and JSON extracts. It names the DILA archive
 member so the article IDs can be found in the stock. [Fetch implementation](../tools/fetch.py)
 
 ## Normalization and edits
@@ -54,12 +55,18 @@ article bodies with two LF bytes and adds one closing LF. Inline editorial
 markers and the Art. 88-5 applicability note sit outside the current document's
 constitutional text. [Text extraction](../tools/sources.py)
 
+Before diffing, the parser applies the readings checked against the printed
+1958 text. Each correction names the DILA article-version IDs that carry the
+same transcription error. The parser requires each old fragment to appear
+exactly once in the named record. The raw DILA files remain available for
+comparison. [1958 readings](../data/original-jorf.json)
+
 Historical comparisons recognize presentation differences such as casing,
 spacing, quotation marks, apostrophe forms, capital accents and ligatures.
 The parser projects the later spelling backward through consecutive equivalent
 versions. It retains words and meaningful punctuation in mixed changes and
 keeps the original source extracts alongside the normalized history. When
-DILA and the Conseil diverge, 27 explicit edition adjustments across 11
+DILA and the Conseil diverge, 16 explicit edition adjustments across eight
 provisions bridge the two current editions. [Normalization and diff](../tools/parse.py)
 
 Each splice stores its byte position, the exact old bytes and the exact new

@@ -14,7 +14,7 @@ from pathlib import Path
 from urllib.parse import urljoin
 
 from sources import (BLOC, CACHE, CONSEIL, DATA, LEGI_ID, LEGI_MEMBER, LEGI_START, ORIGINAL, ROOT,
-                     Legi, conseil_blocks, conseil_current, digest, dump, senate_original, xml_text)
+                     Legi, conseil_blocks, conseil_current, digest, dump, load, senate_original, xml_text)
 
 ARCHIVE = "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz"
 ARCHIVE_DATE = "2026-11-08"
@@ -110,6 +110,11 @@ def main() -> None:
     print(f"Extracting {LEGI_ID} from the DILA archive", flush=True)
     legi = extract_archive(archive, archived["sha256"])
     web_entries, revisions, references = get_conseil(args.refresh_web)
+    original_evidence = DATA / "original-jorf.json"
+    facsimile = load(original_evidence)["facsimile"]
+    original = download(facsimile["url"], CACHE / "original_jorf.pdf")
+    if original["sha256"] != facsimile["sha256"]:
+        raise ValueError("The Journal officiel scan differs from the reviewed facsimile")
 
     editions = []
     for effective in legi.dates():
@@ -134,10 +139,11 @@ def main() -> None:
     dump(DATA / "MANIFEST.json", {
         "constitution": LEGI_ID,
         "dila": {**archived, "date": ARCHIVE_DATE, "archive_path": LEGI_MEMBER},
+        "jorf_original": {**facsimile, **original},
         "web": web_entries,
         "versions": editions,
         "extracts": [{"file": str(path.relative_to(ROOT)), **digest(path)}
-                     for key in outputs for path in [DATA / f"{key}.json"]],
+                     for path in [*(DATA / f"{key}.json" for key in outputs), original_evidence]],
     })
     print(f"Wrote {len(editions)} dated versions, {len(revisions)} revision laws and {len(references)} references")
 

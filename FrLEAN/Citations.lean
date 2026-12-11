@@ -107,4 +107,40 @@ theorem charterHealthyEnvironment : References.charte.has 1023 (law!"Chacun a le
 theorem abortionFreedom : HasQuote a34 20240310 (law!"La loi détermine les conditions dans lesquelles s’exerce la liberté garantie à la femme d’avoir recours à une interruption volontaire de grossesse.") :=
   quote_of_at (offset := 1882) (by decide +kernel)
 
+theorem originalPreambleWording : HasQuote preamble 19581004 (law!"tels qu'ils ont été définis") :=
+  quote_of_at (offset := 129) (by decide +kernel)
+
+theorem originalVacancyWording : HasQuote a7 19581004 (law!"après l'ouverture de la vacance ou la déclaration") :=
+  quote_of_at (offset := 1083) (by decide +kernel)
+
+theorem originalDissolutionDeadline : HasQuote a12 19581004 (law!"quarante jours au plus après la dissolution") :=
+  quote_of_at (offset := 227) (by decide +kernel)
+
+theorem originalOrdinarySessions : HasQuote a12 19581004 (law!"des périodes prévues pour les sessions ordinaires") :=
+  quote_of_at (offset := 401) (by decide +kernel)
+
+theorem singleOrdinarySession1995 : HasQuote a12 19950805 (law!"de la période prévue pour la session ordinaire") :=
+  quote_of_at (offset := 401) (by decide +kernel)
+
+theorem originalTerritorialWording : HasQuote a72 19581004 (law!"dans les conditions prévues par la loi") :=
+  quote_of_at (offset := 252) (by decide +kernel)
+
+theorem originalTerritorialDelegate : HasQuote a72 19581004 (law!"le délégué du Gouvernement a la charge") :=
+  quote_of_at (offset := 337) (by decide +kernel)
+
+theorem originalAssociationWording : HasQuote a88 19581004 (law!"la Communauté peuvent conclure des accords") :=
+  quote_of_at (offset := 18) (by decide +kernel)
+
+theorem originalCommunityReplaced : HasQuote a88 19950805 (law!"La République peut conclure des accords") :=
+  quote_of_at (offset := 0) (by decide +kernel)
+
+theorem originalAssemblyMandates : HasQuote a90 19581004 (law!"en fonction viendra à expiration") :=
+  quote_of_at (offset := 97) (by decide +kernel)
+
+theorem renumberedInstitutionalDeadline : HasQuote a91 19930728 (law!"seront mises en place dans le délai de quatre mois") :=
+  quote_of_at (offset := 74) (by decide +kernel)
+
+theorem renumberedProvisionalOrdinances : HasQuote a92 19930728 (law!"par ordonnances ayant force de loi") :=
+  quote_of_at (offset := 220) (by decide +kernel)
+
 end FrLEAN.Citations

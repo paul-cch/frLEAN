@@ -1,0 +1,348 @@
+{
+  "facsimile": {
+    "publication": "Journal officiel de la République française. Lois et décrets",
+    "date": "1958-10-05",
+    "issue": 234,
+    "constitution_pages": [
+      9151,
+      9173
+    ],
+    "pdf_page_for_9151": 3,
+    "item_url": "https://archive.org/details/sim_journal-officiel-de-la-republique-francaise_1958-10-05_234",
+    "url": "https://archive.org/download/sim_journal-officiel-de-la-republique-francaise_1958-10-05_234/sim_journal-officiel-de-la-republique-francaise_1958-10-05_234.pdf",
+    "sha256": "df16147e952e014a8b29d5d4fcfb0127a92c8dcfca4eb2bffd67c4e3203561cb"
+  },
+  "readings": [
+    {
+      "id": "preamble",
+      "page": 9151,
+      "jorf": "tels qu'ils ont été définis",
+      "comparison": "The Sénat agrees. DILA has « tels qu'ils sont définis » until 2005.",
+      "edits": [
+        {
+          "old": "tels qu'ils sont définis",
+          "new": "tels qu'ils ont été définis",
+          "sources": [
+            "LEGIARTI000006527446"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "page": 9151,
+      "jorf": "L'hymne national est la « Marseillaise ».\nLa devise de la République est « Liberté, Egalité, Fraternité ».\nSon principe est : gouvernement du peuple, par le peuple et pour le peuple.",
+      "comparison": "The print uses guillemets, puts « la » before the hymn title and ends the last sentence with a period."
+    },
+    {
+      "id": "a6",
+      "page": 9152,
+      "jorf": "pour les communes de 2.001 à 2.500 habitants ;\nplus de 30.000 habitants",
+      "comparison": "The Sénat has the semicolon. DILA has a colon after the 2,500 bracket. The number grouping differs in all three sources.",
+      "edits": [
+        {
+          "old": "2001 à 2500 habitants :",
+          "new": "2001 à 2500 habitants ;",
+          "sources": [
+            "LEGIARTI000006527460"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "page": 9153,
+      "jorf": "Conseil Constitutionnel, le scrutin\naprès l'ouverture de la vacance ou la déclaration du caractère définitif de l'empêchement.",
+      "comparison": "The scan confirms DILA's comma and the Sénat's wording without an extra « de ».",
+      "edits": [
+        {
+          "old": "aprés l'ouverture de la vacance ou de la déclaration",
+          "new": "après l'ouverture de la vacance ou la déclaration",
+          "sources": [
+            "LEGIARTI000006527463"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a11",
+      "page": 9154,
+      "jorf": "un accord de Communauté ou tendant à autoriser",
+      "comparison": "DILA agrees. The Sénat prints a comma before « ou »."
+    },
+    {
+      "id": "a12",
+      "page": 9154,
+      "jorf": "quarante jours au plus après la dissolution.\ndes périodes prévues pour les sessions ordinaires",
+      "comparison": "DILA adds « tard ». The Sénat agrees on the second paragraph but prints the singular « de la période prévue » in the third.",
+      "edits": [
+        {
+          "old": "aprés consultation",
+          "new": "après consultation",
+          "sources": [
+            "LEGIARTI000006527473"
+          ]
+        },
+        {
+          "old": "au plus tard aprés la dissolution",
+          "new": "au plus après la dissolution",
+          "sources": [
+            "LEGIARTI000006527473"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a13",
+      "page": 9154,
+      "jorf": "les directeurs des administrations centrales sont nommés",
+      "comparison": "The Sénat agrees. DILA carries an extra comma after « centrales » through the later versions.",
+      "edits": [
+        {
+          "old": "centrales, sont nommés",
+          "new": "centrales sont nommés",
+          "sources": [
+            "LEGIARTI000006527475",
+            "LEGIARTI000006527476",
+            "LEGIARTI000019241006"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a16",
+      "page": 9154,
+      "jorf": "sont menacés d'une manière",
+      "comparison": "The error « menacés » is printed. The numeral in DILA points to an editorial note and is already removed during extraction for replay."
+    },
+    {
+      "id": "a33",
+      "page": 9157,
+      "jorf": "Le compte rendu intégral des débats",
+      "comparison": "The Sénat agrees. DILA's hyphen is already handled by typography normalization."
+    },
+    {
+      "id": "a34",
+      "page": 9158,
+      "jorf": "les régimes matrimoniaux\nles garanties fondamentales accordées aux fonctionnaires civils et militaires de l'Etat ;",
+      "comparison": "DILA agrees. The Sénat prints « les régime », « au fonctionnaires » and a period."
+    },
+    {
+      "id": "a46",
+      "page": 9160,
+      "jorf": "dans les conditions suivantes.",
+      "comparison": "The Sénat and the current Conseil edition agree. DILA has a colon. The 2008 revision rewrites the second paragraph.",
+      "edits": [
+        {
+          "old": "conditions suivantes :",
+          "new": "conditions suivantes.",
+          "sources": [
+            "LEGIARTI000006527522",
+            "LEGIARTI000019241043"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a49",
+      "page": 9162,
+      "jorf": "Le Premier Ministre peut, après délibération\nprévues à l'alinéa précédent.",
+      "comparison": "DILA agrees. The Sénat drops the comma and the paragraph's final period."
+    },
+    {
+      "id": "a53",
+      "page": 9162,
+      "jorf": "ceux qui modifient des dispositions de nature législative",
+      "comparison": "DILA agrees. The Sénat has « les dispositions »."
+    },
+    {
+      "id": "a61",
+      "page": 9164,
+      "jorf": "Conseil Constitutionnel qui se prononce\nle Premier Ministre ou le Président\nDans les cas prévus aux deux alinéas précédents,",
+      "comparison": "DILA adds a comma before « qui ». The Sénat adds a comma before « ou » and prints a semicolon after « précédents ».",
+      "edits": [
+        {
+          "old": "Conseil constitutionnel, qui se prononce",
+          "new": "Conseil constitutionnel qui se prononce",
+          "sources": [
+            "LEGIARTI000006527549",
+            "LEGIARTI000006527550",
+            "LEGIARTI000019241074"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a63",
+      "page": 9164,
+      "jorf": "la procédure qui est suivie devant lui et notamment",
+      "comparison": "The Sénat and the current Conseil edition agree. DILA adds a comma before « et ».",
+      "edits": [
+        {
+          "old": "devant lui, et notamment",
+          "new": "devant lui et notamment",
+          "sources": [
+            "LEGIARTI000006527554"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a65",
+      "page": 9165,
+      "jorf": "les nominations de magistrats du siège\ndans les conditions fixées par la loi organique sur les propositions\nIl est alors présidé",
+      "comparison": "DILA agrees. The Sénat prints « des magistrats », « une loi organique » and « présidée »."
+    },
+    {
+      "id": "a70",
+      "page": 9166,
+      "jorf": "lui est soumis pour avis.",
+      "comparison": "DILA agrees on the final period. The Sénat omits it."
+    },
+    {
+      "id": "a72",
+      "page": 9166,
+      "jorf": "dans les conditions prévues par la loi.\nle délégué du Gouvernement a la charge des intérêts nationaux, du contrôle administratif et du respect des lois.",
+      "comparison": "The Sénat agrees on « prévues » and « a la charge » but prints a period after « nationaux ». DILA uses « fixées » until 2003 and « à la charge » until 1993.",
+      "edits": [
+        {
+          "old": "conditions fixées par la loi",
+          "new": "conditions prévues par la loi",
+          "sources": [
+            "LEGIARTI000006527577",
+            "LEGIARTI000006527578"
+          ]
+        },
+        {
+          "old": "du Gouvernement à la charge",
+          "new": "du Gouvernement a la charge",
+          "sources": [
+            "LEGIARTI000006527577"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a88",
+      "page": 9170,
+      "jorf": "La République ou la Communauté peuvent conclure des accords",
+      "comparison": "The Sénat agrees. DILA has « peut » even before the 1995 law replaces « ou la Communauté peuvent » with « peut ».",
+      "edits": [
+        {
+          "old": "ou la Communauté peut conclure",
+          "new": "ou la Communauté peuvent conclure",
+          "sources": [
+            "LEGIARTI000006527614",
+            "LEGIARTI000006527615"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a90",
+      "page": 9171,
+      "jorf": "l'Assemblée Nationale en fonction viendra\nl'Assemblée Nationale actuellement en fonction.",
+      "comparison": "The original DILA reading agrees. The Sénat and DILA's 1992 and 1993 versions use the plural. Both laws renumbered the title.",
+      "edits": [
+        {
+          "old": "en fonctions viendra",
+          "new": "en fonction viendra",
+          "sources": [
+            "LEGIARTI000006527642",
+            "LEGIARTI000006527643"
+          ]
+        },
+        {
+          "old": "actuellement en fonctions.",
+          "new": "actuellement en fonction.",
+          "sources": [
+            "LEGIARTI000006527642",
+            "LEGIARTI000006527643"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a91",
+      "page": 9171,
+      "jorf": "seront mises en place\nles membres en fonction du Conseil de la République. Les lois organiques qui régleront\nseront exercées, jusqu'à la mise en place de ce Conseil\nl'application du titre XII.",
+      "comparison": "The Sénat drops the comma after « exercées » and uses « en fonctions » for the Conseil. DILA omits « mises » in the renumbered versions and changes both uses of « en fonction ». The original DILA copy inserts a comma after « organiques » and preserves two line-end hyphens.",
+      "edits": [
+        {
+          "old": "seront en place",
+          "new": "seront mises en place",
+          "sources": [
+            "LEGIARTI000006527644",
+            "LEGIARTI000006527645"
+          ]
+        },
+        {
+          "old": "en fonctions ne viendront",
+          "new": "en fonction ne viendront",
+          "sources": [
+            "LEGIARTI000006527644",
+            "LEGIARTI000006527645"
+          ]
+        },
+        {
+          "old": "en fonctions du Conseil",
+          "new": "en fonction du Conseil",
+          "sources": [
+            "LEGIARTI000006527644",
+            "LEGIARTI000006527645"
+          ]
+        },
+        {
+          "old": "Les lois organiques, qui",
+          "new": "Les lois organiques qui",
+          "sources": [
+            "LEGIARTI000042418171"
+          ]
+        },
+        {
+          "old": "Consti­tution",
+          "new": "Constitution",
+          "sources": [
+            "LEGIARTI000042418171"
+          ]
+        },
+        {
+          "old": "Parle­ment",
+          "new": "Parlement",
+          "sources": [
+            "LEGIARTI000042418171"
+          ]
+        },
+        {
+          "old": "l'application du titre XII",
+          "new": "l'application du titre XII.",
+          "sources": [
+            "LEGIARTI000006527645"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a92",
+      "page": 9171,
+      "jorf": "par ordonnances ayant force de loi.",
+      "comparison": "Both original transcriptions agree. DILA changes « ordonnances » to « ordonnance » in the renumbered versions.",
+      "edits": [
+        {
+          "old": "par ordonnance ayant force de loi.",
+          "new": "par ordonnances ayant force de loi.",
+          "sources": [
+            "LEGIARTI000006527646",
+            "LEGIARTI000006527647"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a92",
+      "page": 9172,
+      "jorf": "Pendant le délai prévu à l'alinéa 1er de l'article 91",
+      "comparison": "The print places a superscript « er » after « 1 ». The Sénat's plain-text extract inserts a space."
+    }
+  ]
+}

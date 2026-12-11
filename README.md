@@ -1,9 +1,15 @@
 # frLEAN
 
 The French Constitution of 4 October 1958 as a Lean 4 program. Lean's kernel
-replays **392 edits across 24 dated versions**, covering all **25 revision
+replays **370 edits across 24 dated versions**, covering all **25 revision
 laws**. It then checks the result byte for byte against the current integral
 text published by the Conseil constitutionnel. [Corpus and proof details](docs/REFERENCE.md)
+
+The replay starts from DILA's 1958 transcription with corrections verified
+against the 5 October 1958 *Journal officiel*, issue 234. The source record
+gives the printed pages and the readings used to resolve differences.
+[Original issue facsimile](https://archive.org/details/sim_journal-officiel-de-la-republique-francaise_1958-10-05_234)
+· [1958 readings](data/original-jorf.json)
 
 ## What the text says
 
@@ -23,15 +29,15 @@ interpretation. frLEAN is for research and education and provides no legal advic
 ## How it works
 
 1. [tools/fetch.py](tools/fetch.py) downloads the DILA LEGI stock and the Conseil's
-   current text, revision pages and cited texts. It reconstructs the dated DILA
-   versions and records URLs and SHA-256 hashes. [Source manifest](data/MANIFEST.json)
+   current text, revision pages and cited texts. It also checks the facsimile's
+   hash and records the sources for the dated versions. [Source manifest](data/MANIFEST.json)
 2. [tools/parse.py](tools/parse.py) diffs consecutive versions into article-level
-   creations, splices and repeals. It removes five typography-only transitions
-   and records the differences between DILA and the Conseil's current edition. [Edition gaps](docs/GAPS.md)
+   creations, splices and repeals. It applies the verified 1958 readings, folds
+   eight typography-only transitions and records current edition differences. [Edition gaps](docs/GAPS.md)
 3. [tools/gen_lean.py](tools/gen_lean.py) emits Lean definitions whose text
    elaborates to UTF-8 byte counts and base-256 natural numbers. The kernel checks
    each splice and every dated checkpoint. [Replay theorem](FrLEAN/Constitution.lean)
-4. The kernel rejects **2,129 of 2,129** historical mutations and **124 of 124**
+4. The kernel rejects **2,005 of 2,005** historical mutations and **72 of 72**
    mutations of the current-edition adjustments. Historical mutations include
    omissions, duplication, date shifts, offset shifts and changed bytes. [Mutation proofs](FrLEAN/MutationReport.lean)
 

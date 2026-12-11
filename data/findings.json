@@ -227,5 +227,82 @@
         "quote": "La loi détermine les conditions dans lesquelles s’exerce la liberté garantie à la femme d’avoir recours à une interruption volontaire de grossesse."
       }
     ]
+  },
+  {
+    "case": "original-publication",
+    "quotes": [
+      {
+        "theorem": "originalPreambleWording",
+        "text_id": "preamble",
+        "date": "1958-10-04",
+        "quote": "tels qu'ils ont été définis"
+      },
+      {
+        "theorem": "originalVacancyWording",
+        "text_id": "a7",
+        "date": "1958-10-04",
+        "quote": "après l'ouverture de la vacance ou la déclaration"
+      },
+      {
+        "theorem": "originalDissolutionDeadline",
+        "text_id": "a12",
+        "date": "1958-10-04",
+        "quote": "quarante jours au plus après la dissolution"
+      },
+      {
+        "theorem": "originalOrdinarySessions",
+        "text_id": "a12",
+        "date": "1958-10-04",
+        "quote": "des périodes prévues pour les sessions ordinaires"
+      },
+      {
+        "theorem": "singleOrdinarySession1995",
+        "text_id": "a12",
+        "date": "1995-08-05",
+        "quote": "de la période prévue pour la session ordinaire"
+      },
+      {
+        "theorem": "originalTerritorialWording",
+        "text_id": "a72",
+        "date": "1958-10-04",
+        "quote": "dans les conditions prévues par la loi"
+      },
+      {
+        "theorem": "originalTerritorialDelegate",
+        "text_id": "a72",
+        "date": "1958-10-04",
+        "quote": "le délégué du Gouvernement a la charge"
+      },
+      {
+        "theorem": "originalAssociationWording",
+        "text_id": "a88",
+        "date": "1958-10-04",
+        "quote": "la Communauté peuvent conclure des accords"
+      },
+      {
+        "theorem": "originalCommunityReplaced",
+        "text_id": "a88",
+        "date": "1995-08-05",
+        "quote": "La République peut conclure des accords"
+      },
+      {
+        "theorem": "originalAssemblyMandates",
+        "text_id": "a90",
+        "date": "1958-10-04",
+        "quote": "en fonction viendra à expiration"
+      },
+      {
+        "theorem": "renumberedInstitutionalDeadline",
+        "text_id": "a91",
+        "date": "1993-07-28",
+        "quote": "seront mises en place dans le délai de quatre mois"
+      },
+      {
+        "theorem": "renumberedProvisionalOrdinances",
+        "text_id": "a92",
+        "date": "1993-07-28",
+        "quote": "par ordonnances ayant force de loi"
+      }
+    ]
   }
 ]

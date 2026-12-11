@@ -1,0 +1,171 @@
+[
+  {
+    "id": "noumea-ballot",
+    "grade": "Read",
+    "where": "Articles 76 and 77",
+    "title": "A completed ballot still has a constitutional timetable",
+    "summary": "Article 76 still governs the consultation that approved the Nouméa Accord on 8 November 1998. Article 77 uses the electoral table from that ballot for a separate, continuing purpose.",
+    "quotes": [
+      "newCaledoniaConsultationDeadline",
+      "newCaledoniaElectoralTable"
+    ],
+    "sources": [
+      {
+        "label": "Conseil constitutionnel, decision 99-410 DC",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1999/99410DC.htm"
+      }
+    ]
+  },
+  {
+    "id": "referendum-route",
+    "grade": "Read",
+    "where": "Articles 11 and 89",
+    "title": "The 1962 revision used Article 11",
+    "summary": "The decree invoked Article 11, and Article 6 gained direct election. Article 89 requires identical votes by both chambers and sets limits for territorial integrity and the republican form. The Conseil declined to review the referendum law in 1962. These sources document the route and leave the legality of reusing it open.",
+    "quotes": [
+      "article11Before1962",
+      "decreeInvokes11",
+      "directElection",
+      "revisionBothChambers",
+      "revisionTerritory",
+      "revisionRepublic"
+    ],
+    "proofs": [
+      "FrLEAN.Amendment.article11_route_1962"
+    ],
+    "sources": [
+      {
+        "label": "Conseil constitutionnel, decision 62-20 DC",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1962/6220DC.htm"
+      }
+    ]
+  },
+  {
+    "id": "emergency-review",
+    "grade": "Lean",
+    "where": "Article 16",
+    "title": "Emergency review can continue beyond sixty days",
+    "summary": "The 2008 addition permits referral after thirty days and provides for review by operation of law at sixty days and later. The review model has no last review day. Review addresses whether the original conditions still hold.",
+    "quotes": [
+      "emergencyReview30",
+      "emergencyReview60",
+      "emergencyConditions"
+    ],
+    "proofs": [
+      "FrLEAN.Emergency.review_at_thirty_and_sixty_added_in_2008",
+      "FrLEAN.Emergency.no_last_day_for_review"
+    ]
+  },
+  {
+    "id": "session-limit",
+    "grade": "Lean",
+    "where": "Article 49.3",
+    "title": "The session limit turns on the bill",
+    "summary": "The session-limit model permits the first other bill and rejects a second. Finance and social security financing bills are outside that count. The text retains the censure mechanism.",
+    "quotes": [
+      "confidenceFinance",
+      "confidenceOther",
+      "confidenceCensure"
+    ],
+    "proofs": [
+      "FrLEAN.Confidence.second_other_bill_fails",
+      "FrLEAN.Confidence.financial_bills_unrestricted_by_other_bill_limit"
+    ]
+  },
+  {
+    "id": "presidential-term",
+    "grade": "Lean",
+    "where": "Article 6",
+    "title": "The presidential term shortened before the consecutive limit",
+    "summary": "Direct election in 1962 kept the seven-year term. The 2000 revision shortened it to five years. The 2008 wording caps consecutive terms at two.",
+    "quotes": [
+      "directElection",
+      "presidentialFiveYearTerm",
+      "presidentialConsecutiveLimit"
+    ],
+    "proofs": [
+      "FrLEAN.Presidency.term_changes"
+    ]
+  },
+  {
+    "id": "presidential-vacancy",
+    "grade": "Lean",
+    "where": "Article 7",
+    "title": "A presidential vacancy suspends revision and confidence procedures",
+    "summary": "Article 7 suspends application of Articles 49, 50 and 89 during a vacancy. Its separate interim-powers sentence withholds Articles 11 and 12 from the acting president.",
+    "quotes": [
+      "presidentialVacancyProcedures",
+      "presidentialInterimExceptions"
+    ],
+    "proofs": [
+      "FrLEAN.Presidency.vacancy_restrictions"
+    ]
+  },
+  {
+    "id": "reused-title",
+    "grade": "Lean",
+    "where": "Titles XII and XIII · Articles 1 and 77",
+    "title": "The same article number changed jobs",
+    "summary": "The Communauté title moved from XII to XIII and was repealed. Article 1 lost its Communauté wording in 1995. Article 77 reappeared in 1998 with a New Caledonia provision.",
+    "quotes": [
+      "communityTitleOriginal",
+      "communityTitleRenumbered",
+      "communityArticleOneOriginal",
+      "newCaledoniaOrganicLaw"
+    ],
+    "proofs": [
+      "FrLEAN.Transitional.former_community_title_renumbered_and_repealed",
+      "FrLEAN.Transitional.article_one_loses_community",
+      "FrLEAN.Transitional.new_caledonia_reuses_article_numbers"
+    ]
+  },
+  {
+    "id": "accession-quorums",
+    "grade": "Read",
+    "where": "Articles 88-5 and 89",
+    "title": "An EU accession bill can face two supermajority gates",
+    "summary": "Article 88-5 makes referendum the default. An identical three-fifths motion in each assembly can authorize the route under Article 89, paragraph three, which itself sets a three-fifths threshold in Congrès.",
+    "quotes": [
+      {
+        "edition": "conseil",
+        "id": "a88_5",
+        "quote": "est soumis au référendum par le Président de la République."
+      },
+      {
+        "edition": "conseil",
+        "id": "a88_5",
+        "quote": "par le vote d'une motion adoptée en termes identiques par chaque assemblée à la majorité des trois cinquièmes"
+      },
+      {
+        "edition": "conseil",
+        "id": "a88_5",
+        "quote": "selon la procédure prévue au troisième alinéa de l'article 89."
+      },
+      "revisionThreeFifths"
+    ]
+  },
+  {
+    "id": "treaty-heading",
+    "grade": "Read",
+    "where": "Title VI · Article 53",
+    "title": "The treaty heading differs across official editions",
+    "summary": "The Conseil heading says « DES TRAITÉS INTERNATIONAUX ». The DILA heading also names international agreements, as do the provisions beneath it. The difference is editorial evidence.",
+    "quotes": [
+      {
+        "edition": "conseil",
+        "id": "title_VI",
+        "quote": "DES TRAITÉS INTERNATIONAUX"
+      },
+      {
+        "edition": "legi",
+        "id": "title_VI",
+        "quote": "Des traités et accords internationaux"
+      },
+      {
+        "edition": "conseil",
+        "id": "a53",
+        "quote": "les traités ou accords relatifs à l'organisation internationale"
+      }
+    ]
+  }
+]

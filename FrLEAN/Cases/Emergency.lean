@@ -26,4 +26,10 @@ theorem referral_precedes_review_on_own_initiative :
   intro days review
   omega
 
+theorem no_last_day_for_review (last : Nat) :
+    ∃ later, last < later ∧ ReviewOnOwnInitiative later := by
+  refine ⟨last + 60 + 1, by omega, ?_⟩
+  unfold ReviewOnOwnInitiative
+  omega
+
 end FrLEAN.Emergency

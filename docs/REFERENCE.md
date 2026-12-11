@@ -75,6 +75,24 @@ splices in that batch. Creation requires absence. Repeal checks the full old
 text before removing it. Identifiers follow the printed number, so Art. 77
 can be removed and later reintroduced with a different subject. [History kernel](../FrLEAN/Kernel/History.lean)
 
+## Findings and word counts
+
+`data/faults.json` is the findings catalogue. A **Lean** entry cites
+kernel-checked quotations and any named model theorem. A **Read** entry uses
+checked quotations to support a historical or legal reading. The corpus audit
+checks the quotations in their specified editions. The Lean audit checks that
+each cited model theorem exists in the compiled library.
+
+The spent-text statistic counts the words of whole provisions that govern a
+completed event. The current count covers Article 76. Article 77 still assigns
+functions to the organic law and uses the electoral table from that vote.
+The denominator includes the preamble and article bodies and excludes headings,
+article labels and editorial annotations. A word is a whitespace-delimited
+token containing a letter or digit. The era chart assigns each word to the
+edit that last wrote its first UTF-8 byte. Bytes introduced by Conseil edition
+adjustments have their own category. [Spent classification](../data/spent.json)
+· [Figure generator](../tools/readme_assets.py)
+
 ## Lean interface
 
 Import `FrLEAN`. Article identifiers use `a` plus the article number, with

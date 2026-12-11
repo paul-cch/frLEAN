@@ -8,3 +8,4 @@ import FrLEAN.Cases.Emergency
 import FrLEAN.Cases.Confidence
 import FrLEAN.Cases.Transitional
 import FrLEAN.Cases.Rights
+import FrLEAN.Cases.Presidency

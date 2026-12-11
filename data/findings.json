@@ -304,5 +304,40 @@
         "quote": "par ordonnances ayant force de loi"
       }
     ]
+  },
+  {
+    "case": "presidency",
+    "quotes": [
+      {
+        "theorem": "presidentialFiveYearTerm",
+        "text_id": "a6",
+        "date": "2000-10-03",
+        "quote": "élu pour cinq ans au suffrage universel direct"
+      },
+      {
+        "theorem": "presidentialConsecutiveLimit",
+        "text_id": "a6",
+        "date": "2008-07-25",
+        "quote": "Nul ne peut exercer plus de deux mandats consécutifs."
+      },
+      {
+        "theorem": "presidentialInterimExceptions",
+        "text_id": "a7",
+        "date": "2024-03-10",
+        "quote": "à l'exception de celles prévues aux articles 11 et 12 ci-dessous"
+      },
+      {
+        "theorem": "presidentialVacancyProcedures",
+        "text_id": "a7",
+        "date": "2024-03-10",
+        "quote": "Il ne peut être fait application ni des articles 49 et 50 ni de l'article 89 de la Constitution durant la vacance de la Présidence de la République"
+      },
+      {
+        "theorem": "newCaledoniaElectoralTable",
+        "text_id": "a77",
+        "date": "2024-03-10",
+        "quote": "le tableau dressé à l'occasion du scrutin prévu audit article 76 et comprenant les personnes non admises à y participer."
+      }
+    ]
   }
 ]

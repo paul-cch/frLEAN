@@ -143,4 +143,19 @@ theorem renumberedInstitutionalDeadline : HasQuote a91 19930728 (law!"seront mis
 theorem renumberedProvisionalOrdinances : HasQuote a92 19930728 (law!"par ordonnances ayant force de loi") :=
   quote_of_at (offset := 220) (by decide +kernel)
 
+theorem presidentialFiveYearTerm : HasQuote a6 20001003 (law!"élu pour cinq ans au suffrage universel direct") :=
+  quote_of_at (offset := 36) (by decide +kernel)
+
+theorem presidentialConsecutiveLimit : HasQuote a6 20080725 (law!"Nul ne peut exercer plus de deux mandats consécutifs.") :=
+  quote_of_at (offset := 86) (by decide +kernel)
+
+theorem presidentialInterimExceptions : HasQuote a7 20240310 (law!"à l'exception de celles prévues aux articles 11 et 12 ci-dessous") :=
+  quote_of_at (offset := 887) (by decide +kernel)
+
+theorem presidentialVacancyProcedures : HasQuote a7 20240310 (law!"Il ne peut être fait application ni des articles 49 et 50 ni de l'article 89 de la Constitution durant la vacance de la Présidence de la République") :=
+  quote_of_at (offset := 3035) (by decide +kernel)
+
+theorem newCaledoniaElectoralTable : HasQuote a77 20240310 (law!"le tableau dressé à l'occasion du scrutin prévu audit article 76 et comprenant les personnes non admises à y participer.") :=
+  quote_of_at (offset := 1641) (by decide +kernel)
+
 end FrLEAN.Citations

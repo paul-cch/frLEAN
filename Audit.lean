@@ -5,6 +5,14 @@ open Lean Elab Command
 
 run_cmd do
   let env ← getEnv
+  let catalogue ← IO.FS.readFile "data/faults.json"
+  let .ok entries := (Json.parse catalogue).bind Json.getArr?
+    | throwError "Cannot read the findings catalogue"
+  for entry in entries do
+    if let .ok names := entry.getObjValAs? (Array String) "proofs" then
+      for name in names do
+        let some (.thmInfo _) := env.find? name.toName
+          | throwError "Missing theorem cited by the findings catalogue: {name}"
   let permitted : List Name := [`propext, `Classical.choice, `Quot.sound]
   let mut theoremCount : Nat := 0
   for (name, info) in env.constants.toList do

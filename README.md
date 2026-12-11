@@ -33,12 +33,14 @@ Article 77 still uses the electoral table drawn up for that ballot to define the
 
 ### Its procedures have sharp edges
 
-- **A revision took the ordinary referendum route.** Article 89 requires identical votes in both chambers. The 1962 decree invoked Article 11, and the resulting Article 6 switched to direct presidential election. The decree and the change in wording are checked in Lean. The legality of reusing that route is a question of interpretation. [Amendment model](FrLEAN/Model/Amendment.lean)
-- **Emergency review has dates. The text gives no fixed end date.** Article 16 adds review on referral after thirty days and review by operation of law at sixty. The Conseil checks whether the conditions still hold and issues a public opinion. **Lean** · [Emergency powers](FrLEAN/Cases/Emergency.lean)
+- **A revision took the ordinary referendum route.** Article 89 requires identical votes in both chambers. The 1962 decree invoked Article 11, and the resulting Article 6 switched to direct presidential election. Lean checks the decree and the change in wording. Reusing the route raises a separate legal question. **Read** · [Amendment model](FrLEAN/Model/Amendment.lean)
+- **Emergency review can continue beyond sixty days.** Article 16 adds review on referral after thirty days and review by operation of law at sixty and later. The Conseil checks whether the conditions still hold and issues a public opinion. **Lean** · [Emergency powers](FrLEAN/Cases/Emergency.lean)
 - **The session limit in Article 49.3 depends on the bill.** The text sets aside finance and social security financing bills, then allows « un autre projet ou une proposition de loi par session ». **Lean** · [Confidence motions](FrLEAN/Cases/Confidence.lean)
+- **A vacancy suspends revision and confidence procedures.** Article 7 suspends Articles 49, 50 and 89 during a presidential vacancy. It also withholds the referendum and dissolution powers from the acting president. **Lean** · [Presidency](FrLEAN/Cases/Presidency.lean)
+- **The presidential term shortened before the consecutive limit.** The 1962 direct election kept a seven-year term. The 2000 revision made it five years, and the 2008 revision capped consecutive terms at two. **Lean** · [Presidency](FrLEAN/Cases/Presidency.lean)
 - **The same article number changed jobs.** Article 77 was part of the former Communauté title, disappeared in 1995 and returned in 1998 under New Caledonia. Article 1 lost its own Communauté wording in 1995. **Lean** · [Transitional provisions](FrLEAN/Cases/Transitional.lean)
 
-**Lean** means the kernel verifies the cited wording or a stated model property. **Read** means the quotation is checked and the finding depends on interpretation or an event outside the Constitution. The French corpus yielded fewer findings than chiLEAN. This project is for research and education and provides no legal advice.
+**Lean** means the kernel verifies the cited wording or a stated model property. **Read** means the quotation is checked and the finding depends on interpretation or an event outside the Constitution. Our catalogue is smaller than chiLEAN’s. [Complete findings and evidence](data/faults.json) This project is for research and education and provides no legal advice.
 
 ## How it works
 

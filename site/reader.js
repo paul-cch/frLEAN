@@ -3,6 +3,7 @@ import { batches, textAt, versionAt } from "./engine.js";
 const element = id => document.getElementById(id);
 const search = element("article-search");
 const index = element("article-index");
+const picker = element("provision-picker");
 const edition = element("edition");
 const recorded = element("recorded");
 const dateInput = element("reading-date");
@@ -10,7 +11,8 @@ const provision = element("provision");
 const historyPanel = element("history");
 const status = element("reader-status");
 const dateFormatter = new Intl.DateTimeFormat("en-GB", {dateStyle: "long", timeZone: "UTC"});
-const displayDate = date => dateFormatter.format(new Date(date + "T00:00:00Z"));
+const shortDateFormatter = new Intl.DateTimeFormat("en-GB", {dateStyle: "medium", timeZone: "UTC"});
+const displayDate = (date, formatter = dateFormatter) => formatter.format(new Date(date + "T00:00:00Z"));
 
 function node(tag, content, className) {
   const value = document.createElement(tag);
@@ -85,16 +87,21 @@ function renderFindings(corpus) {
 }
 
 function start(corpus) {
+  const narrow = matchMedia("(max-width: 760px)");
+  const updatePicker = () => { picker.open = !narrow.matches; };
+  updatePicker();
+  narrow.addEventListener("change", updatePicker);
+
   const query = new URLSearchParams(location.search);
   const requested = query.get("article");
   let selected = Object.hasOwn(corpus.provisions, requested) ? requested : "preamble";
   let date = validDate(query.get("date")) ? query.get("date") : corpus.latest;
   let conseil = !validDate(query.get("date"));
-  const placeholder = node("option", "Choose a consolidation");
+  const placeholder = node("option", "Select…");
   placeholder.value = "";
   recorded.append(placeholder);
   for (const day of Object.keys(corpus.versions).reverse()) {
-    const option = node("option", displayDate(day));
+    const option = node("option", displayDate(day, shortDateFormatter));
     option.value = day;
     recorded.append(option);
   }
@@ -120,7 +127,11 @@ function start(corpus) {
       if (id === selected) button.setAttribute("aria-current", "true");
       button.addEventListener("click", () => {
         selected = id;
-        render(true);
+        render(!narrow.matches);
+        if (narrow.matches) {
+          picker.open = false;
+          picker.querySelector("summary").focus();
+        }
       });
       fragment.append(button);
       count++;

@@ -21,9 +21,14 @@ LEGITEXT000006071194. The Sénat supplies its original 1958 transcription.
 The 1958 readings also cite the Journal officiel of 5 October 1958, issue 234,
 pages 9151–9173, from the Internet Archive microfilm reproduction.
 https://archive.org/details/sim_journal-officiel-de-la-republique-francaise_1958-10-05_234
+The reader displays a crop of the masthead and opening text on page 9151.
 See docs/GAPS.md for source discrepancies and limits.
 
 LEGI open data is distributed by DILA under the Licence Ouverte 2.0.
 The pinned stock is Freemium_legi_global_20261108-140000.tar.gz, 8 November 2026.
 https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz
 https://www.data.gouv.fr/datasets/legi-codes-lois-et-reglements-consolides
+
+The reader embeds Source Serif 4 from Adobe, distributed under the SIL
+Open Font License 1.1. See site/fonts/OFL-Source-Serif-4.txt.
+https://github.com/adobe-fonts/source-serif

@@ -33,14 +33,16 @@ def export_corpus() -> dict:
     }
 
 
-def page(stats: dict) -> str:
+def page(stats: dict, original: str) -> str:
+    facsimile = load(DATA / "original-jorf.json")["facsimile"]
+    facsimile_url = escape(facsimile["item_url"])
+    first_page = facsimile["constitution_pages"][0]
     figures = [
-        (f"{stats['spent_share']:.2%}", "spent wording"),
         (stats["laws"], "revision laws"),
         (stats["versions"], "dated versions"),
-        (stats["edits"], "checked edits"),
+        (stats["edits"], "edits replayed"),
     ]
-    metrics = "".join(f"<div><dt>{escape(label)}</dt><dd>{value}</dd></div>" for value, label in figures)
+    metrics = "".join(f"<div><dt>{label}</dt><dd>{value}</dd></div>" for value, label in figures)
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -66,34 +68,39 @@ def page(stats: dict) -> str:
   </header>
   <main class="shell">
     <section class="intro" aria-labelledby="main-title">
-      <div>
-        <p class="kicker">4 October 1958</p>
+      <div class="intro-copy">
+        <p class="kicker intro-date"><time datetime="{original}">4 October 1958</time></p>
         <h1 id="main-title">The French Constitution</h1>
-        <p>Every revision, from the original publication to the current Conseil constitutionnel edition.</p>
-        <a class="primary" href="#reader">Browse the text <span aria-hidden="true">↓</span></a>
+        <p class="dek">Read any dated edition and see what changed.</p>
+        <dl class="metrics" aria-label="Corpus statistics">{metrics}</dl>
+        <a class="original-link" href="?article=preamble&amp;date={original}#reader">Read the original text <span aria-hidden="true">→</span></a>
       </div>
-      <aside class="spotlight">
-        <p class="kicker">Article 76 · New Caledonia</p>
-        <blockquote lang="fr">« avant le 31 décembre 1998 »</blockquote>
-        <p>The Constitution still calls for the vote that approved the Nouméa Accord.</p>
-        <a href="?article=a76#reader">Read the provision <span aria-hidden="true">→</span></a>
-      </aside>
+      <figure class="facsimile">
+        <img src="journal-officiel-1958.webp" width="1100" height="511" alt="Masthead and opening lines of the Constitution as printed in the Journal officiel">
+        <figcaption>
+          <a href="{facsimile_url}"><cite lang="fr">Journal officiel</cite> · 5 October 1958 · p. {first_page} <span aria-hidden="true">↗</span></a>
+        </figcaption>
+      </figure>
     </section>
-    <dl class="metrics" aria-label="Corpus statistics">{metrics}</dl>
     <section id="reader" aria-labelledby="reader-title">
-      <h2 id="reader-title">Read the Constitution</h2>
+      <h2 id="reader-title">Reader</h2>
       <p id="reader-status" role="status">Loading the constitutional text…</p>
       <div class="reader" id="workspace" hidden>
         <aside class="sidebar" aria-label="Provision index">
-          <label for="article-search">Find a provision</label>
-          <input id="article-search" type="search" placeholder="Article 16, référendum…" autocomplete="off">
-          <nav id="article-index" aria-label="Provisions"></nav>
+          <details id="provision-picker" open>
+            <summary>Browse provisions</summary>
+            <div class="index-content">
+              <label for="article-search">Find a provision</label>
+              <input id="article-search" type="search" placeholder="Article 16, référendum…" autocomplete="off">
+              <nav id="article-index" aria-label="Provisions"></nav>
+            </div>
+          </details>
         </aside>
         <div class="reading">
           <div class="toolbar">
             <div class="field">
               <label for="edition">Edition</label>
-              <select id="edition"><option value="conseil">Current Conseil text</option><option value="dated">Dated consolidation</option></select>
+              <select id="edition"><option value="conseil">Conseil text</option><option value="dated">Dated text</option></select>
             </div>
             <div class="field">
               <label for="recorded">Recorded dates</label>
@@ -111,6 +118,7 @@ def page(stats: dict) -> str:
     </section>
     <section id="findings" aria-labelledby="findings-title">
       <h2 id="findings-title">Findings</h2>
+      <p class="finding-lead"><strong>{stats['spent_share']:.2%}</strong> of the current text is classified as spent. <a href="?article=a76#reader">Article 76</a> still calls for the vote that approved the Nouméa Accord in 1998.</p>
       <p class="muted"><strong>Lean</strong> marks proofs of wording or model properties. <strong>Read</strong> marks readings supported by checked quotations.</p>
       <div id="findings-list" class="findings-list"></div>
     </section>
@@ -128,10 +136,11 @@ def main() -> None:
     corpus = export_corpus()
     output = SITE / "dist"
     output.mkdir(exist_ok=True)
-    (output / "index.html").write_text(page(corpus["stats"]), encoding="utf-8")
+    (output / "index.html").write_text(page(corpus["stats"], corpus["original"]), encoding="utf-8")
     dump(output / "corpus.json", corpus)
-    for name in ("engine.js", "reader.js", "style.css"):
+    for name in ("engine.js", "reader.js", "style.css", "journal-officiel-1958.webp"):
         shutil.copyfile(SITE / name, output / name)
+    shutil.copytree(SITE / "fonts", output / "fonts", dirs_exist_ok=True)
     shutil.copyfile(ROOT / "assets" / "logo-light.svg", output / "logo-light.svg")
     print("Built site/dist")
 

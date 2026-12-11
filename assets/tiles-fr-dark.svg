@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="840" height="102" viewBox="0 0 840 102"
+     role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, sans-serif">
+  <title id="title">frLEAN en chiffres</title>
+  <desc id="desc">0,77 % du texte est épuisé, 25 lois de révision, 24 versions datées, 370 modifications</desc>
+  <rect x="0" y="0" width="204" height="102" rx="10" fill="#182927"/>
+  <text x="16" y="51" fill="#efaa7d" font-size="38" font-weight="730" text-anchor="start">0,77 %</text>
+  <text x="16" y="79" fill="#acbfba" font-size="17" font-weight="400" text-anchor="start">du texte est épuisé</text>
+  <rect x="212" y="0" width="204" height="102" rx="10" fill="#182927"/>
+  <text x="228" y="51" fill="#edf7f3" font-size="38" font-weight="730" text-anchor="start">25</text>
+  <text x="228" y="79" fill="#acbfba" font-size="17" font-weight="400" text-anchor="start">lois de révision</text>
+  <rect x="424" y="0" width="204" height="102" rx="10" fill="#182927"/>
+  <text x="440" y="51" fill="#edf7f3" font-size="38" font-weight="730" text-anchor="start">24</text>
+  <text x="440" y="79" fill="#acbfba" font-size="17" font-weight="400" text-anchor="start">versions datées</text>
+  <rect x="636" y="0" width="204" height="102" rx="10" fill="#182927"/>
+  <text x="652" y="51" fill="#edf7f3" font-size="38" font-weight="730" text-anchor="start">370</text>
+  <text x="652" y="79" fill="#acbfba" font-size="17" font-weight="400" text-anchor="start">modifications</text>
+</svg>

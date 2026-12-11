@@ -1,5 +1,7 @@
 # Source gaps and edition decisions
 
+[Français](GAPS.fr.md)
+
 ## Access and coverage
 
 - The Légifrance consolidated page and the original `jo_pdf.do` endpoint

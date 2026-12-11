@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="840" height="310" viewBox="0 0 840 310"
+     role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, sans-serif">
+  <title id="title">Dispositions épuisées et périodes de révision</title>
+  <desc id="desc">83 mots sur 10 787 relèvent de dispositions épuisées. Texte de 1958, 4 105 mots, 1960–1989, 377 mots, 1990–1999, 1 477 mots, 2000–2007, 1 877 mots, 2008–2009, 2 915 mots, Depuis 2010, 26 mots, Ajustements d’édition, 10 mots.</desc>
+  <text x="0" y="23" fill="#edf7f3" font-size="19" font-weight="650" text-anchor="start">Mots du texte en vigueur</text>
+  <rect x="0" y="37" width="840" height="18" rx="4" fill="#182927"/>
+  <rect x="0" y="37" width="6.46" height="18" rx="1" fill="#efaa7d"/>
+  <text x="0" y="82" fill="#efaa7d" font-size="17" font-weight="650" text-anchor="start">83 dans les dispositions épuisées · 0,77 %</text>
+  <text x="840" y="82" fill="#acbfba" font-size="17" font-weight="400" text-anchor="end">10 704 autres mots</text>
+  <text x="0" y="132" fill="#edf7f3" font-size="19" font-weight="650" text-anchor="start">Mots en vigueur par période d’écriture du premier octet</text>
+  <rect x="0.0" y="146" width="319.66" height="18" rx="0" fill="#9ed0c3"/>
+  <rect x="0" y="187" width="14" height="14" rx="2" fill="#9ed0c3"/>
+  <text x="23" y="199" fill="#edf7f3" font-size="17" font-weight="400" text-anchor="start">Texte de 1958</text>
+  <text x="393" y="199" fill="#acbfba" font-size="17" font-weight="400" text-anchor="end">4 105 · 38,06 %</text>
+  <rect x="319.66" y="146" width="29.36" height="18" rx="0" fill="#7bb5a7"/>
+  <rect x="420" y="187" width="14" height="14" rx="2" fill="#7bb5a7"/>
+  <text x="443" y="199" fill="#edf7f3" font-size="17" font-weight="400" text-anchor="start">1960–1989</text>
+  <text x="813" y="199" fill="#acbfba" font-size="17" font-weight="400" text-anchor="end">377 · 3,49 %</text>
+  <rect x="349.02" y="146" width="115.02" height="18" rx="0" fill="#5a998b"/>
+  <rect x="0" y="219" width="14" height="14" rx="2" fill="#5a998b"/>
+  <text x="23" y="231" fill="#edf7f3" font-size="17" font-weight="400" text-anchor="start">1990–1999</text>
+  <text x="393" y="231" fill="#acbfba" font-size="17" font-weight="400" text-anchor="end">1 477 · 13,69 %</text>
+  <rect x="464.04" y="146" width="146.16" height="18" rx="0" fill="#477c70"/>
+  <rect x="420" y="219" width="14" height="14" rx="2" fill="#477c70"/>
+  <text x="443" y="231" fill="#edf7f3" font-size="17" font-weight="400" text-anchor="start">2000–2007</text>
+  <text x="813" y="231" fill="#acbfba" font-size="17" font-weight="400" text-anchor="end">1 877 · 17,40 %</text>
+  <rect x="610.2" y="146" width="227.0" height="18" rx="0" fill="#365d58"/>
+  <rect x="0" y="251" width="14" height="14" rx="2" fill="#365d58"/>
+  <text x="23" y="263" fill="#edf7f3" font-size="17" font-weight="400" text-anchor="start">2008–2009</text>
+  <text x="393" y="263" fill="#acbfba" font-size="17" font-weight="400" text-anchor="end">2 915 · 27,02 %</text>
+  <rect x="837.2" y="146" width="2.02" height="18" rx="0" fill="#284541"/>
+  <rect x="420" y="251" width="14" height="14" rx="2" fill="#284541"/>
+  <text x="443" y="263" fill="#edf7f3" font-size="17" font-weight="400" text-anchor="start">Depuis 2010</text>
+  <text x="813" y="263" fill="#acbfba" font-size="17" font-weight="400" text-anchor="end">26 · 0,24 %</text>
+  <rect x="839.22" y="146" width="0.78" height="18" rx="0" fill="#8d5d42"/>
+  <rect x="0" y="283" width="14" height="14" rx="2" fill="#8d5d42"/>
+  <text x="23" y="295" fill="#edf7f3" font-size="17" font-weight="400" text-anchor="start">Ajustements d’édition</text>
+  <text x="393" y="295" fill="#acbfba" font-size="17" font-weight="400" text-anchor="end">10 · 0,09 %</text>
+</svg>

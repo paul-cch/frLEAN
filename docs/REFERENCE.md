@@ -1,5 +1,7 @@
 # frLEAN reference
 
+[Français](REFERENCE.fr.md)
+
 frLEAN models the French Constitution from promulgation on 4 October 1958
 through the DILA consolidation of 10 March 2024. The current text is the Conseil
 constitutionnel's integral edition as consulted on 10 December 2026.
@@ -147,6 +149,8 @@ documents and the provenance checks. [Known gaps](GAPS.md)
 ## Static reader
 
 `python3 site/build.py` writes `site/dist`. Serve that directory over HTTP.
+The English edition is at the site root and French is at `fr/`. Both read
+the same corpus. Switching languages preserves the selected provision and date.
 The browser replays the original UTF-8 bytes and ordered edits. It uses the
 latest consolidation on or before a chosen date, with a separate option for
 the current Conseil edition. The change history groups exact operations by

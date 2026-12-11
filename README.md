@@ -9,6 +9,10 @@
   The French Constitution of 4 October 1958 and every revision, checked in <a href="https://lean-lang.org">Lean</a>.
 </p>
 
+<p align="center">
+  <a href="https://paul-cch.github.io/frLEAN/">Open the reader</a> · <a href="README.fr.md" lang="fr">Français</a>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/tiles-dark.svg">
   <img src="assets/tiles-light.svg" width="840" alt="Spent text share, revision laws, dated versions and checked edits">
@@ -50,7 +54,7 @@ DILA’s dated versions supply the history. Readings checked against the origina
 
 ## Run it
 
-[Open the online reader](https://paul-cch.github.io/frLEAN/).
+[Open the online reader](https://paul-cch.github.io/frLEAN/) or the [French edition](https://paul-cch.github.io/frLEAN/fr/).
 
 You need elan and Python. Node runs the agreement check.
 

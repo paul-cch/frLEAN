@@ -5,8 +5,6 @@
   </picture>
 </p>
 
-<h1 align="center">frLEAN</h1>
-
 <p align="center">
   The French Constitution of 4 October 1958 and every revision, checked in <a href="https://lean-lang.org">Lean</a>.
 </p>
@@ -25,6 +23,7 @@ Article 76 calls the people of New Caledonia to vote on the Nouméa Accord « av
 Article 77 still uses the electoral table drawn up for that ballot to define the electorate for New Caledonia’s assemblies. The spent-text count covers the completed consultation in Article 76. It leaves out Article 77 and the rest of Title XIII. **Lean** for the wording · [Title XIII](data/current.json)
 
 <!-- spent-summary:start -->
+**0.77% of the current text** (83 of 10,787 words) is classified as spent.
 <!-- spent-summary:end -->
 
 <picture>

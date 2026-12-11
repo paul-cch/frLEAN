@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="132" viewBox="0 0 360 132"
+     role="img" aria-labelledby="title" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, sans-serif">
+  <title id="title">frLEAN</title>
+  <g stroke="#49615e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M170 12h16l7 7v20h-23z M186 12v8h7 M175 25h12 M175 31h12"/>
+    <path d="M165 17v27h23"/>
+  </g>
+  <text x="180" y="105" text-anchor="middle" fill="#173132" font-size="66" letter-spacing="-3"><tspan font-weight="400">fr</tspan><tspan font-weight="780">LEAN</tspan></text>
+</svg>

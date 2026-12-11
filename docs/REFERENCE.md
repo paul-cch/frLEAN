@@ -144,6 +144,21 @@ The kernel establishes equality against those inputs. Source authenticity,
 edition choice, extraction and legal commencement rely on the official
 documents and the provenance checks. [Known gaps](GAPS.md)
 
+## Static reader
+
+`python3 site/build.py` writes `site/dist`. Serve that directory over HTTP.
+The browser replays the original UTF-8 bytes and ordered edits. It uses the
+latest consolidation on or before a chosen date, with a separate option for
+the current Conseil edition. The change history groups exact operations by
+date and links to the revision laws. A link such as
+`?article=a76&date=1998-07-21#reader` opens that provision and date.
+
+`node tools/agree.mjs` builds the same site, runs the Lean replay and compares
+the browser engine's UTF-8 output for every provision at every recorded date.
+It checks absences, provision order and the full current Conseil document.
+The workflow deploys the static files using GitHub Pages' built-in token.
+[JavaScript engine](../site/engine.js) · [Lean export](../tools/ReplayExport.lean)
+
 ## Regeneration
 
 ```bash

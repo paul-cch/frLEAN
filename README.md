@@ -40,7 +40,7 @@ Article 77 still uses the electoral table drawn up for that ballot to define the
 - **The presidential term shortened before the consecutive limit.** The 1962 direct election kept a seven-year term. The 2000 revision made it five years, and the 2008 revision capped consecutive terms at two. **Lean** · [Presidency](FrLEAN/Cases/Presidency.lean)
 - **The same article number changed jobs.** Article 77 was part of the former Communauté title, disappeared in 1995 and returned in 1998 under New Caledonia. Article 1 lost its own Communauté wording in 1995. **Lean** · [Transitional provisions](FrLEAN/Cases/Transitional.lean)
 
-**Lean** means the kernel verifies the cited wording or a stated model property. **Read** means the quotation is checked and the finding depends on interpretation or an event outside the Constitution. Our catalogue is smaller than chiLEAN’s. [Complete findings and evidence](data/faults.json) This project is for research and education and provides no legal advice.
+**Lean** means the kernel verifies the cited wording or a stated model property. **Read** means the quotation is checked and the finding depends on interpretation or an event outside the Constitution. Our catalogue is smaller than chiLEAN’s. This project is for research and education and provides no legal advice. [Complete findings and evidence](data/faults.json)
 
 ## How it works
 
@@ -48,11 +48,20 @@ DILA’s dated versions supply the history. Readings checked against the origina
 
 ## Run it
 
-With elan, Python and ripgrep installed, run:
+You need elan, Python and ripgrep. Node runs the agreement check.
 
 ```bash
 lake build
 bash tools/audit.sh
+node tools/agree.mjs
+```
+
+The agreement check builds the static site and compares JavaScript with Lean
+for every recorded date. To build and serve the reader locally, run:
+
+```bash
+python3 site/build.py
+python3 -m http.server --directory site/dist
 ```
 
 The build and audit run offline once the pinned Lean toolchain is installed. [Source manifest](data/MANIFEST.json)

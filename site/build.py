@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import shutil
 import sys
+from hashlib import sha256
 from html import escape
 from pathlib import Path
 
@@ -33,7 +34,7 @@ def export_corpus() -> dict:
     }
 
 
-def page(corpus: dict) -> str:
+def page(corpus: dict, stylesheet_version: str) -> str:
     stats = corpus["stats"]
     original = corpus["original"]
     grades = {finding["id"]: finding["grade"] for finding in corpus["findings"]}
@@ -54,7 +55,7 @@ def page(corpus: dict) -> str:
   <meta name="description" content="Read every dated version of the French Constitution, replayed in Lean and JavaScript.">
   <title>frLEAN · The French Constitution</title>
   <link rel="icon" href="logo-light.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v={stylesheet_version}">
   <script type="module" src="reader.js"></script>
 </head>
 <body>
@@ -186,9 +187,12 @@ def main() -> None:
     corpus = export_corpus()
     output = SITE / "dist"
     output.mkdir(exist_ok=True)
-    (output / "index.html").write_text(page(corpus), encoding="utf-8")
+    stylesheet = (SITE / "style.css").read_bytes()
+    stylesheet_version = sha256(stylesheet).hexdigest()[:16]
+    (output / "style.css").write_bytes(stylesheet)
+    (output / "index.html").write_text(page(corpus, stylesheet_version), encoding="utf-8")
     dump(output / "corpus.json", corpus)
-    for name in ("engine.js", "reader.js", "style.css", "journal-officiel-1958.webp"):
+    for name in ("engine.js", "reader.js", "journal-officiel-1958.webp"):
         shutil.copyfile(SITE / name, output / name)
     shutil.copytree(SITE / "fonts", output / "fonts", dirs_exist_ok=True)
     shutil.copyfile(ROOT / "assets" / "logo-light.svg", output / "logo-light.svg")

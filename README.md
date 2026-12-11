@@ -52,7 +52,7 @@ DILA’s dated versions supply the history. Readings checked against the origina
 
 [Open the online reader](https://paul-cch.github.io/frLEAN/).
 
-You need elan, Python and ripgrep. Node runs the agreement check.
+You need elan and Python. Node runs the agreement check.
 
 ```bash
 lake build

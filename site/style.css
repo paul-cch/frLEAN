@@ -64,6 +64,7 @@ h1, h2, h3 { line-height: 1.12; }
 .masthead nav { display: flex; align-items: center; gap: clamp(.85rem, 3vw, 1.8rem); }
 .masthead nav a { padding-block: .7rem; color: var(--muted); text-decoration: none; font-size: .88rem; font-weight: 550; }
 .masthead nav a:hover { color: var(--accent); text-decoration: underline; }
+.masthead nav .language-link { color: var(--accent); font-weight: 750; }
 .brand { color: var(--ink); text-decoration: none; font-size: 1.35rem; letter-spacing: -.055em; }
 .brand strong { font-weight: 780; }
 
@@ -166,7 +167,7 @@ input, select { width: 100%; min-width: 0; min-height: 2.45rem; padding: .4rem .
 
 @media (max-width: 480px) {
   .masthead-inner { min-height: 52px; }
-  .masthead nav { gap: .75rem; }
+  .masthead nav { gap: .55rem; }
   .masthead nav a { font-size: .83rem; }
   h1 { max-width: 15ch; }
   .metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .45rem; }
@@ -177,4 +178,11 @@ input, select { width: 100%; min-width: 0; min-height: 2.45rem; padding: .4rem .
   .toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: .65rem .75rem; }
   .toolbar .field:last-child { grid-column: 1 / -1; }
   .toolbar input, .toolbar select, #article-search { font-size: 1rem; }
+}
+
+@media (max-width: 360px) {
+  .masthead-inner, .masthead nav { gap: .4rem; }
+  .masthead nav a { font-size: .78rem; }
+  .masthead nav a > span { display: none; }
+  .brand { font-size: 1.2rem; }
 }

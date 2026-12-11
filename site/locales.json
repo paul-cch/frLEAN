@@ -1,0 +1,166 @@
+{
+  "en": {
+    "page": {
+      "title": "The French Constitution",
+      "description": "Read every dated version of the French Constitution, replayed in Lean and JavaScript.",
+      "skip": "Skip to reader",
+      "home": "frLEAN home",
+      "mainNav": "Main",
+      "reader": "Reader",
+      "findings": "Findings",
+      "switch": "Français",
+      "originalDate": "4 October 1958",
+      "publicationDate": "5 October 1958",
+      "intro": "Read any dated edition and see what changed.",
+      "stats": "Corpus statistics",
+      "laws": "revision laws",
+      "versions": "dated versions",
+      "edits": "edits replayed",
+      "original": "Read the original text",
+      "facsimileAlt": "Masthead and opening lines of the Constitution as printed in the Journal officiel",
+      "highlights": "Highlights",
+      "moreFindings": "Full findings and evidence",
+      "loading": "Loading the constitutional text…",
+      "loadError": "The corpus could not be loaded. Serve site/dist over HTTP and reload.",
+      "provisionNav": "Provision index",
+      "browse": "Browse provisions",
+      "search": "Find a provision",
+      "provisions": "Provisions",
+      "edition": "Edition",
+      "conseil": "Conseil text",
+      "dated": "Dated text",
+      "recorded": "Recorded dates",
+      "date": "Read on a date",
+      "grading": "Lean marks proofs of wording or model properties. Read marks readings supported by checked quotations.",
+      "sources": "Sources and edition dates are in the {manifest}.",
+      "manifest": "manifest",
+      "legal": "Research and education. No legal advice."
+    },
+    "reader": {
+      "locale": "en-GB",
+      "Lean": "Lean",
+      "Read": "Read",
+      "evidence": "Evidence",
+      "decree1962": "Decree calling the 1962 referendum",
+      "select": "Select…",
+      "absent": "Absent",
+      "noMatches": "No matching provisions.",
+      "conseilEdition": "Conseil edition",
+      "consolidation": "Uses the consolidation of {date}.",
+      "absentOnDate": "This provision is absent on the selected date.",
+      "openDated": "Read this dated text",
+      "openConseil": "Read the Conseil text",
+      "history": "Change history",
+      "editionWording": "Conseil edition wording",
+      "created": "Added",
+      "repealed": "Repealed",
+      "amended": "Amended",
+      "originalWording": "Original wording",
+      "invalidDate": "Enter a valid calendar date."
+    },
+    "highlights": {
+      "noumea-ballot": [
+        "The Constitution still calls for a vote before 31 December 1998",
+        "New Caledonia approved the Nouméa Accord in that vote on 8 November 1998. Article 76 accounts for all {words} words frLEAN classifies as spent, or {share} of the current text."
+      ],
+      "referendum-route": [
+        "De Gaulle changed how France elects its president",
+        "The 1962 referendum used Article 11 to introduce direct election. Under {article89}, both houses must pass identical wording for a revision. The Conseil declined to review the referendum law."
+      ],
+      "emergency-review": [
+        "Day 60 triggers a review of emergency powers",
+        "The Conseil can be asked to review after 30 days and reviews automatically at 60 days. The text sets no fixed end date for the powers."
+      ],
+      "session-limit": [
+        "The one-bill limit has a major exception",
+        "Finance bills and social security financing bills sit outside the limit of one other bill per parliamentary session."
+      ],
+      "reused-title": [
+        "Article 77 came back with a different job",
+        "It belonged to the former French Community, was repealed in 1995, and returned in 1998 as a provision on New Caledonia."
+      ]
+    }
+  },
+  "fr": {
+    "page": {
+      "title": "La Constitution française",
+      "description": "Consultez toutes les versions datées de la Constitution française, reconstituées en Lean et en JavaScript.",
+      "skip": "Aller à la consultation",
+      "home": "Accueil de frLEAN",
+      "mainNav": "Navigation principale",
+      "reader": "Consulter",
+      "findings": "Constats",
+      "switch": "English",
+      "originalDate": "4 octobre 1958",
+      "publicationDate": "5 octobre 1958",
+      "intro": "Lisez le texte à la date de votre choix et suivez ses révisions.",
+      "stats": "Le corpus en chiffres",
+      "laws": "lois de révision",
+      "versions": "versions datées",
+      "edits": "modifications vérifiées",
+      "original": "Lire le texte d’origine",
+      "facsimileAlt": "En-tête et premières lignes de la Constitution publiée au Journal officiel",
+      "highlights": "À retenir",
+      "moreFindings": "Tous les constats et leurs sources",
+      "loading": "Chargement du texte constitutionnel…",
+      "loadError": "Impossible de charger le corpus. Servez site/dist par HTTP, puis rechargez la page.",
+      "provisionNav": "Index des dispositions",
+      "browse": "Parcourir les dispositions",
+      "search": "Rechercher une disposition",
+      "provisions": "Dispositions",
+      "edition": "Édition",
+      "conseil": "Texte du Conseil",
+      "dated": "Texte daté",
+      "recorded": "Versions datées",
+      "date": "Consulter à une date",
+      "grading": "Lean signale une citation ou une propriété du modèle vérifiée par le noyau. Lecture signale un constat historique ou juridique étayé par des citations vérifiées.",
+      "sources": "Le {manifest} indique les sources et les dates des éditions.",
+      "manifest": "manifeste",
+      "legal": "Pour la recherche et l’enseignement. Aucun conseil juridique."
+    },
+    "reader": {
+      "locale": "fr-FR",
+      "Lean": "Lean",
+      "Read": "Lecture",
+      "evidence": "Sources et citations",
+      "decree1962": "Décret portant organisation du référendum de 1962",
+      "select": "Choisir…",
+      "absent": "Absente",
+      "noMatches": "Aucune disposition ne correspond à la recherche.",
+      "conseilEdition": "Édition du Conseil constitutionnel",
+      "consolidation": "Version consolidée du {date}.",
+      "absentOnDate": "Cette disposition est absente à la date sélectionnée.",
+      "openDated": "Lire le texte à cette date",
+      "openConseil": "Lire le texte du Conseil",
+      "history": "Historique des modifications",
+      "editionWording": "Variantes de l’édition du Conseil",
+      "created": "Ajout",
+      "repealed": "Abrogation",
+      "amended": "Modification",
+      "originalWording": "Texte d’origine",
+      "invalidDate": "Saisissez une date valide."
+    },
+    "highlights": {
+      "noumea-ballot": [
+        "La Constitution prévoit encore un vote avant le 31 décembre 1998",
+        "La Nouvelle-Calédonie a approuvé l’accord de Nouméa lors de ce vote, le 8 novembre 1998. frLEAN classe l’article 76 comme une disposition dont l’objet est épuisé. Ses {words} mots représentent {share} du texte en vigueur."
+      ],
+      "referendum-route": [
+        "De Gaulle a changé le mode d’élection du président",
+        "Le référendum de 1962 a instauré le suffrage universel direct en passant par l’article 11. L’{article89} exige un vote des deux assemblées en termes identiques. Le Conseil constitutionnel s’est déclaré incompétent pour contrôler la loi référendaire."
+      ],
+      "emergency-review": [
+        "À 60 jours, l’examen des pouvoirs exceptionnels est de droit",
+        "Après 30 jours, le Conseil constitutionnel peut être saisi. Au terme de 60 jours, il procède de plein droit à l’examen. Le texte ne fixe aucune date de fin à ces pouvoirs."
+      ],
+      "session-limit": [
+        "La limite d’un texte par session a une exception",
+        "Les projets de loi de finances et de financement de la sécurité sociale échappent à la limite d’un autre projet ou d’une proposition de loi par session parlementaire."
+      ],
+      "reused-title": [
+        "L’article 77 est revenu avec un autre objet",
+        "L’article relevait du titre sur la Communauté. Abrogé en 1995, il a été rétabli en 1998 pour la Nouvelle-Calédonie."
+      ]
+    }
+  }
+}

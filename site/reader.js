@@ -10,9 +10,16 @@ const dateInput = element("reading-date");
 const provision = element("provision");
 const historyPanel = element("history");
 const status = element("reader-status");
-const dateFormatter = new Intl.DateTimeFormat("en-GB", {dateStyle: "long", timeZone: "UTC"});
-const shortDateFormatter = new Intl.DateTimeFormat("en-GB", {dateStyle: "medium", timeZone: "UTC"});
-const displayDate = (date, formatter = dateFormatter) => formatter.format(new Date(date + "T00:00:00Z"));
+const language = document.documentElement.lang;
+const languageSwitch = element("language-switch");
+const alternate = languageSwitch?.getAttribute("href");
+
+function updateLanguageLink() {
+  if (alternate) languageSwitch.href = alternate + location.search + location.hash;
+}
+
+updateLanguageLink();
+window.addEventListener("hashchange", updateLanguageLink);
 
 function node(tag, content, className) {
   const value = document.createElement(tag);
@@ -56,20 +63,21 @@ function excerpt(text, className, tag = "div") {
   return value;
 }
 
-function renderFindings(corpus) {
+function renderFindings(corpus, messages, displayDate) {
   const cards = corpus.findings.map(item => {
     const card = node("article", undefined, "finding");
     const header = node("div", undefined, "finding-head");
-    header.append(node("span", item.where, "muted"), node("span", item.grade, "tag"));
-    card.append(header, node("h3", item.title), node("p", item.summary));
+    const copy = language === "fr" ? item.fr : item;
+    header.append(node("span", copy.where, "muted"), node("span", messages[item.grade], "tag"));
+    card.append(header, node("h3", copy.title), node("p", copy.summary));
 
     const evidence = node("details");
-    evidence.append(node("summary", "Evidence"));
+    evidence.append(node("summary", messages.evidence));
     for (const quote of item.quotes) {
       const quoteBlock = node("blockquote");
       const source = Object.hasOwn(corpus.provisions, quote.id)
         ? link(provisionLabel(quote.id), readingURL(quote.id, quote.date ?? (quote.edition === "legi" ? corpus.latest : null)))
-        : node("span", quote.id === "decree1962" ? "Decree calling the 1962 referendum" : quote.id);
+        : node("span", quote.id === "decree1962" ? messages.decree1962 : quote.id);
       if (quote.date) source.append(` · ${displayDate(quote.date)}`);
       if (quote.edition === "legi") source.append(" · DILA");
       quoteBlock.append(excerpt(quote.quote, "quotation"), source);
@@ -77,7 +85,7 @@ function renderFindings(corpus) {
     }
     for (const source of item.sources ?? []) {
       const row = node("p");
-      row.append(link(source.label, source.url));
+      row.append(link(language === "fr" ? source.label_fr : source.label, source.url));
       evidence.append(row);
     }
     card.append(evidence);
@@ -87,6 +95,10 @@ function renderFindings(corpus) {
 }
 
 function start(corpus) {
+  const messages = corpus.reader_copy[language];
+  const dateFormatter = new Intl.DateTimeFormat(messages.locale, {dateStyle: "long", timeZone: "UTC"});
+  const shortDateFormatter = new Intl.DateTimeFormat(messages.locale, {dateStyle: "medium", timeZone: "UTC"});
+  const displayDate = (date, formatter = dateFormatter) => formatter.format(new Date(date + "T00:00:00Z"));
   const narrow = matchMedia("(max-width: 760px)");
   const updatePicker = () => { picker.open = !narrow.matches; };
   updatePicker();
@@ -97,7 +109,7 @@ function start(corpus) {
   let selected = Object.hasOwn(corpus.provisions, requested) ? requested : "preamble";
   let date = validDate(query.get("date")) ? query.get("date") : corpus.latest;
   let conseil = !validDate(query.get("date"));
-  const placeholder = node("option", "Select…");
+  const placeholder = node("option", messages.select);
   placeholder.value = "";
   recorded.append(placeholder);
   for (const day of Object.keys(corpus.versions).reverse()) {
@@ -123,7 +135,7 @@ function start(corpus) {
       const button = node("button", label, id.startsWith("title_") ? "title-row" : "");
       button.type = "button";
       button.dataset.provision = id;
-      if (!isPresent) button.append(node("small", "Absent"));
+      if (!isPresent) button.append(node("small", messages.absent));
       if (id === selected) button.setAttribute("aria-current", "true");
       button.addEventListener("click", () => {
         selected = id;
@@ -136,22 +148,22 @@ function start(corpus) {
       fragment.append(button);
       count++;
     }
-    if (!count) fragment.append(node("p", "No matching provisions.", "muted"));
+    if (!count) fragment.append(node("p", messages.noMatches, "muted"));
     index.replaceChildren(fragment);
     if (focus) index.querySelector('[aria-current="true"]')?.focus({preventScroll: true});
   }
 
   function renderText() {
     const text = body(selected);
-    const dateLabel = conseil ? `Conseil edition · ${displayDate(corpus.latest)}` : displayDate(date);
+    const dateLabel = conseil ? `${messages.conseilEdition} · ${displayDate(corpus.latest)}` : displayDate(date);
     const heading = node("div", undefined, "article-head");
     const version = activeVersion();
     heading.append(node("p", dateLabel, "kicker"), node("h3", provisionLabel(selected)));
     if (!conseil && version && version !== date) {
-      heading.append(node("p", `Uses the consolidation of ${displayDate(version)}.`, "muted"));
+      heading.append(node("p", messages.consolidation.replace("{date}", displayDate(version)), "muted"));
     }
     if (text === null) {
-      provision.replaceChildren(heading, node("p", "This provision is absent on the selected date.", "muted"));
+      provision.replaceChildren(heading, node("p", messages.absentOnDate, "muted"));
     } else {
       const articleText = node("div", undefined, "article-text");
       articleText.lang = "fr";
@@ -169,7 +181,7 @@ function start(corpus) {
       const revision = corpus.revisions[number];
       if (revision) content.append(link(`Loi n° ${number}`, revision.url));
     }
-    const show = node("button", day ? "Read this dated text" : "Read the Conseil text", "secondary");
+    const show = node("button", day ? messages.openDated : messages.openConseil, "secondary");
     show.type = "button";
     show.addEventListener("click", () => selectDate(day));
     content.append(show);
@@ -184,16 +196,17 @@ function start(corpus) {
   }
 
   function renderHistory() {
-    const rows = [node("h3", "Change history")];
+    const rows = [node("h3", messages.history)];
     const record = corpus.provisions[selected];
     const adjustments = corpus.edition[selected]?.adjustments ?? [];
-    if (adjustments.length) rows.push(renderEdits("Conseil edition wording", adjustments, null));
+    if (adjustments.length) rows.push(renderEdits(messages.editionWording, adjustments, null));
     for (const [day, edits] of batches(record)) {
-      const action = edits[0].op === "create" ? "Added" : edits[0].op === "omit" ? "Repealed" : "Amended";
+      const action = edits[0].op === "create" ? messages.created
+        : edits[0].op === "omit" ? messages.repealed : messages.amended;
       rows.push(renderEdits(`${displayDate(day)} · ${action}`, edits, day));
     }
     if (record.original !== null) {
-      const row = node("button", `${displayDate(corpus.original)} · Original wording`, "secondary");
+      const row = node("button", `${displayDate(corpus.original)} · ${messages.originalWording}`, "secondary");
       row.type = "button";
       row.addEventListener("click", () => selectDate(corpus.original));
       rows.push(row);
@@ -207,6 +220,7 @@ function start(corpus) {
     recorded.value = !conseil && Object.hasOwn(corpus.versions, date) ? date : "";
     const url = readingURL(selected, conseil ? null : date).split("#")[0];
     window.history.replaceState(null, "", url + location.hash);
+    updateLanguageLink();
     renderIndex(focus);
     renderText();
     if (updateHistory) renderHistory();
@@ -223,11 +237,11 @@ function start(corpus) {
   recorded.addEventListener("change", () => { if (recorded.value) selectDate(recorded.value); });
   dateInput.addEventListener("change", () => {
     if (validDate(dateInput.value)) selectDate(dateInput.value);
-    else status.textContent = "Enter a valid calendar date.";
+    else status.textContent = messages.invalidDate;
   });
   search.addEventListener("input", () => renderIndex());
 
-  renderFindings(corpus);
+  renderFindings(corpus, messages, displayDate);
   element("workspace").hidden = false;
   status.textContent = "";
   render();
@@ -235,10 +249,10 @@ function start(corpus) {
 }
 
 try {
-  const response = await fetch("./corpus.json");
+  const response = await fetch(element("reader-script")?.dataset.corpus ?? "./corpus.json");
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   start(await response.json());
 } catch (error) {
-  status.textContent = "The corpus could not be loaded. Serve site/dist over HTTP and reload.";
+  status.textContent = status.dataset.error ?? "The corpus could not be loaded. Serve site/dist over HTTP and reload.";
   console.error(error);
 }

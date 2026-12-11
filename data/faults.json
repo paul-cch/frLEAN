@@ -12,9 +12,15 @@
     "sources": [
       {
         "label": "Conseil constitutionnel, decision 99-410 DC",
-        "url": "https://www.conseil-constitutionnel.fr/decision/1999/99410DC.htm"
+        "url": "https://www.conseil-constitutionnel.fr/decision/1999/99410DC.htm",
+        "label_fr": "Conseil constitutionnel, décision n° 99-410 DC"
       }
-    ]
+    ],
+    "fr": {
+      "where": "Articles 76 et 77",
+      "title": "La Constitution fixe encore le calendrier d’un scrutin déjà tenu",
+      "summary": "L’article 76 régit toujours la consultation qui a approuvé l’accord de Nouméa le 8 novembre 1998. L’article 77 reprend le tableau électoral établi pour ce scrutin et lui donne un autre usage, qui subsiste."
+    }
   },
   {
     "id": "referendum-route",
@@ -36,9 +42,15 @@
     "sources": [
       {
         "label": "Conseil constitutionnel, decision 62-20 DC",
-        "url": "https://www.conseil-constitutionnel.fr/decision/1962/6220DC.htm"
+        "url": "https://www.conseil-constitutionnel.fr/decision/1962/6220DC.htm",
+        "label_fr": "Conseil constitutionnel, décision n° 62-20 DC"
       }
-    ]
+    ],
+    "fr": {
+      "where": "Articles 11 et 89",
+      "title": "La révision de 1962 est passée par l’article 11",
+      "summary": "Le décret invoque l’article 11 et la révision inscrit l’élection au suffrage universel direct à l’article 6. L’article 89 exige un vote en termes identiques des deux assemblées et protège l’intégrité du territoire et la forme républicaine du Gouvernement. En 1962, le Conseil constitutionnel a décliné sa compétence pour contrôler la loi référendaire. Les sources documentent cette procédure. La légalité d’un nouvel usage reste une question distincte."
+    }
   },
   {
     "id": "emergency-review",
@@ -54,7 +66,12 @@
     "proofs": [
       "FrLEAN.Emergency.review_at_thirty_and_sixty_added_in_2008",
       "FrLEAN.Emergency.no_last_day_for_review"
-    ]
+    ],
+    "fr": {
+      "where": "Article 16",
+      "title": "L’examen des pouvoirs exceptionnels peut se poursuivre après 60 jours",
+      "summary": "La révision de 2008 permet une saisine après 30 jours et prévoit un examen de plein droit à 60 jours, puis au-delà. Le modèle ne fixe pas de dernier jour d’examen. Le Conseil vérifie si les conditions initiales demeurent réunies."
+    }
   },
   {
     "id": "session-limit",
@@ -70,7 +87,12 @@
     "proofs": [
       "FrLEAN.Confidence.second_other_bill_fails",
       "FrLEAN.Confidence.financial_bills_unrestricted_by_other_bill_limit"
-    ]
+    ],
+    "fr": {
+      "where": "Article 49, alinéa 3",
+      "title": "La limite par session dépend du type de texte",
+      "summary": "Les projets de loi de finances et de financement de la sécurité sociale échappent au décompte. Pour les autres textes, le modèle autorise un premier projet ou une première proposition et en exclut un second pendant la même session. Le texte maintient le mécanisme de la motion de censure."
+    }
   },
   {
     "id": "presidential-term",
@@ -85,7 +107,12 @@
     ],
     "proofs": [
       "FrLEAN.Presidency.term_changes"
-    ]
+    ],
+    "fr": {
+      "where": "Article 6",
+      "title": "Le mandat a été raccourci avant la limitation des mandats consécutifs",
+      "summary": "Le passage au suffrage universel direct en 1962 a conservé le septennat. La révision de 2000 a instauré le quinquennat. Depuis la révision de 2008, la Constitution limite à deux le nombre de mandats consécutifs."
+    }
   },
   {
     "id": "presidential-vacancy",
@@ -99,7 +126,12 @@
     ],
     "proofs": [
       "FrLEAN.Presidency.vacancy_restrictions"
-    ]
+    ],
+    "fr": {
+      "where": "Article 7",
+      "title": "La vacance de la présidence suspend les procédures de révision et de responsabilité du Gouvernement",
+      "summary": "L’article 7 suspend l’application des articles 49, 50 et 89 pendant la vacance. Il exclut aussi les pouvoirs des articles 11 et 12 des fonctions exercées par intérim."
+    }
   },
   {
     "id": "reused-title",
@@ -117,7 +149,12 @@
       "FrLEAN.Transitional.former_community_title_renumbered_and_repealed",
       "FrLEAN.Transitional.article_one_loses_community",
       "FrLEAN.Transitional.new_caledonia_reuses_article_numbers"
-    ]
+    ],
+    "fr": {
+      "where": "Titres XII et XIII · Articles 1 et 77",
+      "title": "Un même numéro d’article a servi à deux dispositions",
+      "summary": "Le titre relatif à la Communauté est passé du XII au XIII avant son abrogation. L’article premier a perdu sa mention de la Communauté en 1995. L’article 77 a reparu en 1998 avec une disposition relative à la Nouvelle-Calédonie."
+    }
   },
   {
     "id": "accession-quorums",
@@ -142,7 +179,12 @@
         "quote": "selon la procédure prévue au troisième alinéa de l'article 89."
       },
       "revisionThreeFifths"
-    ]
+    ],
+    "fr": {
+      "where": "Articles 88-5 et 89",
+      "title": "La voie parlementaire prévue pour une adhésion à l’Union européenne comporte deux étapes aux trois cinquièmes",
+      "summary": "L’article 88-5 prévoit en principe un référendum. Une motion identique, adoptée aux trois cinquièmes dans chaque assemblée, ouvre la procédure du troisième alinéa de l’article 89. Cette procédure exige à son tour une majorité des trois cinquièmes au Congrès."
+    }
   },
   {
     "id": "treaty-heading",
@@ -166,6 +208,11 @@
         "id": "a53",
         "quote": "les traités ou accords relatifs à l'organisation internationale"
       }
-    ]
+    ],
+    "fr": {
+      "where": "Titre VI · Article 53",
+      "title": "Le titre sur les traités diffère selon l’édition officielle",
+      "summary": "Le Conseil intitule le titre VI « DES TRAITÉS INTERNATIONAUX ». La DILA mentionne aussi les accords internationaux, comme les dispositions qui suivent. Il s’agit d’un écart d’édition."
+    }
   }
 ]
